@@ -1,0 +1,39 @@
+{
+  "researchSection": 76,
+  "provider": "Naver streetview",
+  "captureMonth": "2025-07",
+  "displayArea": "부산 영도구 청학동",
+  "revisitedPano": "Yc98PHDjRUvEeLrGpAwbzw",
+  "observations": [
+    {
+      "panoId": "Su2bdjtE_-d-9ZmxOcVgoQ",
+      "heading": 45,
+      "url": "https://map.naver.com/p/search/부산항대교?p=Su2bdjtE_-d-9ZmxOcVgoQ,45,10,80,Float",
+      "observed": "진행 방향 오른쪽 차로와 나머지 두 차로 사이에 주황 분리봉이 계속된다."
+    },
+    {
+      "panoId": "VPjocQgJaUMxYd2n3-lmlg",
+      "heading": 45,
+      "url": "https://map.naver.com/p/search/부산항대교?p=VPjocQgJaUMxYd2n3-lmlg,45,10,80,Float",
+      "observed": "주탑에 더 가까운 전방 지점. 진행 방향 세 차로가 보이며 오른쪽 차로 경계에 흰 점선이 있고 가까운 가시 구간에 분리봉은 보이지 않는다."
+    },
+    {
+      "panoId": "G6OC4l9DlVqUlrH37Px--Q",
+      "headings": [
+        45,
+        -135
+      ],
+      "url": "https://map.naver.com/p/search/부산항대교?p=G6OC4l9DlVqUlrH37Px--Q,45,10,80,Float",
+      "observed": "전방45도에서 가까운 오른쪽 경계의 주황 분리봉 열이 끝나고 더 앞에는 흰 점선으로 구분된 세 차로가 이어진다. 후방-135도에서는 동일 경계의 분리봉 열이 램프 방향으로 이어진다. 가까운 차로에 오른쪽으로 굽은 흰 노면 화살표가 보이나 그 규제 의미는 미확정.",
+      "researchSection": 77
+    }
+  ],
+  "decision": "본선 접속 직후 램프 차로를 즉시 소멸시키지 않는다. 분리봉으로 나뉜 병행 구간과 이후 세 차로 본선을 구분한다.",
+  "limitations": [
+    "분리봉 열의 종료 모습은 확인했으나 마지막 봉의 정확한 지리 좌표·본선 시작점부터 거리는 미측정",
+    "원본 지도 노드와 촬영 좌표의 대응 미확인",
+    "노면 화살표의 규제 의미와 전체 표지는 추가 확인 필요; 법적 차선 변경 검증 아님"
+  ],
+  "separatorEndVisuallyObserved": true,
+  "separatorEndGeoreferenced": false
+}

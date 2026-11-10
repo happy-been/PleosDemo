@@ -1,0 +1,197 @@
+{
+  "researchSection": 106,
+  "source": "Existing OSM reference, source node endpoint traversal",
+  "connectedTunnelWays": [
+    {
+      "id": 666175300,
+      "tags": {
+        "expressway": "yes",
+        "highway": "trunk",
+        "layer": "-1",
+        "name": "천마지하도로",
+        "name:en": "Cheonmajihado-ro",
+        "name:ko": "천마지하도로",
+        "oneway": "yes",
+        "surface": "asphalt",
+        "tunnel": "yes"
+      },
+      "nodeCount": 2
+    },
+    {
+      "id": 666175301,
+      "tags": {
+        "expressway": "yes",
+        "highway": "trunk",
+        "layer": "-1",
+        "name": "천마지하도로",
+        "name:en": "Cheonmajihado-ro",
+        "name:ko": "천마지하도로",
+        "oneway": "yes",
+        "surface": "asphalt",
+        "tunnel": "yes"
+      },
+      "nodeCount": 2
+    },
+    {
+      "id": 680031471,
+      "tags": {
+        "expressway": "yes",
+        "highway": "trunk",
+        "layer": "-1",
+        "name": "감천지하차도",
+        "name:en": "Gamcheon Underpass",
+        "name:ja": "甘川地下車道",
+        "name:zh": "甘川地下車道",
+        "oneway": "yes",
+        "surface": "asphalt",
+        "tunnel": "yes"
+      },
+      "nodeCount": 13
+    },
+    {
+      "id": 795662495,
+      "tags": {
+        "expressway": "yes",
+        "highway": "trunk",
+        "layer": "-1",
+        "name": "감천지하차도",
+        "name:en": "Gamcheon Underpass",
+        "name:ja": "甘川地下車道",
+        "name:zh": "甘川地下車道",
+        "oneway": "yes",
+        "surface": "asphalt",
+        "tunnel": "yes"
+      },
+      "nodeCount": 13
+    }
+  ],
+  "tagBoundaries": [
+    {
+      "tunnelWay": 666175301,
+      "nodeId": "5072928268",
+      "coordinate": [
+        129.0210566,
+        35.0804964
+      ],
+      "adjacentWay": 680031467,
+      "adjacentTags": {
+        "bridge": "yes",
+        "bridge:name": "남항대교",
+        "expressway": "yes",
+        "highway": "trunk",
+        "layer": "2",
+        "maxspeed:advisory": "30",
+        "name:el": "Γέφυρα Νάμχανγκ",
+        "name:ja": "南港大橋",
+        "name:zh": "南港大橋",
+        "oneway": "yes",
+        "surface": "asphalt",
+        "toll": "yes"
+      },
+      "adjacentDraftAnchor": {
+        "point": {
+          "x": -3541.9713083979823,
+          "y": 8.053593931848676,
+          "z": -4392.599904195567
+        },
+        "horizontalMatchErrorM": 0.0,
+        "measuredElevation": false
+      }
+    },
+    {
+      "tunnelWay": 680031471,
+      "nodeId": "6236940025",
+      "coordinate": [
+        128.9965745,
+        35.0863054
+      ],
+      "adjacentWay": 795662494,
+      "adjacentTags": {
+        "expressway": "yes",
+        "highway": "trunk",
+        "name": "감천지하차도",
+        "name:en": "Gamcheon Underpass",
+        "name:ja": "甘川地下車道",
+        "name:zh": "甘川地下車道",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "adjacentDraftAnchor": {
+        "point": {
+          "x": -5768.662,
+          "y": 18.229,
+          "z": -3746.669
+        },
+        "horizontalMatchErrorM": 0.0005031796407419209,
+        "measuredElevation": false
+      }
+    },
+    {
+      "tunnelWay": 666175300,
+      "nodeId": "5072928270",
+      "coordinate": [
+        129.0209121,
+        35.0802261
+      ],
+      "adjacentWay": 520483445,
+      "adjacentTags": {
+        "bridge": "yes",
+        "bridge:name": "남항대교",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "2",
+        "layer": "2",
+        "maxspeed:advisory": "30",
+        "name:el": "Γέφυρα Νάμχανγκ",
+        "name:ja": "南港大橋",
+        "name:zh": "南港大橋",
+        "oneway": "yes",
+        "surface": "asphalt",
+        "toll": "yes"
+      },
+      "adjacentDraftAnchor": {
+        "point": {
+          "x": -3555.1138397147156,
+          "y": 8.185988373667723,
+          "z": -4422.655892868031
+        },
+        "horizontalMatchErrorM": 0.0,
+        "measuredElevation": false
+      }
+    },
+    {
+      "tunnelWay": 795662495,
+      "nodeId": "6236940039",
+      "coordinate": [
+        128.996627,
+        35.0862417
+      ],
+      "adjacentWay": 680031472,
+      "adjacentTags": {
+        "expressway": "yes",
+        "highway": "trunk",
+        "name": "감천지하차도",
+        "name:en": "Gamcheon Underpass",
+        "name:ja": "甘川地下車道",
+        "name:zh": "甘川地下車道",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "adjacentDraftAnchor": {
+        "point": {
+          "x": -5763.887,
+          "y": 17.099,
+          "z": -3753.752
+        },
+        "horizontalMatchErrorM": 0.000389127293832724,
+        "measuredElevation": false
+      }
+    }
+  ],
+  "limits": [
+    "Tunnel tag changes are not visually verified portal locations.",
+    "Endpoint traversal only; no interior junction inference.",
+    "Shared node connectivity is not turn permission or measured elevation."
+  ],
+  "heightDraftDecision": "Four existing neighbouring guide anchors are available for a future provisional tunnel profile. They are DEM/draft-derived, not surveyed portal heights; no profile generated yet."
+}

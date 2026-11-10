@@ -1,0 +1,25 @@
+{
+  "status": "draft_crossing_review_not_clearance_validation",
+  "crossings": [
+    {
+      "rampWay": 705053185,
+      "otherWay": 800579304,
+      "rampSegment": 63,
+      "otherSegment": 0,
+      "x": 60.04860484717728,
+      "z": -2034.1487815088135,
+      "rampDraftY": 22.173876847033206,
+      "otherDraftY": 11.98004677787559,
+      "centrelineSeparationM": 10.193830069157617,
+      "rampSourceLayer": "2",
+      "otherSourceLayer": "1",
+      "upperDraftWay": 705053185
+    }
+  ],
+  "limitations": [
+    "Only bridge centreline crossings involving three loop-ramp ways; ground roads, self-crossings and deck width excluded",
+    "Deck thickness, piers, barriers and vehicle envelope excluded",
+    "Source layer tags are relative ordering hints, not metre elevations",
+    "All elevations remain provisional; separation is not usable headroom"
+  ]
+}

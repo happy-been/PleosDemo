@@ -1,0 +1,55 @@
+{
+  "researchSection": 134,
+  "terrainSha256": "a4443b01cf78c68119b39b11805f8891cfad498772368da7b9138f2fdd1ee7e7",
+  "sahaRoads": [
+    {
+      "wayId": "164823873",
+      "sampleCount": 51,
+      "maxGradePercent": 24.62899998224969,
+      "steepest": {
+        "lengthM": 21.88883025654854,
+        "gradePercent": 24.62899998224969,
+        "start": {
+          "x": -6192.47,
+          "y": 47.3,
+          "z": -3868.961
+        },
+        "end": {
+          "x": -6172.033,
+          "y": 52.691,
+          "z": -3861.122
+        }
+      },
+      "lengthAbove15PercentM": 131.62371911314798
+    },
+    {
+      "wayId": "1150052931",
+      "sampleCount": 3,
+      "maxGradePercent": 20.389271040508667,
+      "steepest": {
+        "lengthM": 12.604668381199195,
+        "gradePercent": 20.389271040508667,
+        "start": {
+          "x": -6445.807,
+          "y": 25.701,
+          "z": -3789.712
+        },
+        "end": {
+          "x": -6441.459,
+          "y": 28.271,
+          "z": -3777.881
+        }
+      },
+      "lengthAbove15PercentM": 19.360792861994675
+    }
+  ],
+  "yeongdoAuditFile": "docs/busan-yeongdo-draft-audit.json",
+  "yeongdoJoins": 6,
+  "yeongdoMaxGapM": 0.00026379215651596284,
+  "thresholdPercent": 15,
+  "limits": [
+    "Grades are DEM reference artifacts, not measured road slopes.",
+    "15 percent is review triage only.",
+    "Yeongdo centreline checks do not validate surfaces, clearance or driving."
+  ]
+}

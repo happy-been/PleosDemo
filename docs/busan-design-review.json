@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "date": "2026-11-08",
+  "mode": "design_only_no_scene_mutation",
+  "layoutDocument": "docs/busan-layout-design.html",
+  "roadviewAttempt": {
+    "place": "황령산전망쉼터주차장",
+    "panoramaId": "lClSx0qK-K7LiIDspQyxPA",
+    "result": "장소 페이지와 파노라마 조작 화면은 표시됐으나 영상은 검은 화면. 새 관찰 근거로 사용하지 않음.",
+    "existingEvidence": "docs/busan-modeling-assets.json"
+  },
+  "corridors": [
+    {"id":"east_coast","sequence":["해운대","광안대교 방향별 접속","남천·대연"],"alternative":"광안리 해변 경유","directionVerified":false,"designGate":"왕복 방향별 진입·이탈 노드를 독립 지정"},
+    {"id":"harbor_crossing","sequence":["대연·감만 연결","부산항대교","영도 통과축","남항대교","송도"],"directionVerified":false,"designGate":"원형 램프와 통과 본선을 구분하고 교량 끝에 임의 막다른 길을 만들지 않음"},
+    {"id":"urban_alternative","sequence":["남천·대연","서면·전포·범내골","부산역·원도심","송도·서부 연결"],"directionVerified":false,"designGate":"중앙 버스차로와 일반차로를 분리하고 골목 복귀 방향 확인"},
+    {"id":"mountain_branch","sequence":["도심 접속 후보","황령산 산길","차량 정차 공간"],"directionVerified":false,"designGate":"접근 가능한 정차 공간 확정. 보행 전망점은 차량 도로와 별도로 설계"},
+    {"id":"western_finish","sequence":["송도·감천","서부 통과 연결","다대포 해변 접근"],"directionVerified":false,"designGate":"고가·지하·지상 분리. 기존 DEM 기반 과도한 경사를 그대로 채택하지 않음"}
+  ],
+  "viewComposition": [
+    {"view":"해운대 출발","foreground":"차로·보도 경계","middle":"고층 건물 하부와 해변 접근부","background":"높이 차가 있는 고층 윤곽과 바다","avoid":"앞줄 건물을 과도하게 높여 바다를 모두 가리는 배치"},
+    {"view":"광안리 해변","foreground":"해변 도로와 난간","middle":"모래사장·바다","background":"광안대교 전체 윤곽","avoid":"원거리 간소화로 주탑·케이블이 갑자기 사라지는 현상"},
+    {"view":"부산항대교 주행","foreground":"노면·난간·방향 표지","middle":"주탑과 케이블","background":"항만 크레인과 영도 구릉","avoid":"교량 높이에 지형 높이를 직접 적용하는 오류"},
+    {"view":"황령산 전망","foreground":"정차 지점 또는 별도 전망 시점의 경계·수목","middle":"겹쳐 보이는 산 능선과 시가지","background":"해안과 대표 교량·고층 윤곽","avoid":"주차장 어디에서나 탁 트인 조망이 있다고 가정. 운전 위치와 전망 시점을 구분"},
+    {"view":"다대포 도착","foreground":"접근 도로·정차 공간","middle":"넓은 해변과 낮은 전경","background":"수평선·노을","avoid":"해운대 고층 부품을 그대로 반복해 해변 성격을 지우는 배치"}
+  ],
+  "assetFamilies": [
+    {"family":"roads","variants":["큰길","생활도로","골목","산길"],"customWork":["교차로","합류","복층 램프"]},
+    {"family":"street_fronts","variants":["신도시 유리 외벽","도심 상가","원도심 낮은 건물","경사지 주택"],"variation":["층수","폭","후퇴 거리","지붕선","외벽 재질","간판 밀도"]},
+    {"family":"terrain_edges","variants":["옹벽","절개지","수목 띠","해안 경계"],"priority":"높이 차와 주행 경계"},
+    {"family":"background","variants":["아파트 덩어리","항만 크레인","창고","산 능선"],"priority":"주요 조망에서의 윤곽"}
+  ],
+  "qualityPlanning": {
+    "targetDevice": null,
+    "targetResolution": null,
+    "targetFrameRate": null,
+    "memoryBudgetMB": null,
+    "rendererChange": "보류",
+    "evaluationCases": ["서면 교차로 건물·차량 밀집", "황령산 도시 전체 조망", "교량 위 바다·도시 동시 조망", "구역 경계 고속 이동"],
+    "priorities": ["안정적인 주행과 구역 전환", "도로·지형 높이와 실루엣", "재질·빛·그림자", "작은 장식"]
+  },
+  "nextDesignPass": ["각 통과축에 방향별 접속 후보를 기존 조사 파일과 연결", "대표 골목 후보 6개에 입출구와 통행 근거 할당", "5개 조망의 실제 방향과 가림 요소 확인", "목표 기기를 확인한 뒤 품질 예산 수치 결정"],
+  "notClaimed": ["새 로드뷰 관찰 성공", "전체 도로 연결 검증", "Unity 주행 맵 생성", "사진 기반 자동 도시 복원", "최적 성능 실측"]
+}

@@ -1,0 +1,577 @@
+{
+  "researchSection": 78,
+  "officialSource": {
+    "url": "https://www.busan.go.kr/news/totalnews01/view?dataNo=66146&gugun=Prev",
+    "published": "2021-12-20",
+    "readScope": "Full article body",
+    "corridor": "서면 광무교~충무동교차로",
+    "lengthKm": 7.9,
+    "newStops": 36,
+    "replacedCurbsideStops": 52,
+    "temporalScope": "2021 개통 설명; 현행 정류소 위치·통행규제 전수 확인 아님"
+  },
+  "geometryAudit": {
+    "file": "docs/concepts/busan-major-road-geography.json",
+    "featureCount": 2084,
+    "featuresWithBusOrPsvTagKeys": 0,
+    "interpretation": "전체 참고 선형에 버스·psv 키가 없어 중앙 버스차로의 존재나 일반차 진입 허용을 이 자료만으로 판단할 수 없다."
+  },
+  "modelingRules": [
+    "중앙 버스차로와 일반차로를 따로 명시한다.",
+    "정류장 섬과 중앙 분리시설을 도로 폭·교차로 회전 공간 설계에 포함한다.",
+    "버스차로 정보가 없다고 일반차가 전 차로를 사용할 수 있다고 처리하지 않는다.",
+    "골목 진출입은 중앙 경계를 횡단하는 임의 연결을 만들지 않고 확인된 접속 방향만 사용한다."
+  ],
+  "pending": [
+    "현재 정류장별 위치와 중앙 섬 배치",
+    "교차로별 일반차 좌회전·유턴 및 버스 신호",
+    "중앙 버스차로의 구간별 차로 수와 폭",
+    "버스 전용 도로가 기초 선별에서 빠졌는지 원본 범위 지도 대조"
+  ],
+  "stationSourceAudit": {
+    "researchSection": 79,
+    "source": "https://api.openstreetmap.org/api/0.6/map?bbox=129.036,35.112,129.044,35.12",
+    "license": "OpenStreetMap contributors, ODbL 1.0",
+    "returnedWayCount": 684,
+    "busStops": [
+      {
+        "nodeId": "5004274563",
+        "lonLat": [
+          129.0401156,
+          35.1160842
+        ],
+        "tags": {
+          "bus": "yes",
+          "highway": "bus_stop",
+          "name": "부산역",
+          "public_transport": "platform",
+          "ref": "03719",
+          "stop_id": "03064"
+        },
+        "platformFootprintVerified": false
+      },
+      {
+        "nodeId": "5004274581",
+        "lonLat": [
+          129.0398951,
+          35.1154864
+        ],
+        "tags": {
+          "bench": "yes",
+          "bin": "no",
+          "bus": "yes",
+          "highway": "bus_stop",
+          "lit": "yes",
+          "name": "부산역",
+          "name:en": "Busan Station",
+          "name:ja": "釜山駅",
+          "public_transport": "platform",
+          "shelter": "yes",
+          "stop_id": "03063",
+          "tactile_paving": "yes"
+        },
+        "platformFootprintVerified": false
+      },
+      {
+        "nodeId": "9433521877",
+        "lonLat": [
+          129.0421755,
+          35.1195327
+        ],
+        "tags": {
+          "bench": "yes",
+          "bin": "no",
+          "bus": "yes",
+          "highway": "bus_stop",
+          "name": "초량역.초량교차로",
+          "public_transport": "platform",
+          "shelter": "yes",
+          "tactile_paving": "yes"
+        },
+        "platformFootprintVerified": false
+      },
+      {
+        "nodeId": "14143484482",
+        "lonLat": [
+          129.0400791,
+          35.1163179
+        ],
+        "tags": {
+          "bus": "yes",
+          "highway": "bus_stop",
+          "name": "부산역",
+          "name:ko": "부산역",
+          "public_transport": "platform"
+        },
+        "platformFootprintVerified": false
+      }
+    ],
+    "jungangRoadWays": [
+      {
+        "wayId": "37402347",
+        "tags": {
+          "highway": "primary",
+          "int_ref": "AH6",
+          "lanes": "8",
+          "name": "중앙대로",
+          "name:en": "Jungang-daero",
+          "name:ja": "中央大路",
+          "name:ko": "중앙대로",
+          "name:zh": "中央大路",
+          "oneway": "yes",
+          "ref": "7",
+          "surface": "asphalt"
+        },
+        "nodeIds": [
+          "436867744",
+          "12091627873",
+          "12091627879",
+          "13439054805",
+          "12091627872",
+          "12091627871",
+          "7591237366"
+        ]
+      },
+      {
+        "wayId": "581790504",
+        "tags": {
+          "highway": "primary",
+          "int_ref": "AH6",
+          "lanes": "3",
+          "name": "중앙대로",
+          "name:en": "Jungang-daero",
+          "name:ja": "中央大路",
+          "name:ko": "중앙대로",
+          "name:zh": "中央大路",
+          "oneway": "yes",
+          "ref": "7",
+          "sidewalk": "right",
+          "surface": "asphalt"
+        },
+        "nodeIds": [
+          "436778319",
+          "1771266137",
+          "14147219592",
+          "12545708669",
+          "13423328185",
+          "1771266139",
+          "1771266189",
+          "12545708673",
+          "436724842",
+          "12545708625",
+          "12545708671",
+          "12545770803",
+          "436871300"
+        ]
+      },
+      {
+        "wayId": "581790505",
+        "tags": {
+          "highway": "primary",
+          "int_ref": "AH6",
+          "lanes": "8",
+          "name": "중앙대로",
+          "name:en": "Jungang-daero",
+          "name:ja": "中央大路",
+          "name:ko": "중앙대로",
+          "name:zh": "中央大路",
+          "oneway": "yes",
+          "ref": "7",
+          "surface": "asphalt"
+        },
+        "nodeIds": [
+          "7591237366",
+          "12091627875",
+          "12091627876",
+          "12091627885"
+        ]
+      },
+      {
+        "wayId": "777217914",
+        "tags": {
+          "highway": "residential",
+          "name": "중앙대로",
+          "name:en": "Jungang-daero",
+          "name:ko": "중앙대로",
+          "surface": "asphalt"
+        },
+        "nodeIds": [
+          "4833838916",
+          "12545770817",
+          "4833838915",
+          "4833838914"
+        ]
+      },
+      {
+        "wayId": "797760105",
+        "tags": {
+          "highway": "primary",
+          "int_ref": "AH6",
+          "lanes": "4",
+          "name": "중앙대로",
+          "name:en": "Jungang-daero",
+          "name:ja": "中央大路",
+          "name:ko": "중앙대로",
+          "name:zh": "中央大路",
+          "oneway": "yes",
+          "ref": "7",
+          "surface": "asphalt"
+        },
+        "nodeIds": [
+          "1769331006",
+          "1478526217",
+          "1769330960",
+          "1769330992",
+          "6305488508",
+          "1769331026",
+          "1769330961",
+          "436724835",
+          "12198593453",
+          "12545678965"
+        ]
+      },
+      {
+        "wayId": "1305526806",
+        "tags": {
+          "highway": "primary",
+          "int_ref": "AH6",
+          "lanes": "8",
+          "name": "중앙대로",
+          "name:en": "Jungang-daero",
+          "name:ja": "中央大路",
+          "name:ko": "중앙대로",
+          "name:zh": "中央大路",
+          "oneway": "yes",
+          "ref": "7",
+          "surface": "asphalt"
+        },
+        "nodeIds": [
+          "12545684192",
+          "12091627884",
+          "12091627888",
+          "12091627874",
+          "12091627889",
+          "12091627883",
+          "12091627882",
+          "12091627881"
+        ]
+      },
+      {
+        "wayId": "1305528175",
+        "tags": {
+          "highway": "primary",
+          "int_ref": "AH6",
+          "lanes": "3",
+          "name": "중앙대로",
+          "name:en": "Jungang-daero",
+          "name:ja": "中央大路",
+          "name:ko": "중앙대로",
+          "name:zh": "中央大路",
+          "oneway": "yes",
+          "ref": "7",
+          "sidewalk": "right",
+          "surface": "asphalt"
+        },
+        "nodeIds": [
+          "436871300",
+          "436724841",
+          "4833838916",
+          "9669432969",
+          "436876121",
+          "436724839",
+          "436724838"
+        ]
+      },
+      {
+        "wayId": "1355585538",
+        "tags": {
+          "highway": "primary",
+          "int_ref": "AH6",
+          "lanes": "3",
+          "name": "중앙대로",
+          "name:en": "Jungang-daero",
+          "name:ja": "中央大路",
+          "name:ko": "중앙대로",
+          "name:zh": "中央大路",
+          "oneway": "yes",
+          "ref": "7",
+          "surface": "asphalt"
+        },
+        "nodeIds": [
+          "12091627881",
+          "12545684193",
+          "12545684194",
+          "12545770820"
+        ]
+      },
+      {
+        "wayId": "1355585539",
+        "tags": {
+          "highway": "primary",
+          "int_ref": "AH6",
+          "lanes": "3",
+          "name": "중앙대로",
+          "name:en": "Jungang-daero",
+          "name:ja": "中央大路",
+          "name:ko": "중앙대로",
+          "name:zh": "中央大路",
+          "oneway": "yes",
+          "ref": "7",
+          "surface": "asphalt"
+        },
+        "nodeIds": [
+          "436724838",
+          "12545684189",
+          "436867744",
+          "12545684190",
+          "12091627880",
+          "1478526222",
+          "12091627878",
+          "12091627877",
+          "7591237366"
+        ]
+      },
+      {
+        "wayId": "1355585540",
+        "tags": {
+          "highway": "primary",
+          "int_ref": "AH6",
+          "lanes": "3",
+          "name": "중앙대로",
+          "name:en": "Jungang-daero",
+          "name:ja": "中央大路",
+          "name:ko": "중앙대로",
+          "name:zh": "中央大路",
+          "oneway": "yes",
+          "ref": "7",
+          "sidewalk": "right",
+          "surface": "asphalt"
+        },
+        "nodeIds": [
+          "12545718109",
+          "12545684195",
+          "12545684192"
+        ]
+      },
+      {
+        "wayId": "1355585541",
+        "tags": {
+          "highway": "primary",
+          "int_ref": "AH6",
+          "lanes": "3",
+          "name": "중앙대로",
+          "name:en": "Jungang-daero",
+          "name:ja": "中央大路",
+          "name:ko": "중앙대로",
+          "name:zh": "中央大路",
+          "oneway": "yes",
+          "ref": "7",
+          "sidewalk": "right",
+          "surface": "asphalt"
+        },
+        "nodeIds": [
+          "12091627885",
+          "1478526218",
+          "1769331006"
+        ]
+      },
+      {
+        "wayId": "1355585544",
+        "tags": {
+          "highway": "primary",
+          "int_ref": "AH6",
+          "lanes": "4",
+          "name": "중앙대로",
+          "name:en": "Jungang-daero",
+          "name:ja": "中央大路",
+          "name:ko": "중앙대로",
+          "name:zh": "中央大路",
+          "oneway": "yes",
+          "ref": "7",
+          "surface": "asphalt"
+        },
+        "nodeIds": [
+          "12545718118",
+          "12545718117",
+          "12545718116",
+          "12545718108",
+          "12545718115",
+          "12545718114",
+          "12545718113",
+          "12545718112",
+          "12545718111",
+          "12545718110",
+          "12545718109"
+        ]
+      },
+      {
+        "wayId": "1355593040",
+        "tags": {
+          "highway": "primary",
+          "int_ref": "AH6",
+          "lanes": "3",
+          "name": "중앙대로",
+          "name:en": "Jungang-daero",
+          "name:ja": "中央大路",
+          "name:ko": "중앙대로",
+          "name:zh": "中央大路",
+          "oneway": "yes",
+          "ref": "7",
+          "sidewalk": "right",
+          "surface": "asphalt"
+        },
+        "nodeIds": [
+          "12545770826",
+          "12545708670",
+          "12545770816",
+          "12545708672",
+          "12545770815",
+          "12545770814",
+          "12545708668",
+          "12545770813",
+          "12545770812",
+          "12545708665",
+          "13423328160",
+          "12545708663",
+          "12545770811"
+        ]
+      },
+      {
+        "wayId": "1355593042",
+        "tags": {
+          "highway": "primary",
+          "int_ref": "AH6",
+          "lanes": "3",
+          "name": "중앙대로",
+          "name:en": "Jungang-daero",
+          "name:ja": "中央大路",
+          "name:ko": "중앙대로",
+          "name:zh": "中央大路",
+          "oneway": "yes",
+          "ref": "7",
+          "sidewalk": "right",
+          "surface": "asphalt"
+        },
+        "nodeIds": [
+          "12545770820",
+          "12545770821",
+          "12545770822",
+          "12545770823",
+          "12545770824",
+          "12545770825",
+          "12545770826"
+        ]
+      }
+    ],
+    "findings": [
+      "부산역 인근 원본에서도 버스 전용 선형 및 bus/psv 도로 태그를 찾지 못했다. 변환 단계에서만 태그가 유실된 상황은 아니다.",
+      "버스 정류장 노드4개는 존재하나 면적·승강장 단면·버스 진입 차로를 증명하지 않는다.",
+      "일부 중앙대로 선형에 oneway=yes와 lanes=8이 함께 있어 단방향8차로로 자동 모델링하지 않고 현장 대조 대상으로 둔다."
+    ],
+    "scopeLimit": "작은 부산역 앞 범위 조회이며 전체 중앙대로의 데이터 부재를 증명하지 않음. API는 경계 밖까지 이어진 도로와 관련 요소도 반환한다.",
+    "turnRestrictionRelations": [
+      {
+        "relationId": "17906556",
+        "tags": {
+          "restriction": "no_u_turn",
+          "type": "restriction"
+        },
+        "members": [
+          {
+            "type": "way",
+            "ref": "165573134",
+            "role": "from"
+          },
+          {
+            "type": "node",
+            "ref": "7591237366",
+            "role": "via"
+          },
+          {
+            "type": "way",
+            "ref": "165573134",
+            "role": "to"
+          }
+        ]
+      },
+      {
+        "relationId": "18465805",
+        "tags": {
+          "restriction": "no_left_turn",
+          "type": "restriction"
+        },
+        "members": [
+          {
+            "type": "way",
+            "ref": "1346350317",
+            "role": "from"
+          },
+          {
+            "type": "node",
+            "ref": "884174841",
+            "role": "via"
+          },
+          {
+            "type": "way",
+            "ref": "1346350314",
+            "role": "to"
+          }
+        ]
+      },
+      {
+        "relationId": "18465806",
+        "tags": {
+          "restriction": "no_left_turn",
+          "type": "restriction"
+        },
+        "members": [
+          {
+            "type": "way",
+            "ref": "797760111",
+            "role": "from"
+          },
+          {
+            "type": "node",
+            "ref": "884174841",
+            "role": "via"
+          },
+          {
+            "type": "way",
+            "ref": "74859451",
+            "role": "to"
+          }
+        ]
+      }
+    ],
+    "turnRestrictionLimit": "원본 반환 관계3개를 저장했으며 경로 탐색기에는 아직 적용하지 않았다. 검색 범위 밖 제한과 누락 관계가 있을 수 있다."
+  },
+  "streetviewReview": {
+    "researchSection": 80,
+    "provider": "Naver",
+    "captureMonth": "2026-10",
+    "displayArea": "중앙대로·부산 동구 초량동",
+    "revisitedPano": "NGZPMmWNclUNADElF3RmiA",
+    "newPano": "OobDZczL5h9SR0VJ-qYhSg",
+    "heading": 45,
+    "url": "https://map.naver.com/p/search/부산역?p=OobDZczL5h9SR0VJ-qYhSg,45,10,80,Float",
+    "observations": [
+      "두 줄의 흰 점선으로 나뉜 세 개의 차로 공간이 보인다.",
+      "화면 오른쪽은 연석과 낮은 식재대, 그 너머 금속 울타리와 별도 도로 공간이다.",
+      "화면 왼쪽에는 보도·가로수·낮은 상가와 중층 유리 건물, 반대편에는 큰 유리 외벽 건물이 보인다."
+    ],
+    "limits": [
+      "가시 차로 공간을 센 것이며 모든 차로의 통행 방향·버스전용 여부·회전 허용은 미확인",
+      "중앙 정류장 전체 단면은 이번 화면에서 확인하지 못함",
+      "OSM 일방통행8차로 선형과 정확한 좌표 대응은 미확인"
+    ]
+  },
+  "stationCarriagewayReview": {
+    "researchSection": 84,
+    "southboundReferenceNode": "12091627880",
+    "southboundWay": 1355585539,
+    "northboundReferenceNode": "12091627881",
+    "northboundWay": 1355585538,
+    "crossMedianConnectionVerified": false,
+    "finding": "북향 차도를 별도 출발점으로 하면 대영로를 거치는 초반 우회가 사라짐. 두 기준점을 연결하는 유턴·횡단 동선은 만들지 않음."
+  }
+}

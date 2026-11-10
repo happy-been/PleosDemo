@@ -1,0 +1,2361 @@
+{
+  "status": "research_queue_not_verified_connections",
+  "sources": [
+    "concepts/busan-major-road-geography.json",
+    "busan-road-connectivity-audit.json"
+  ],
+  "policy": [
+    "Shared OSM nodes only; crossing lines do not connect.",
+    "Tag changes are inspection candidates, not observed physical transitions.",
+    "Absent bridge/tunnel tags do not prove a surface road.",
+    "Layer tags are not measured heights.",
+    "No turn-restriction or lane-connector validation.",
+    "Ambiguous shared nodes remain candidates, not a selected junction."
+  ],
+  "scope": "Two coastal candidate routes; urban and mountain branches remain separate research scope.",
+  "routes": [
+    {
+      "id": "viaGwanganBridgeOutboundThroughCandidate",
+      "label": "해운대→다대포 (서측 고가 통과 후보)",
+      "candidateLengthMetres": 28566.4,
+      "corridorGroups": [
+        {
+          "name": "해운대해변로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            627350922
+          ]
+        },
+        {
+          "name": null,
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            627350920
+          ]
+        },
+        {
+          "name": "동백로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            239279167
+          ]
+        },
+        {
+          "name": null,
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            37397498
+          ]
+        },
+        {
+          "name": "해운대로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            580271663,
+            1494558449,
+            1494558450,
+            1494558452,
+            548310823,
+            1494558453,
+            1307405370,
+            1494558455,
+            1307405223,
+            1009817529,
+            1494558456
+          ]
+        },
+        {
+          "name": "APEC로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            953356574
+          ]
+        },
+        {
+          "name": "해운대로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            1494558457,
+            1009817532,
+            1009817531
+          ]
+        },
+        {
+          "name": "해운대로394번길",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            37398563,
+            511894546
+          ]
+        },
+        {
+          "name": null,
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            382760161
+          ]
+        },
+        {
+          "name": null,
+          "structureTag": "bridge",
+          "wayIds": [
+            164606042,
+            511890774
+          ]
+        },
+        {
+          "name": "광안대로",
+          "structureTag": "bridge",
+          "wayIds": [
+            382760168,
+            382760156,
+            580959059,
+            580959067,
+            382760546
+          ]
+        },
+        {
+          "name": null,
+          "structureTag": "bridge",
+          "wayIds": [
+            203971519
+          ]
+        },
+        {
+          "name": null,
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            382760164,
+            77488333
+          ]
+        },
+        {
+          "name": "대연고가도로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            511890777
+          ]
+        },
+        {
+          "name": "대연고가도로",
+          "structureTag": "bridge",
+          "wayIds": [
+            77488347
+          ]
+        },
+        {
+          "name": "대연고가도로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            77488352
+          ]
+        },
+        {
+          "name": "신선로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            382760150
+          ]
+        },
+        {
+          "name": null,
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            506755493
+          ]
+        },
+        {
+          "name": "신선로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            471302274
+          ]
+        },
+        {
+          "name": "신선대지하도로",
+          "structureTag": "tunnel",
+          "wayIds": [
+            506566972
+          ]
+        },
+        {
+          "name": "신선대지하도로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            165395422,
+            1571499164
+          ]
+        },
+        {
+          "name": "부산항대교접속고가도로",
+          "structureTag": "bridge",
+          "wayIds": [
+            506566959,
+            511890787,
+            374785494,
+            726084114,
+            511890793
+          ]
+        },
+        {
+          "name": null,
+          "structureTag": "bridge",
+          "wayIds": [
+            921980385,
+            800593500,
+            800593501,
+            165386536
+          ]
+        },
+        {
+          "name": null,
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            1357168917,
+            1357168919
+          ]
+        },
+        {
+          "name": "충무대로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            1379363243,
+            511894556
+          ]
+        },
+        {
+          "name": "감천로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            511894558,
+            795662493,
+            933949706,
+            1550934166,
+            1550934165,
+            1144632779,
+            1550934167
+          ]
+        },
+        {
+          "name": "을숙도대로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            1409934771,
+            1409934770,
+            1409934769,
+            666175298,
+            1409932033,
+            1409932034,
+            1409932035,
+            1409932036,
+            1409932037,
+            1409932038,
+            1150052940,
+            1154189393,
+            666175299
+          ]
+        },
+        {
+          "name": "다대로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            1371422624,
+            1371422623,
+            1371422625,
+            796477806,
+            1390741825,
+            1352322449,
+            796477807,
+            796477804,
+            796477805,
+            1453071715
+          ]
+        }
+      ],
+      "transitions": [
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-001",
+          "routeWayIndex": 0,
+          "before": {
+            "wayId": 627350922,
+            "name": "해운대해변로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "6",
+            "layerTag": null,
+            "onewayTag": null,
+            "highwayTag": "secondary"
+          },
+          "after": {
+            "wayId": 627350920,
+            "name": null,
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "secondary_link"
+          },
+          "reasons": [
+            "ramp_class_transition"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "5922221298",
+              "lonLat": [
+                129.1526721,
+                35.1580836
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-002",
+          "routeWayIndex": 1,
+          "before": {
+            "wayId": 627350920,
+            "name": null,
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "secondary_link"
+          },
+          "after": {
+            "wayId": 239279167,
+            "name": "동백로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "4",
+            "layerTag": null,
+            "onewayTag": null,
+            "highwayTag": "secondary"
+          },
+          "reasons": [
+            "ramp_class_transition"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "436837398",
+              "lonLat": [
+                129.1518727,
+                35.158446
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-021",
+          "routeWayIndex": 20,
+          "before": {
+            "wayId": 511894546,
+            "name": "해운대로394번길",
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "secondary"
+          },
+          "after": {
+            "wayId": 382760161,
+            "name": null,
+            "structureTag": "unclassified_surface",
+            "lanesTag": "1",
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "trunk_link"
+          },
+          "reasons": [
+            "ramp_class_transition"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "5006120255",
+              "lonLat": [
+                129.1385652,
+                35.1674256
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-022",
+          "routeWayIndex": 21,
+          "before": {
+            "wayId": 382760161,
+            "name": null,
+            "structureTag": "unclassified_surface",
+            "lanesTag": "1",
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "trunk_link"
+          },
+          "after": {
+            "wayId": 164606042,
+            "name": null,
+            "structureTag": "bridge",
+            "lanesTag": "1",
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk_link"
+          },
+          "reasons": [
+            "structure_tag_change",
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "5006120257",
+              "lonLat": [
+                129.1384479,
+                35.1671784
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-023",
+          "routeWayIndex": 22,
+          "before": {
+            "wayId": 164606042,
+            "name": null,
+            "structureTag": "bridge",
+            "lanesTag": "1",
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk_link"
+          },
+          "after": {
+            "wayId": 511890774,
+            "name": null,
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "lane_count_tag_change",
+            "layer_tag_change_not_measured_height",
+            "ramp_class_transition"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "436822349",
+              "lonLat": [
+                129.135213,
+                35.1647074
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-024",
+          "routeWayIndex": 23,
+          "before": {
+            "wayId": 511890774,
+            "name": null,
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 382760168,
+            "name": "광안대로",
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "3",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "436822335",
+              "lonLat": [
+                129.134438,
+                35.1606289
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-025",
+          "routeWayIndex": 24,
+          "before": {
+            "wayId": 382760168,
+            "name": "광안대로",
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "3",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 382760156,
+            "name": "광안대로",
+            "structureTag": "bridge",
+            "lanesTag": "4",
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "lane_count_tag_change",
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "3651280690",
+              "lonLat": [
+                129.1358012,
+                35.1588261
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-028",
+          "routeWayIndex": 27,
+          "before": {
+            "wayId": 580959067,
+            "name": "광안대로",
+            "structureTag": "bridge",
+            "lanesTag": "4",
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 382760546,
+            "name": "광안대로",
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "lane_count_tag_change"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "430543871",
+              "lonLat": [
+                129.1195487,
+                35.1372168
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-029",
+          "routeWayIndex": 28,
+          "before": {
+            "wayId": 382760546,
+            "name": "광안대로",
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 203971519,
+            "name": null,
+            "structureTag": "bridge",
+            "lanesTag": "4",
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "lane_count_tag_change",
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "2139840038",
+              "lonLat": [
+                129.1122319,
+                35.1359912
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-030",
+          "routeWayIndex": 29,
+          "before": {
+            "wayId": 203971519,
+            "name": null,
+            "structureTag": "bridge",
+            "lanesTag": "4",
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 382760164,
+            "name": null,
+            "structureTag": "unclassified_surface",
+            "lanesTag": "2",
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "structure_tag_change",
+            "lane_count_tag_change",
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "430543878",
+              "lonLat": [
+                129.1097601,
+                35.1343977
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-033",
+          "routeWayIndex": 32,
+          "before": {
+            "wayId": 511890777,
+            "name": "대연고가도로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "2",
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 77488347,
+            "name": "대연고가도로",
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "structure_tag_change",
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "430543880",
+              "lonLat": [
+                129.1071597,
+                35.1313995
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-034",
+          "routeWayIndex": 33,
+          "before": {
+            "wayId": 77488347,
+            "name": "대연고가도로",
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 77488352,
+            "name": "대연고가도로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "2",
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "structure_tag_change",
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "430543884",
+              "lonLat": [
+                129.103961,
+                35.1287181
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-038",
+          "routeWayIndex": 37,
+          "before": {
+            "wayId": 471302274,
+            "name": "신선로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 506566972,
+            "name": "신선대지하도로",
+            "structureTag": "tunnel",
+            "lanesTag": null,
+            "layerTag": "-1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "structure_tag_change",
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "4962751702",
+              "lonLat": [
+                129.0997322,
+                35.1243067
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-039",
+          "routeWayIndex": 38,
+          "before": {
+            "wayId": 506566972,
+            "name": "신선대지하도로",
+            "structureTag": "tunnel",
+            "lanesTag": null,
+            "layerTag": "-1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 165395422,
+            "name": "신선대지하도로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "structure_tag_change",
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "4962751680",
+              "lonLat": [
+                129.0953683,
+                35.1118414
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-041",
+          "routeWayIndex": 40,
+          "before": {
+            "wayId": 1571499164,
+            "name": "신선대지하도로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 506566959,
+            "name": "부산항대교접속고가도로",
+            "structureTag": "bridge",
+            "lanesTag": null,
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "structure_tag_change",
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "4962751676",
+              "lonLat": [
+                129.0934846,
+                35.1102218
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-042",
+          "routeWayIndex": 41,
+          "before": {
+            "wayId": 506566959,
+            "name": "부산항대교접속고가도로",
+            "structureTag": "bridge",
+            "lanesTag": null,
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 511890787,
+            "name": "부산항대교접속고가도로",
+            "structureTag": "bridge",
+            "lanesTag": null,
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "4962751687",
+              "lonLat": [
+                129.0826471,
+                35.1087256
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-050",
+          "routeWayIndex": 49,
+          "before": {
+            "wayId": 165386536,
+            "name": null,
+            "structureTag": "bridge",
+            "lanesTag": "1",
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 1357168917,
+            "name": null,
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "structure_tag_change",
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "5006341547",
+              "lonLat": [
+                129.0225932,
+                35.0797274
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-055",
+          "routeWayIndex": 54,
+          "before": {
+            "wayId": 511894558,
+            "name": "감천로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "4",
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "secondary"
+          },
+          "after": {
+            "wayId": 795662493,
+            "name": "감천로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "8",
+            "layerTag": null,
+            "onewayTag": "no",
+            "highwayTag": "secondary"
+          },
+          "reasons": [
+            "lane_count_tag_change"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "436810761",
+              "lonLat": [
+                129.0178587,
+                35.0794692
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-073",
+          "routeWayIndex": 72,
+          "before": {
+            "wayId": 1154189393,
+            "name": "을숙도대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "4",
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "secondary"
+          },
+          "after": {
+            "wayId": 666175299,
+            "name": "을숙도대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "3",
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "secondary"
+          },
+          "reasons": [
+            "lane_count_tag_change"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "1769221852",
+              "lonLat": [
+                128.9830546,
+                35.0850269
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-081",
+          "routeWayIndex": 80,
+          "before": {
+            "wayId": 796477807,
+            "name": "다대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "6",
+            "layerTag": null,
+            "onewayTag": null,
+            "highwayTag": "secondary"
+          },
+          "after": {
+            "wayId": 796477804,
+            "name": "다대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "5",
+            "layerTag": null,
+            "onewayTag": null,
+            "highwayTag": "secondary"
+          },
+          "reasons": [
+            "lane_count_tag_change"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "1769232739",
+              "lonLat": [
+                128.9709548,
+                35.0530123
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-082",
+          "routeWayIndex": 81,
+          "before": {
+            "wayId": 796477804,
+            "name": "다대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "5",
+            "layerTag": null,
+            "onewayTag": null,
+            "highwayTag": "secondary"
+          },
+          "after": {
+            "wayId": 796477805,
+            "name": "다대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "6",
+            "layerTag": null,
+            "onewayTag": null,
+            "highwayTag": "secondary"
+          },
+          "reasons": [
+            "lane_count_tag_change"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "436832884",
+              "lonLat": [
+                128.9709218,
+                35.0519231
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeOutboundThroughCandidate-083",
+          "routeWayIndex": 82,
+          "before": {
+            "wayId": 796477805,
+            "name": "다대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "6",
+            "layerTag": null,
+            "onewayTag": null,
+            "highwayTag": "secondary"
+          },
+          "after": {
+            "wayId": 1453071715,
+            "name": "다대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "7",
+            "layerTag": null,
+            "onewayTag": null,
+            "highwayTag": "secondary"
+          },
+          "reasons": [
+            "lane_count_tag_change"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "436832863",
+              "lonLat": [
+                128.9701339,
+                35.0495795
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        }
+      ]
+    },
+    {
+      "id": "viaGwanganBridgeReturnThroughCandidate",
+      "label": "다대포→해운대 (교량·지하 통과 후보)",
+      "candidateLengthMetres": 27850.5,
+      "corridorGroups": [
+        {
+          "name": "다대로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            1453071715,
+            796477805,
+            796477804,
+            796477807,
+            1352322449,
+            1390741825,
+            796477806,
+            1371422625,
+            1371422623,
+            1371422624
+          ]
+        },
+        {
+          "name": null,
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            1352322467
+          ]
+        },
+        {
+          "name": "을숙도대로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            37398831,
+            1150052941,
+            795539146,
+            1150052933
+          ]
+        },
+        {
+          "name": null,
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            1150052937
+          ]
+        },
+        {
+          "name": "감천지하차도",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            680031472
+          ]
+        },
+        {
+          "name": "감천지하차도",
+          "structureTag": "tunnel",
+          "wayIds": [
+            795662495
+          ]
+        },
+        {
+          "name": "천마지하도로",
+          "structureTag": "tunnel",
+          "wayIds": [
+            666175300
+          ]
+        },
+        {
+          "name": null,
+          "structureTag": "bridge",
+          "wayIds": [
+            520483445,
+            1546869065,
+            117608568,
+            165395423,
+            800593499,
+            800593498
+          ]
+        },
+        {
+          "name": "부산항대교접속고가도로",
+          "structureTag": "bridge",
+          "wayIds": [
+            374785779,
+            726084113,
+            511890791,
+            374785330,
+            511890789
+          ]
+        },
+        {
+          "name": "신선대지하도로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            506566957
+          ]
+        },
+        {
+          "name": "신선대지하도로",
+          "structureTag": "tunnel",
+          "wayIds": [
+            506566974
+          ]
+        },
+        {
+          "name": null,
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            506566976,
+            506755494
+          ]
+        },
+        {
+          "name": "대연고가도로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            506755491
+          ]
+        },
+        {
+          "name": "대연고가도로",
+          "structureTag": "bridge",
+          "wayIds": [
+            382760175
+          ]
+        },
+        {
+          "name": "대연고가도로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            382760169
+          ]
+        },
+        {
+          "name": null,
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            382760166
+          ]
+        },
+        {
+          "name": null,
+          "structureTag": "bridge",
+          "wayIds": [
+            374567857
+          ]
+        },
+        {
+          "name": "광안대로",
+          "structureTag": "bridge",
+          "wayIds": [
+            382760547,
+            1180482804,
+            580959068,
+            580959066,
+            164606888,
+            382760148
+          ]
+        },
+        {
+          "name": null,
+          "structureTag": "bridge",
+          "wayIds": [
+            382760145,
+            164606041
+          ]
+        },
+        {
+          "name": null,
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            489850849,
+            511894545
+          ]
+        },
+        {
+          "name": "해운대로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            1494561923,
+            1409934773,
+            1409934774,
+            1409934775,
+            1494558451,
+            1476056917,
+            1409934776,
+            1476056916
+          ]
+        },
+        {
+          "name": "동백로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            975133349,
+            239279167,
+            1418256964
+          ]
+        },
+        {
+          "name": "해운대해변로",
+          "structureTag": "unclassified_surface",
+          "wayIds": [
+            1126003976,
+            627350922
+          ]
+        }
+      ],
+      "transitions": [
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-001",
+          "routeWayIndex": 0,
+          "before": {
+            "wayId": 1453071715,
+            "name": "다대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "7",
+            "layerTag": null,
+            "onewayTag": null,
+            "highwayTag": "secondary"
+          },
+          "after": {
+            "wayId": 796477805,
+            "name": "다대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "6",
+            "layerTag": null,
+            "onewayTag": null,
+            "highwayTag": "secondary"
+          },
+          "reasons": [
+            "lane_count_tag_change"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "436832863",
+              "lonLat": [
+                128.9701339,
+                35.0495795
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-002",
+          "routeWayIndex": 1,
+          "before": {
+            "wayId": 796477805,
+            "name": "다대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "6",
+            "layerTag": null,
+            "onewayTag": null,
+            "highwayTag": "secondary"
+          },
+          "after": {
+            "wayId": 796477804,
+            "name": "다대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "5",
+            "layerTag": null,
+            "onewayTag": null,
+            "highwayTag": "secondary"
+          },
+          "reasons": [
+            "lane_count_tag_change"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "436832884",
+              "lonLat": [
+                128.9709218,
+                35.0519231
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-003",
+          "routeWayIndex": 2,
+          "before": {
+            "wayId": 796477804,
+            "name": "다대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "5",
+            "layerTag": null,
+            "onewayTag": null,
+            "highwayTag": "secondary"
+          },
+          "after": {
+            "wayId": 796477807,
+            "name": "다대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "6",
+            "layerTag": null,
+            "onewayTag": null,
+            "highwayTag": "secondary"
+          },
+          "reasons": [
+            "lane_count_tag_change"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "1769232739",
+              "lonLat": [
+                128.9709548,
+                35.0530123
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-010",
+          "routeWayIndex": 9,
+          "before": {
+            "wayId": 1371422624,
+            "name": "다대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": null,
+            "highwayTag": "secondary"
+          },
+          "after": {
+            "wayId": 1352322467,
+            "name": null,
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "secondary_link"
+          },
+          "reasons": [
+            "ramp_class_transition"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "12512219051",
+              "lonLat": [
+                128.9773883,
+                35.084693
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-011",
+          "routeWayIndex": 10,
+          "before": {
+            "wayId": 1352322467,
+            "name": null,
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "secondary_link"
+          },
+          "after": {
+            "wayId": 37398831,
+            "name": "을숙도대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "4",
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "secondary"
+          },
+          "reasons": [
+            "ramp_class_transition"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "12512219047",
+              "lonLat": [
+                128.9778831,
+                35.0850422
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-015",
+          "routeWayIndex": 14,
+          "before": {
+            "wayId": 1150052933,
+            "name": "을숙도대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "secondary"
+          },
+          "after": {
+            "wayId": 1150052937,
+            "name": null,
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "trunk_link"
+          },
+          "reasons": [
+            "ramp_class_transition"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "10698507094",
+              "lonLat": [
+                128.9927632,
+                35.0849126
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-016",
+          "routeWayIndex": 15,
+          "before": {
+            "wayId": 1150052937,
+            "name": null,
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "trunk_link"
+          },
+          "after": {
+            "wayId": 680031472,
+            "name": "감천지하차도",
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "ramp_class_transition"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "10698507081",
+              "lonLat": [
+                128.9928802,
+                35.0850071
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-017",
+          "routeWayIndex": 16,
+          "before": {
+            "wayId": 680031472,
+            "name": "감천지하차도",
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 795662495,
+            "name": "감천지하차도",
+            "structureTag": "tunnel",
+            "lanesTag": null,
+            "layerTag": "-1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "structure_tag_change",
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "6236940039",
+              "lonLat": [
+                128.996627,
+                35.0862417
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-019",
+          "routeWayIndex": 18,
+          "before": {
+            "wayId": 666175300,
+            "name": "천마지하도로",
+            "structureTag": "tunnel",
+            "lanesTag": null,
+            "layerTag": "-1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 520483445,
+            "name": null,
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "structure_tag_change",
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "5072928270",
+              "lonLat": [
+                129.0209121,
+                35.0802261
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-020",
+          "routeWayIndex": 19,
+          "before": {
+            "wayId": 520483445,
+            "name": null,
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 1546869065,
+            "name": null,
+            "structureTag": "bridge",
+            "lanesTag": "4",
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "lane_count_tag_change"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "6236940011",
+              "lonLat": [
+                129.0261884,
+                35.0788323
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-021",
+          "routeWayIndex": 20,
+          "before": {
+            "wayId": 1546869065,
+            "name": null,
+            "structureTag": "bridge",
+            "lanesTag": "4",
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 117608568,
+            "name": null,
+            "structureTag": "bridge",
+            "lanesTag": "3",
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "lane_count_tag_change"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "13282219130",
+              "lonLat": [
+                129.0265999,
+                35.0788915
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-026",
+          "routeWayIndex": 25,
+          "before": {
+            "wayId": 374785779,
+            "name": "부산항대교접속고가도로",
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 726084113,
+            "name": "부산항대교접속고가도로",
+            "structureTag": "bridge",
+            "lanesTag": "3",
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "lane_count_tag_change"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "6622062784",
+              "lonLat": [
+                129.0613692,
+                35.1025297
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-029",
+          "routeWayIndex": 28,
+          "before": {
+            "wayId": 374785330,
+            "name": "부산항대교접속고가도로",
+            "structureTag": "bridge",
+            "lanesTag": null,
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 511890789,
+            "name": "부산항대교접속고가도로",
+            "structureTag": "bridge",
+            "lanesTag": null,
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "4962751681",
+              "lonLat": [
+                129.0824791,
+                35.1086225
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-030",
+          "routeWayIndex": 29,
+          "before": {
+            "wayId": 511890789,
+            "name": "부산항대교접속고가도로",
+            "structureTag": "bridge",
+            "lanesTag": null,
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 506566957,
+            "name": "신선대지하도로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "2",
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "structure_tag_change",
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "4962751668",
+              "lonLat": [
+                129.0935811,
+                35.1101472
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-031",
+          "routeWayIndex": 30,
+          "before": {
+            "wayId": 506566957,
+            "name": "신선대지하도로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "2",
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 506566974,
+            "name": "신선대지하도로",
+            "structureTag": "tunnel",
+            "lanesTag": "2",
+            "layerTag": "-1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "structure_tag_change",
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "4962751667",
+              "lonLat": [
+                129.095469,
+                35.1117984
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-032",
+          "routeWayIndex": 31,
+          "before": {
+            "wayId": 506566974,
+            "name": "신선대지하도로",
+            "structureTag": "tunnel",
+            "lanesTag": "2",
+            "layerTag": "-1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 506566976,
+            "name": null,
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "structure_tag_change",
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "4962751703",
+              "lonLat": [
+                129.099816,
+                35.1242894
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-035",
+          "routeWayIndex": 34,
+          "before": {
+            "wayId": 506755491,
+            "name": "대연고가도로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "2",
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 382760175,
+            "name": "대연고가도로",
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "structure_tag_change",
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "3859789569",
+              "lonLat": [
+                129.1040119,
+                35.1286647
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-036",
+          "routeWayIndex": 35,
+          "before": {
+            "wayId": 382760175,
+            "name": "대연고가도로",
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 382760169,
+            "name": "대연고가도로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "2",
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "structure_tag_change",
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "3859789577",
+              "lonLat": [
+                129.1072365,
+                35.131358
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-038",
+          "routeWayIndex": 37,
+          "before": {
+            "wayId": 382760166,
+            "name": null,
+            "structureTag": "unclassified_surface",
+            "lanesTag": "2",
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 374567857,
+            "name": null,
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "structure_tag_change",
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "3859789584",
+              "lonLat": [
+                129.1098513,
+                35.1343535
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-040",
+          "routeWayIndex": 39,
+          "before": {
+            "wayId": 382760547,
+            "name": "광안대로",
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 1180482804,
+            "name": "광안대로",
+            "structureTag": "bridge",
+            "lanesTag": "4",
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "lane_count_tag_change"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "3859789632",
+              "lonLat": [
+                129.1192373,
+                35.1369717
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-044",
+          "routeWayIndex": 43,
+          "before": {
+            "wayId": 164606888,
+            "name": "광안대로",
+            "structureTag": "bridge",
+            "lanesTag": "4",
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 382760148,
+            "name": "광안대로",
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "lane_count_tag_change"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "436822334",
+              "lonLat": [
+                129.1350659,
+                35.1597606
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-045",
+          "routeWayIndex": 44,
+          "before": {
+            "wayId": 382760148,
+            "name": "광안대로",
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 382760145,
+            "name": null,
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "reasons": [
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "3859791489",
+              "lonLat": [
+                129.13396,
+                35.161667
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-046",
+          "routeWayIndex": 45,
+          "before": {
+            "wayId": 382760145,
+            "name": null,
+            "structureTag": "bridge",
+            "lanesTag": "2",
+            "layerTag": "2",
+            "onewayTag": "yes",
+            "highwayTag": "trunk"
+          },
+          "after": {
+            "wayId": 164606041,
+            "name": null,
+            "structureTag": "bridge",
+            "lanesTag": "1",
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk_link"
+          },
+          "reasons": [
+            "lane_count_tag_change",
+            "layer_tag_change_not_measured_height",
+            "ramp_class_transition"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "3859791512",
+              "lonLat": [
+                129.13657,
+                35.1652219
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-047",
+          "routeWayIndex": 46,
+          "before": {
+            "wayId": 164606041,
+            "name": null,
+            "structureTag": "bridge",
+            "lanesTag": "1",
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk_link"
+          },
+          "after": {
+            "wayId": 489850849,
+            "name": null,
+            "structureTag": "unclassified_surface",
+            "lanesTag": "1",
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk_link"
+          },
+          "reasons": [
+            "structure_tag_change"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "1794058510",
+              "lonLat": [
+                129.1390131,
+                35.1675989
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-048",
+          "routeWayIndex": 47,
+          "before": {
+            "wayId": 489850849,
+            "name": null,
+            "structureTag": "unclassified_surface",
+            "lanesTag": "1",
+            "layerTag": "1",
+            "onewayTag": "yes",
+            "highwayTag": "trunk_link"
+          },
+          "after": {
+            "wayId": 511894545,
+            "name": null,
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "secondary_link"
+          },
+          "reasons": [
+            "layer_tag_change_not_measured_height"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "5006120265",
+              "lonLat": [
+                129.1391425,
+                35.1679367
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-049",
+          "routeWayIndex": 48,
+          "before": {
+            "wayId": 511894545,
+            "name": null,
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "secondary_link"
+          },
+          "after": {
+            "wayId": 1494561923,
+            "name": "해운대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": null,
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "secondary"
+          },
+          "reasons": [
+            "ramp_class_transition"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "5265397196",
+              "lonLat": [
+                129.1395522,
+                35.1682339
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-055",
+          "routeWayIndex": 54,
+          "before": {
+            "wayId": 1476056917,
+            "name": "해운대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "3",
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "secondary"
+          },
+          "after": {
+            "wayId": 1409934776,
+            "name": "해운대로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "4",
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "secondary"
+          },
+          "reasons": [
+            "lane_count_tag_change"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "13539890035",
+              "lonLat": [
+                129.1448264,
+                35.1629359
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        },
+        {
+          "id": "viaGwanganBridgeReturnThroughCandidate-058",
+          "routeWayIndex": 57,
+          "before": {
+            "wayId": 975133349,
+            "name": "동백로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "2",
+            "layerTag": null,
+            "onewayTag": "yes",
+            "highwayTag": "secondary"
+          },
+          "after": {
+            "wayId": 239279167,
+            "name": "동백로",
+            "structureTag": "unclassified_surface",
+            "lanesTag": "4",
+            "layerTag": null,
+            "onewayTag": null,
+            "highwayTag": "secondary"
+          },
+          "reasons": [
+            "lane_count_tag_change"
+          ],
+          "sharedNodeCandidates": [
+            {
+              "nodeId": "436790085",
+              "lonLat": [
+                129.1493012,
+                35.1602085
+              ]
+            }
+          ],
+          "uniqueSharedNode": true,
+          "streetviewVerified": false,
+          "review": "실제 구조, 방향별 차선과 접속 확인"
+        }
+      ]
+    }
+  ]
+}

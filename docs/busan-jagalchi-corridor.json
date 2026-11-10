@@ -1,0 +1,681 @@
+{
+  "researchSection": 88,
+  "sourceUrl": "https://api.openstreetmap.org/api/0.6/way/37402432/full",
+  "sourceType": "OSM source tags, not official traffic rules",
+  "wayId": 37402432,
+  "tags": {
+    "highway": "secondary",
+    "lanes": "1",
+    "name": "자갈치로",
+    "name:en": "Jagalchi-ro",
+    "name:ja": "チャガルチ路",
+    "name:ko": "자갈치로",
+    "name:zh": "札嘎其路",
+    "oneway": "yes",
+    "oneway:bicycle": "no",
+    "surface": "asphalt"
+  },
+  "nodeIds": [
+    "2472602595",
+    "2472602609",
+    "436869143",
+    "2472602597",
+    "436798112",
+    "2472552641",
+    "4925767229",
+    "436862763",
+    "2472552671",
+    "899972324",
+    "436869148",
+    "8656234075",
+    "8656234076",
+    "4912439880"
+  ],
+  "coordinates": [
+    [
+      129.024463,
+      35.0963961
+    ],
+    [
+      129.0250718,
+      35.0962827
+    ],
+    [
+      129.0255789,
+      35.0962097
+    ],
+    [
+      129.0258938,
+      35.0963162
+    ],
+    [
+      129.0262086,
+      35.0964208
+    ],
+    [
+      129.0269707,
+      35.0966245
+    ],
+    [
+      129.0274007,
+      35.096735
+    ],
+    [
+      129.0284677,
+      35.0969715
+    ],
+    [
+      129.0295506,
+      35.0972254
+    ],
+    [
+      129.0307355,
+      35.0974783
+    ],
+    [
+      129.0320959,
+      35.097538
+    ],
+    [
+      129.0329964,
+      35.0975698
+    ],
+    [
+      129.0332175,
+      35.0975826
+    ],
+    [
+      129.0333505,
+      35.0975989
+    ]
+  ],
+  "candidateRole": "충무대로에서 구덕로로 이어지는 원도심 복귀 경로 일부",
+  "sourceDirection": "원본 노드 순서상 서쪽에서 동쪽으로 진행; oneway=yes",
+  "laneCountVerified": false,
+  "officialRestrictionVerified": false,
+  "evidenceConflict": {
+    "sourceLaneTag": "1",
+    "secondarySearchClaim": "비공식 검색 발췌는 편도2차로라고 주장",
+    "resolution": "2026년10월 본선 거리뷰에서 흰 점선으로 나뉜 두 공간을 관찰했다. OSM lanes=1을 전 구간 형상으로 채택하지 않으며 공간별 운용은 추가 확인한다."
+  },
+  "nextObservationTargets": [
+    "충무대로에서 자갈치로 진입 교차로",
+    "시장 구간 일반차 통과 및 적재·정차 공간",
+    "구덕로로 복귀하는 동측 접속부"
+  ],
+  "limitations": [
+    "자전거 예외 oneway:bicycle=no를 자동차 양방향 허용으로 적용하지 않는다.",
+    "보행 상업 공간과 자동차 통과 차로를 구별한다.",
+    "공식 검색에서 상시 통행 방향·차로 수의 직접 근거를 확보하지 못함."
+  ],
+  "adjacentStreetview": [
+    {
+      "panoId": "Z0soV95cYQIwtPfCoY6QTg",
+      "captureMonth": "2024-03",
+      "displayArea": "부산 중구 부평동1가",
+      "heading": -14,
+      "url": "https://map.naver.com/p/search/부산%20자갈치로?p=Z0soV95cYQIwtPfCoY6QTg,-14,10,80,Float",
+      "observed": [
+        "넓은 콘크리트 포장과 노란 노면 글자, 주차 차량, 녹색 울타리가 보인다.",
+        "건너편은 낮은 시장 점포와 천막형 차양, 그 뒤 중층 건물과 일부 고층군이다."
+      ],
+      "classification": "해안측 포장 공간의 인접 관찰; 자갈치로 본선으로 확인되지 않음",
+      "roadLaneEvidence": false,
+      "publicVehicleAccessVerified": false
+    }
+  ],
+  "mainRoadStreetview": {
+    "researchSection": 90,
+    "panoId": "uwM8BIyPmzI8EzvS5LLDCA",
+    "captureMonth": "2026-10",
+    "displayArea": "자갈치로·부산 중구 남포동6가",
+    "heading": 61.35,
+    "url": "https://map.naver.com/p/search/부산%20자갈치로?p=uwM8BIyPmzI8EzvS5LLDCA,61.35,10,80,Float",
+    "observed": [
+      "흰 점선 한 줄이 차도 공간을 둘로 나누는 구간이다.",
+      "도로변에30 숫자의 원형 표지가 보인다.",
+      "노란 가장자리 선, 보도와 낮은 상가·차양·중층 건물이 가까이 붙어 있다.",
+      "상점 앞 적재물과 차량이 일부 가장자리 시야를 가린다."
+    ],
+    "limits": [
+      "두 공간의 차량 종류별 이용·정차 허용은 미확정",
+      "점선과30표지 관찰을 도로 전체 차로 수·현행 속도 규제 전수 확인으로 확대하지 않는다.",
+      "차량이 보이는 방향만으로 일방통행을 확정하지 않는다.",
+      "진입부·출구 신호와 회전 허용은 아직 미확인"
+    ]
+  },
+  "junctionStreetviews": [
+    {
+      "panoId": "7vULhO1MIyFUX5Imq-YzSg",
+      "heading": 61.35,
+      "captureMonth": "2026-10",
+      "observed": "점선으로 나뉜 차도 앞에 횡단보도가 있고, 노면 화살표와 X 표시가 함께 보인다. 방향 규제 문구 전체는 판독하지 않아 통행 방향 증거로 확정하지 않는다.",
+      "url": "https://map.naver.com/p/search/부산%20자갈치로?p=7vULhO1MIyFUX5Imq-YzSg,61.35,10,80,Float"
+    },
+    {
+      "panoId": "Cha-w-81Hld_2hkiIqEjww",
+      "heading": 61.35,
+      "captureMonth": "2026-10",
+      "observed": "노란 사선 경계의 교차 공간과 본선·옆길 횡단보도가 보인다. 모서리에 유리창이 반복된 중층 상가와 편의점, 건물 전면 주차 차량이 있다. 반대쪽은 공사 가림 시설이다.",
+      "url": "https://map.naver.com/p/search/부산%20자갈치로?p=Cha-w-81Hld_2hkiIqEjww,61.35,10,80,Float"
+    }
+  ],
+  "junctionModelingDecision": "시장 본선에서 옆길로 연결되는 교차 공간과 횡단보도·모서리 건물을 보존한다. 회전 허용·공사 이후 단면·노면 규제 의미는 미확정.",
+  "eastwardStreetviews": [
+    {
+      "panoId": "aApl-0-m4K_tmSgwdDdycQ",
+      "observed": "교차로 이후에도 흰 점선 한 줄이 두 차도 공간을 나눈다. 왼쪽 긴 중층 건물의 하부에 낮은 점포·차양이 연속하고 오른쪽은 주차장 표지가 있는 건물과 공사 경계다.",
+      "captureMonth": "2026-10",
+      "heading": 61.35,
+      "url": "https://map.naver.com/p/search/부산%20자갈치로?p=aApl-0-m4K_tmSgwdDdycQ,61.35,10,80,Float",
+      "researchSection": 92
+    },
+    {
+      "panoId": "iEkqa6TcfoINahmcewRKlQ",
+      "observed": "긴 중층 건물의 반복 창과 지상층 점포·차양이 이어진다. 점선·노란 가장자리 선과 좁은 보도가 보이며 일부 차량이 점포 앞 가장자리 공간에 서 있다.",
+      "captureMonth": "2026-10",
+      "heading": 61.35,
+      "url": "https://map.naver.com/p/search/부산%20자갈치로?p=iEkqa6TcfoINahmcewRKlQ,61.35,10,80,Float",
+      "researchSection": 92
+    }
+  ],
+  "eastwardModelingDecision": "시장 구간은 긴 중층 건물 덩어리+반복 창+지상층 차양으로 인상을 만든다. 개별 적재물·소품 전수 재현은 제외. 화면 위 장소명 겹침은 실제 간판과 구분한다.",
+  "endpointSourceAudit": {
+    "researchSection": 93,
+    "endpoints": [
+      {
+        "side": "west",
+        "nodeId": "2472602595",
+        "sourceUrl": "https://api.openstreetmap.org/api/0.6/node/2472602595/ways",
+        "retrievedAt": "2026-11-06T12:43:18.081987+00:00",
+        "cacheFile": "C:\\c\\Github\\PleosDemo-local-backups\\busan-research\\jagalchi-west-endpoint-ways.xml",
+        "ways": [
+          {
+            "wayId": 37402432,
+            "tags": {
+              "highway": "secondary",
+              "lanes": "1",
+              "name": "자갈치로",
+              "name:en": "Jagalchi-ro",
+              "name:ja": "チャガルチ路",
+              "name:ko": "자갈치로",
+              "name:zh": "札嘎其路",
+              "oneway": "yes",
+              "oneway:bicycle": "no",
+              "surface": "asphalt"
+            },
+            "nodePositions": [
+              0
+            ],
+            "nodeCount": 14,
+            "adjacentNodeIds": [
+              "2472602609"
+            ],
+            "endpointRole": "start"
+          },
+          {
+            "wayId": 239486535,
+            "tags": {
+              "highway": "secondary_link",
+              "lanes": "3",
+              "oneway": "yes",
+              "surface": "asphalt"
+            },
+            "nodePositions": [
+              1
+            ],
+            "nodeCount": 2,
+            "adjacentNodeIds": [
+              "2472602601"
+            ],
+            "endpointRole": "end"
+          },
+          {
+            "wayId": 933949709,
+            "tags": {
+              "highway": "secondary",
+              "lanes": "1",
+              "name": "구덕로",
+              "name:en": "Gudeok-ro",
+              "name:ko": "구덕로",
+              "oneway": "yes",
+              "surface": "asphalt"
+            },
+            "nodePositions": [
+              0
+            ],
+            "nodeCount": 5,
+            "adjacentNodeIds": [
+              "8656234051"
+            ],
+            "endpointRole": "start"
+          },
+          {
+            "wayId": 933949712,
+            "tags": {
+              "highway": "secondary",
+              "lanes": "8",
+              "name": "충무대로",
+              "name:en": "Chungmu-daero",
+              "name:ja": "忠武大路",
+              "name:ko": "충무대로",
+              "name:zh": "忠武大路",
+              "oneway": "no",
+              "surface": "asphalt"
+            },
+            "nodePositions": [
+              1
+            ],
+            "nodeCount": 8,
+            "adjacentNodeIds": [
+              "8656234047",
+              "8656234054"
+            ],
+            "endpointRole": "interior"
+          }
+        ]
+      },
+      {
+        "side": "east",
+        "nodeId": "4912439880",
+        "sourceUrl": "https://api.openstreetmap.org/api/0.6/node/4912439880/ways",
+        "retrievedAt": "2026-11-06T12:43:18.066807+00:00",
+        "cacheFile": "C:\\c\\Github\\PleosDemo-local-backups\\busan-research\\jagalchi-east-endpoint-ways.xml",
+        "ways": [
+          {
+            "wayId": 37402432,
+            "tags": {
+              "highway": "secondary",
+              "lanes": "1",
+              "name": "자갈치로",
+              "name:en": "Jagalchi-ro",
+              "name:ja": "チャガルチ路",
+              "name:ko": "자갈치로",
+              "name:zh": "札嘎其路",
+              "oneway": "yes",
+              "oneway:bicycle": "no",
+              "surface": "asphalt"
+            },
+            "nodePositions": [
+              13
+            ],
+            "nodeCount": 14,
+            "adjacentNodeIds": [
+              "8656234076"
+            ],
+            "endpointRole": "end"
+          },
+          {
+            "wayId": 534305201,
+            "tags": {
+              "highway": "primary",
+              "lanes": "4",
+              "name": "구덕로",
+              "name:en": "Gudeok-ro",
+              "name:ja": "九徳路",
+              "name:ko": "구덕로",
+              "name:zh": "九德路",
+              "oneway": "yes",
+              "ref": "2;77",
+              "surface": "asphalt"
+            },
+            "nodePositions": [
+              16
+            ],
+            "nodeCount": 28,
+            "adjacentNodeIds": [
+              "7442361302",
+              "8656234068"
+            ],
+            "endpointRole": "interior"
+          }
+        ]
+      }
+    ],
+    "legalTurnsVerified": false,
+    "physicalGeometryVerified": false,
+    "limitations": "Shared source nodes only. No turn relations, signal phases, lane geometry or current vehicle access verified."
+  },
+  "endpointRestrictionAudit": {
+    "researchSection": 94,
+    "queries": [
+      {
+        "sourceUrl": "https://api.openstreetmap.org/api/0.6/node/2472602595/relations",
+        "cacheFile": "C:\\c\\Github\\PleosDemo-local-backups\\busan-research\\jagalchi-node-2472602595-relations.xml",
+        "retrievedAt": "2026-11-06T12:44:37.089337+00:00",
+        "restrictionRelations": []
+      },
+      {
+        "sourceUrl": "https://api.openstreetmap.org/api/0.6/node/4912439880/relations",
+        "cacheFile": "C:\\c\\Github\\PleosDemo-local-backups\\busan-research\\jagalchi-node-4912439880-relations.xml",
+        "retrievedAt": "2026-11-06T12:44:37.094424+00:00",
+        "restrictionRelations": []
+      },
+      {
+        "sourceUrl": "https://api.openstreetmap.org/api/0.6/way/239486535/relations",
+        "cacheFile": "C:\\c\\Github\\PleosDemo-local-backups\\busan-research\\jagalchi-way-239486535-relations.xml",
+        "retrievedAt": "2026-11-06T12:44:37.090904+00:00",
+        "restrictionRelations": [
+          {
+            "id": "12616901",
+            "tags": {
+              "restriction": "no_u_turn",
+              "type": "restriction"
+            },
+            "members": [
+              {
+                "type": "way",
+                "ref": "933949708",
+                "role": "from"
+              },
+              {
+                "type": "node",
+                "ref": "2472602601",
+                "role": "via"
+              },
+              {
+                "type": "way",
+                "ref": "239486535",
+                "role": "to"
+              }
+            ]
+          },
+          {
+            "id": "12616902",
+            "tags": {
+              "restriction": "no_u_turn",
+              "type": "restriction"
+            },
+            "members": [
+              {
+                "type": "way",
+                "ref": "933949709",
+                "role": "from"
+              },
+              {
+                "type": "node",
+                "ref": "2472602601",
+                "role": "via"
+              },
+              {
+                "type": "way",
+                "ref": "239486535",
+                "role": "to"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceUrl": "https://api.openstreetmap.org/api/0.6/way/37402432/relations",
+        "cacheFile": "C:\\c\\Github\\PleosDemo-local-backups\\busan-research\\jagalchi-way-37402432-relations.xml",
+        "retrievedAt": "2026-11-06T12:44:37.092463+00:00",
+        "restrictionRelations": []
+      },
+      {
+        "sourceUrl": "https://api.openstreetmap.org/api/0.6/way/534305201/relations",
+        "cacheFile": "C:\\c\\Github\\PleosDemo-local-backups\\busan-research\\jagalchi-way-534305201-relations.xml",
+        "retrievedAt": "2026-11-06T12:44:38.664835+00:00",
+        "restrictionRelations": [
+          {
+            "id": "19035765",
+            "tags": {
+              "restriction": "no_right_turn",
+              "type": "restriction"
+            },
+            "members": [
+              {
+                "type": "way",
+                "ref": "534305201",
+                "role": "from"
+              },
+              {
+                "type": "node",
+                "ref": "436460516",
+                "role": "via"
+              },
+              {
+                "type": "way",
+                "ref": "1381084674",
+                "role": "to"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceUrl": "https://api.openstreetmap.org/api/0.6/way/933949709/relations",
+        "cacheFile": "C:\\c\\Github\\PleosDemo-local-backups\\busan-research\\jagalchi-way-933949709-relations.xml",
+        "retrievedAt": "2026-11-06T12:44:37.803871+00:00",
+        "restrictionRelations": [
+          {
+            "id": "12616902",
+            "tags": {
+              "restriction": "no_u_turn",
+              "type": "restriction"
+            },
+            "members": [
+              {
+                "type": "way",
+                "ref": "933949709",
+                "role": "from"
+              },
+              {
+                "type": "node",
+                "ref": "2472602601",
+                "role": "via"
+              },
+              {
+                "type": "way",
+                "ref": "239486535",
+                "role": "to"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceUrl": "https://api.openstreetmap.org/api/0.6/way/933949712/relations",
+        "cacheFile": "C:\\c\\Github\\PleosDemo-local-backups\\busan-research\\jagalchi-way-933949712-relations.xml",
+        "retrievedAt": "2026-11-06T12:44:37.804906+00:00",
+        "restrictionRelations": [
+          {
+            "id": "12616900",
+            "tags": {
+              "restriction": "no_left_turn",
+              "type": "restriction"
+            },
+            "members": [
+              {
+                "type": "way",
+                "ref": "933949712",
+                "role": "from"
+              },
+              {
+                "type": "node",
+                "ref": "436460505",
+                "role": "via"
+              },
+              {
+                "type": "way",
+                "ref": "933949708",
+                "role": "to"
+              }
+            ]
+          },
+          {
+            "id": "12616903",
+            "tags": {
+              "restriction": "no_left_turn",
+              "type": "restriction"
+            },
+            "members": [
+              {
+                "type": "way",
+                "ref": "933949711",
+                "role": "from"
+              },
+              {
+                "type": "node",
+                "ref": "8656234054",
+                "role": "via"
+              },
+              {
+                "type": "way",
+                "ref": "933949712",
+                "role": "to"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "uniqueRestrictionRelations": [
+      {
+        "id": "12616901",
+        "tags": {
+          "restriction": "no_u_turn",
+          "type": "restriction"
+        },
+        "members": [
+          {
+            "type": "way",
+            "ref": "933949708",
+            "role": "from"
+          },
+          {
+            "type": "node",
+            "ref": "2472602601",
+            "role": "via"
+          },
+          {
+            "type": "way",
+            "ref": "239486535",
+            "role": "to"
+          }
+        ]
+      },
+      {
+        "id": "12616902",
+        "tags": {
+          "restriction": "no_u_turn",
+          "type": "restriction"
+        },
+        "members": [
+          {
+            "type": "way",
+            "ref": "933949709",
+            "role": "from"
+          },
+          {
+            "type": "node",
+            "ref": "2472602601",
+            "role": "via"
+          },
+          {
+            "type": "way",
+            "ref": "239486535",
+            "role": "to"
+          }
+        ]
+      },
+      {
+        "id": "19035765",
+        "tags": {
+          "restriction": "no_right_turn",
+          "type": "restriction"
+        },
+        "members": [
+          {
+            "type": "way",
+            "ref": "534305201",
+            "role": "from"
+          },
+          {
+            "type": "node",
+            "ref": "436460516",
+            "role": "via"
+          },
+          {
+            "type": "way",
+            "ref": "1381084674",
+            "role": "to"
+          }
+        ]
+      },
+      {
+        "id": "12616900",
+        "tags": {
+          "restriction": "no_left_turn",
+          "type": "restriction"
+        },
+        "members": [
+          {
+            "type": "way",
+            "ref": "933949712",
+            "role": "from"
+          },
+          {
+            "type": "node",
+            "ref": "436460505",
+            "role": "via"
+          },
+          {
+            "type": "way",
+            "ref": "933949708",
+            "role": "to"
+          }
+        ]
+      },
+      {
+        "id": "12616903",
+        "tags": {
+          "restriction": "no_left_turn",
+          "type": "restriction"
+        },
+        "members": [
+          {
+            "type": "way",
+            "ref": "933949711",
+            "role": "from"
+          },
+          {
+            "type": "node",
+            "ref": "8656234054",
+            "role": "via"
+          },
+          {
+            "type": "way",
+            "ref": "933949712",
+            "role": "to"
+          }
+        ]
+      }
+    ],
+    "legalTurnsVerified": false,
+    "limitations": "Relations referencing incident ways may apply elsewhere. Missing restrictions do not prove permitted turns. Source data is not an official traffic regulation."
+  },
+  "officialHistoricalLaneEvidence": {
+    "researchSection": 95,
+    "sourceUrl": "https://www.busan.go.kr/nbtnewsBU/1488030",
+    "title": "부산시, 가로변 버스전용차로 효율화… 개편 시행",
+    "publicationPeriod": "2021-05 (exact page date not retrieved)",
+    "accessLevel": "Official-domain search extraction read; direct page open failed twice",
+    "retrievedDate": "2026-11-06",
+    "paraphrase": "2021년 부산시 개편 안내는 자갈치로를 2차선 일방통행 구조로 설명하며 해당 가로변 버스전용차로 폐지를 발표했다.",
+    "modelingDecision": "2026년 거리뷰의 흰 점선 두 공간 구분과 과거 공식 설명을 함께 고려해 두 차로 형태를 골격 후보로 삼는다. OSM lanes=1을 도로 폭에 그대로 적용하지 않는다. 과거 버스전용차로를 현행 전용차로로 재현하지 않는다.",
+    "currentRulesVerified": false,
+    "limits": [
+      "2021년 정책 발표로 2026년 전 구간 차로 운영을 확정하지 않는다.",
+      "동쪽 합류와 서쪽 진입 차선 및 현재 통행 방향은 현장 확인이 남는다.",
+      "공식 자료의 길이 1km는 운영구간 설명이며 OSM 단일 way 길이로 사용하지 않는다."
+    ]
+  },
+  "officialParkingContext": {
+    "sourceUrl": "https://www.bsjunggu.go.kr/index.junggu?menuCd=DOM_000000111004004000",
+    "pageLastModified": "2025-10-27",
+    "finding": "중구청 주민신고제 안내는 자갈치로와 자갈치해안로를 상습 불법 주정차 도로로 분류한다.",
+    "modelingDecision": "거리뷰 정차 차량을 근거로 차도 가장자리 전체를 상시 합법 주차 공간으로 만들지 않는다.",
+    "limits": "신고 운영시간 예외는 주차 허용 근거가 아니다. 개별 정차 공간 규제는 별도 확인한다."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "researchSection": 107,
+  "chains": [
+    {
+      "chain": [
+        795662495,
+        666175300
+      ],
+      "planarLengthM": 2478.8944238918552,
+      "draftAverageGradePercent": 0.35955591897854533,
+      "endpointAnchorsMatchExactly": true
+    },
+    {
+      "chain": [
+        666175301,
+        680031471
+      ],
+      "planarLengthM": 2493.5999175225215,
+      "draftAverageGradePercent": 0.4080608920720909,
+      "endpointAnchorsMatchExactly": true
+    }
+  ],
+  "guideCount": 4,
+  "limitations": [
+    "No measured portal or internal alignment",
+    "No vertical curves, road width, tunnel shell, clearance or colliders",
+    "Not yet imported into Unity scene",
+    "Do not infer real tunnel grade from draft slope"
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "status": "reference_only_not_lane_verified",
+  "sourceGeometry": "docs\\concepts\\busan-major-road-geography.json",
+  "officialSource": "https://www.busan.go.kr/news/snsbusan01/view?dataNo=55010&gugun=Prev",
+  "officialFacts": {
+    "elevatedRoadMetres": 800,
+    "underpassMetres": 1800,
+    "approachRoadMetres": 440,
+    "totalLanesBothDirections": 4,
+    "throughConnection": "광안대교–신선대지하차도–부산항대교"
+  },
+  "modelingRule": "통과 본선과 지상 교차로는 분리한다. 공유 노드 없는 평면 교차를 연결하지 않는다. 지하차도 1800m를 전 구간 덮개 길이로 해석하지 않는다.",
+  "ways": [
+    {
+      "wayId": 165395422,
+      "tags": {
+        "expressway": "yes",
+        "highway": "trunk",
+        "name": "신선대지하도로",
+        "name:en": "Sinseondaejihado-ro",
+        "name:ko": "신선대지하도로",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "endpoints": [
+        {
+          "nodeId": "4962751680",
+          "adjacentWays": [
+            {
+              "wayId": 506566972,
+              "name": "신선대지하도로",
+              "tags": {
+                "expressway": "yes",
+                "highway": "trunk",
+                "layer": "-1",
+                "name": "신선대지하도로",
+                "name:en": "Sinseondaejihado-ro",
+                "name:ko": "신선대지하도로",
+                "oneway": "yes",
+                "surface": "asphalt",
+                "tunnel": "yes"
+              }
+            }
+          ]
+        },
+        {
+          "nodeId": "4962751692",
+          "adjacentWays": [
+            {
+              "wayId": 506566970,
+              "name": null,
+              "tags": {
+                "highway": "trunk_link",
+                "oneway": "yes"
+              }
+            },
+            {
+              "wayId": 1571499164,
+              "name": "신선대지하도로",
+              "tags": {
+                "expressway": "yes",
+                "highway": "trunk",
+                "name": "신선대지하도로",
+                "name:en": "Sinseondaejihado-ro",
+                "name:ko": "신선대지하도로",
+                "oneway": "yes",
+                "surface": "asphalt",
+                "toll": "yes"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wayId": 506566957,
+      "tags": {
+        "expressway": "yes",
+        "highway": "trunk",
+        "lane_markings": "yes",
+        "lanes": "2",
+        "layer": "2",
+        "name": "신선대지하도로",
+        "name:en": "Sinseondaejihado-ro",
+        "name:ko": "신선대지하도로",
+        "oneway": "yes",
+        "surface": "asphalt",
+        "toll": "yes"
+      },
+      "endpoints": [
+        {
+          "nodeId": "4962751668",
+          "adjacentWays": [
+            {
+              "wayId": 511890789,
+              "name": "부산항대교접속고가도로",
+              "tags": {
+                "alt_name:ko": "북항대교",
+                "bridge": "yes",
+                "bridge:name": "부산항대교접속고가교",
+                "expressway": "yes",
+                "highway": "trunk",
+                "layer": "1",
+                "name": "부산항대교접속고가도로",
+                "name:el": "Γέφυρα Μπούσανχανγκ",
+                "name:en": "Busanhangdaegyojeopsokgogado-ro",
+                "name:ko": "부산항대교접속고가도로",
+                "oneway": "yes",
+                "surface": "asphalt",
+                "toll": "yes"
+              }
+            }
+          ]
+        },
+        {
+          "nodeId": "4962751667",
+          "adjacentWays": [
+            {
+              "wayId": 506566974,
+              "name": "신선대지하도로",
+              "tags": {
+                "expressway": "yes",
+                "highway": "trunk",
+                "lane_markings": "yes",
+                "lanes": "2",
+                "layer": "-1",
+                "maxheight": "4.5",
+                "name": "신선대지하도로",
+                "name:en": "Sinseondaejihado-ro",
+                "name:ko": "신선대지하도로",
+                "oneway": "yes",
+                "surface": "asphalt",
+                "toll": "yes",
+                "tunnel": "yes"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wayId": 506566972,
+      "tags": {
+        "expressway": "yes",
+        "highway": "trunk",
+        "layer": "-1",
+        "name": "신선대지하도로",
+        "name:en": "Sinseondaejihado-ro",
+        "name:ko": "신선대지하도로",
+        "oneway": "yes",
+        "surface": "asphalt",
+        "tunnel": "yes"
+      },
+      "endpoints": [
+        {
+          "nodeId": "4962751702",
+          "adjacentWays": [
+            {
+              "wayId": 471302274,
+              "name": "신선로",
+              "tags": {
+                "expressway": "yes",
+                "highway": "trunk",
+                "name": "신선로",
+                "name:en": "Sinseon-ro",
+                "name:ko": "신선로",
+                "oneway": "yes",
+                "surface": "asphalt"
+              }
+            }
+          ]
+        },
+        {
+          "nodeId": "4962751680",
+          "adjacentWays": [
+            {
+              "wayId": 165395422,
+              "name": "신선대지하도로",
+              "tags": {
+                "expressway": "yes",
+                "highway": "trunk",
+                "name": "신선대지하도로",
+                "name:en": "Sinseondaejihado-ro",
+                "name:ko": "신선대지하도로",
+                "oneway": "yes",
+                "surface": "asphalt"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wayId": 506566974,
+      "tags": {
+        "expressway": "yes",
+        "highway": "trunk",
+        "lane_markings": "yes",
+        "lanes": "2",
+        "layer": "-1",
+        "maxheight": "4.5",
+        "name": "신선대지하도로",
+        "name:en": "Sinseondaejihado-ro",
+        "name:ko": "신선대지하도로",
+        "oneway": "yes",
+        "surface": "asphalt",
+        "toll": "yes",
+        "tunnel": "yes"
+      },
+      "endpoints": [
+        {
+          "nodeId": "4962751667",
+          "adjacentWays": [
+            {
+              "wayId": 506566957,
+              "name": "신선대지하도로",
+              "tags": {
+                "expressway": "yes",
+                "highway": "trunk",
+                "lane_markings": "yes",
+                "lanes": "2",
+                "layer": "2",
+                "name": "신선대지하도로",
+                "name:en": "Sinseondaejihado-ro",
+                "name:ko": "신선대지하도로",
+                "oneway": "yes",
+                "surface": "asphalt",
+                "toll": "yes"
+              }
+            }
+          ]
+        },
+        {
+          "nodeId": "4962751703",
+          "adjacentWays": [
+            {
+              "wayId": 506566976,
+              "name": null,
+              "tags": {
+                "expressway": "yes",
+                "highway": "trunk",
+                "oneway": "yes",
+                "surface": "asphalt",
+                "toll": "yes"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wayId": 1571499164,
+      "tags": {
+        "expressway": "yes",
+        "highway": "trunk",
+        "name": "신선대지하도로",
+        "name:en": "Sinseondaejihado-ro",
+        "name:ko": "신선대지하도로",
+        "oneway": "yes",
+        "surface": "asphalt",
+        "toll": "yes"
+      },
+      "endpoints": [
+        {
+          "nodeId": "4962751692",
+          "adjacentWays": [
+            {
+              "wayId": 165395422,
+              "name": "신선대지하도로",
+              "tags": {
+                "expressway": "yes",
+                "highway": "trunk",
+                "name": "신선대지하도로",
+                "name:en": "Sinseondaejihado-ro",
+                "name:ko": "신선대지하도로",
+                "oneway": "yes",
+                "surface": "asphalt"
+              }
+            },
+            {
+              "wayId": 506566970,
+              "name": null,
+              "tags": {
+                "highway": "trunk_link",
+                "oneway": "yes"
+              }
+            }
+          ]
+        },
+        {
+          "nodeId": "4962751676",
+          "adjacentWays": [
+            {
+              "wayId": 506566959,
+              "name": "부산항대교접속고가도로",
+              "tags": {
+                "alt_name:ko": "북항대교",
+                "bridge": "yes",
+                "bridge:name": "부산항대교접속고가교",
+                "expressway": "yes",
+                "highway": "trunk",
+                "layer": "1",
+                "name": "부산항대교접속고가도로",
+                "name:el": "Γέφυρα Μπούσανχανγκ",
+                "name:en": "Busanhangdaegyojeopsokgogado-ro",
+                "name:ko": "부산항대교접속고가도로",
+                "oneway": "yes",
+                "surface": "asphalt",
+                "toll": "yes"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "unverified": [
+    "현재 차로별 분기와 합류",
+    "고가와 지하차도 입출구의 정확한 높이",
+    "실제 덮개 구간 길이",
+    "2026년 통행 규정"
+  ],
+  "streetviewObservations": [
+    {
+      "panoId": "5SW5lUsjSm2bWe9ymCOc3w",
+      "captureMonth": "2026-05",
+      "visibleRoadLabel": "신선로",
+      "surfaceObserved": true,
+      "section": 58
+    },
+    {
+      "panoId": "N4o68dYKHeRIi5CKDDCfgQ",
+      "captureMonth": "2026-05",
+      "visibleRoadLabel": "신선대지하도로",
+      "surfaceObserved": true,
+      "section": 58
+    },
+    {
+      "panoId": "1T7W-yhlZwh93q9BZ0kYZA",
+      "captureMonth": "2026-05",
+      "visibleRoadLabel": "신선로",
+      "surfaceObserved": true,
+      "section": 59
+    },
+    {
+      "panoId": "hsY_KokyrBWQ6luizt2Ulg",
+      "captureMonth": "2026-05",
+      "visibleRoadLabel": "신선대지하도로",
+      "surfaceObserved": true,
+      "section": 59
+    }
+  ],
+  "portalCandidates": [
+    {
+      "wayId": 506566972,
+      "source": "OSM tunnel tag boundary, not visually verified portal",
+      "startNode": "4962751702",
+      "startLonLat": [
+        129.0997322,
+        35.1243067
+      ],
+      "endNode": "4962751680",
+      "endLonLat": [
+        129.0953683,
+        35.1118414
+      ]
+    },
+    {
+      "wayId": 506566974,
+      "source": "OSM tunnel tag boundary, not visually verified portal",
+      "startNode": "4962751667",
+      "startLonLat": [
+        129.095469,
+        35.1117984
+      ],
+      "endNode": "4962751703",
+      "endLonLat": [
+        129.099816,
+        35.1242894
+      ]
+    }
+  ]
+}

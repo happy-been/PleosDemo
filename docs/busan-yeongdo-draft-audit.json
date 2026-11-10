@@ -1,0 +1,167 @@
+{
+  "status": "reference_geometry_audit_not_vehicle_validation",
+  "joins": [
+    {
+      "fromWay": 374786802,
+      "toWay": 1123296785,
+      "sameSourceNode": true,
+      "fromNode": "5006312886",
+      "toNode": "5006312886",
+      "deltaMetres": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "gapMetres": 0.0
+    },
+    {
+      "fromWay": 1123296785,
+      "toWay": 800579304,
+      "sameSourceNode": true,
+      "fromNode": "10272889041",
+      "toNode": "10272889041",
+      "deltaMetres": {
+        "x": 0.00020734798695798418,
+        "y": 0.0,
+        "z": -0.0001630739529900893
+      },
+      "gapMetres": 0.00026379215651596284
+    },
+    {
+      "fromWay": 800579304,
+      "toWay": 705053184,
+      "sameSourceNode": true,
+      "fromNode": "3783099892",
+      "toNode": "3783099892",
+      "deltaMetres": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "gapMetres": 0.0
+    },
+    {
+      "fromWay": 705053184,
+      "toWay": 705053185,
+      "sameSourceNode": true,
+      "fromNode": "3783099906",
+      "toNode": "3783099906",
+      "deltaMetres": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "gapMetres": 0.0
+    },
+    {
+      "fromWay": 705053185,
+      "toWay": 726084113,
+      "sameSourceNode": true,
+      "fromNode": "6622062784",
+      "toNode": "6622062784",
+      "deltaMetres": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "gapMetres": 0.0
+    },
+    {
+      "fromWay": 374785779,
+      "toWay": 726084113,
+      "sameSourceNode": true,
+      "fromNode": "6622062784",
+      "toNode": "6622062784",
+      "deltaMetres": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "gapMetres": 0.0
+    }
+  ],
+  "allSourceJoinsMatch": true,
+  "allReferenceGapsUnderOneCentimetre": true,
+  "steepestDraftSegments": [
+    {
+      "wayId": 726084113,
+      "gradePercent": 5.061575560860489,
+      "horizontalLengthM": 832.6611315582593,
+      "start": {
+        "x": 124.53116870782723,
+        "y": 27.85422766026274,
+        "z": -1942.6087269583659
+      },
+      "end": {
+        "x": 691.4608604298861,
+        "y": 70,
+        "z": -1332.7601517761227
+      }
+    },
+    {
+      "wayId": 705053185,
+      "gradePercent": 5.0487975577619,
+      "horizontalLengthM": 16.97129925707501,
+      "start": {
+        "x": 116.12722480731489,
+        "y": 26.997381117851074,
+        "z": -1957.3531742315001
+      },
+      "end": {
+        "x": 124.53116870782723,
+        "y": 27.85422766026274,
+        "z": -1942.6087269583659
+      }
+    },
+    {
+      "wayId": 705053185,
+      "gradePercent": 5.048797557761888,
+      "horizontalLengthM": 8.144078901535131,
+      "start": {
+        "x": 111.42501810104505,
+        "y": 26.586203061168167,
+        "z": -1964.0026308443325
+      },
+      "end": {
+        "x": 116.12722480731489,
+        "y": 26.997381117851074,
+        "z": -1957.3531742315001
+      }
+    },
+    {
+      "wayId": 705053185,
+      "gradePercent": 5.036306336630254,
+      "horizontalLengthM": 45.924989104689566,
+      "start": {
+        "x": 80.26494039097854,
+        "y": 24.273279924791932,
+        "z": -1997.7391715882866
+      },
+      "end": {
+        "x": 111.42501810104505,
+        "y": 26.586203061168167,
+        "z": -1964.0026308443325
+      }
+    },
+    {
+      "wayId": 705053185,
+      "gradePercent": 5.034066542554285,
+      "horizontalLengthM": 13.845498398366718,
+      "start": {
+        "x": 72.15204216749132,
+        "y": 23.576288322269864,
+        "z": -2008.9587396866812
+      },
+      "end": {
+        "x": 80.26494039097854,
+        "y": 24.273279924791932,
+        "z": -1997.7391715882866
+      }
+    }
+  ],
+  "limitations": [
+    "Height assumptions and coarse terrain remain unverified",
+    "Centreline continuity does not establish road-surface seams, lane transitions or legal access",
+    "No vehicle, collider or clearance validation"
+  ]
+}

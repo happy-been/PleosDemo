@@ -1,0 +1,589 @@
+{
+  "status": "limited_source_relation_check_not_legal_validation",
+  "relationCount": 8,
+  "routeCount": 12,
+  "checks": [
+    {
+      "route": "stationFrontToChungmuCoast",
+      "relationId": "17906556",
+      "viaNodeVisited": true,
+      "violations": []
+    },
+    {
+      "route": "stationFrontToChungmuCoast",
+      "relationId": "18465805",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationFrontToChungmuCoast",
+      "relationId": "18465806",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationFrontToChungmuCoast",
+      "relationId": "12616901",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationFrontToChungmuCoast",
+      "relationId": "12616902",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationFrontToChungmuCoast",
+      "relationId": "19035765",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationFrontToChungmuCoast",
+      "relationId": "12616900",
+      "viaNodeVisited": true,
+      "violations": []
+    },
+    {
+      "route": "stationFrontToChungmuCoast",
+      "relationId": "12616903",
+      "viaNodeVisited": true,
+      "violations": []
+    },
+    {
+      "route": "chungmuCoastToStationNorthbound",
+      "relationId": "17906556",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "chungmuCoastToStationNorthbound",
+      "relationId": "18465805",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "chungmuCoastToStationNorthbound",
+      "relationId": "18465806",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "chungmuCoastToStationNorthbound",
+      "relationId": "12616901",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "chungmuCoastToStationNorthbound",
+      "relationId": "12616902",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "chungmuCoastToStationNorthbound",
+      "relationId": "19035765",
+      "viaNodeVisited": true,
+      "violations": []
+    },
+    {
+      "route": "chungmuCoastToStationNorthbound",
+      "relationId": "12616900",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "chungmuCoastToStationNorthbound",
+      "relationId": "12616903",
+      "viaNodeVisited": true,
+      "violations": []
+    },
+    {
+      "route": "stationNorthboundToCity",
+      "relationId": "17906556",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationNorthboundToCity",
+      "relationId": "18465805",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationNorthboundToCity",
+      "relationId": "18465806",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationNorthboundToCity",
+      "relationId": "12616901",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationNorthboundToCity",
+      "relationId": "12616902",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationNorthboundToCity",
+      "relationId": "19035765",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationNorthboundToCity",
+      "relationId": "12616900",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationNorthboundToCity",
+      "relationId": "12616903",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToStationFront",
+      "relationId": "17906556",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToStationFront",
+      "relationId": "18465805",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToStationFront",
+      "relationId": "18465806",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToStationFront",
+      "relationId": "12616901",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToStationFront",
+      "relationId": "12616902",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToStationFront",
+      "relationId": "19035765",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToStationFront",
+      "relationId": "12616900",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToStationFront",
+      "relationId": "12616903",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationFrontToCity",
+      "relationId": "17906556",
+      "viaNodeVisited": true,
+      "violations": []
+    },
+    {
+      "route": "stationFrontToCity",
+      "relationId": "18465805",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationFrontToCity",
+      "relationId": "18465806",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationFrontToCity",
+      "relationId": "12616901",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationFrontToCity",
+      "relationId": "12616902",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationFrontToCity",
+      "relationId": "19035765",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationFrontToCity",
+      "relationId": "12616900",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "stationFrontToCity",
+      "relationId": "12616903",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToGwanganMainline",
+      "relationId": "17906556",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToGwanganMainline",
+      "relationId": "18465805",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToGwanganMainline",
+      "relationId": "18465806",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToGwanganMainline",
+      "relationId": "12616901",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToGwanganMainline",
+      "relationId": "12616902",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToGwanganMainline",
+      "relationId": "19035765",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToGwanganMainline",
+      "relationId": "12616900",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToGwanganMainline",
+      "relationId": "12616903",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "parkingAreaJunctionToGwanganMainline",
+      "relationId": "17906556",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "parkingAreaJunctionToGwanganMainline",
+      "relationId": "18465805",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "parkingAreaJunctionToGwanganMainline",
+      "relationId": "18465806",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "parkingAreaJunctionToGwanganMainline",
+      "relationId": "12616901",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "parkingAreaJunctionToGwanganMainline",
+      "relationId": "12616902",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "parkingAreaJunctionToGwanganMainline",
+      "relationId": "19035765",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "parkingAreaJunctionToGwanganMainline",
+      "relationId": "12616900",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "parkingAreaJunctionToGwanganMainline",
+      "relationId": "12616903",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "coastToCity",
+      "relationId": "17906556",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "coastToCity",
+      "relationId": "18465805",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "coastToCity",
+      "relationId": "18465806",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "coastToCity",
+      "relationId": "12616901",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "coastToCity",
+      "relationId": "12616902",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "coastToCity",
+      "relationId": "19035765",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "coastToCity",
+      "relationId": "12616900",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "coastToCity",
+      "relationId": "12616903",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToMountainRoad",
+      "relationId": "17906556",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToMountainRoad",
+      "relationId": "18465805",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToMountainRoad",
+      "relationId": "18465806",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToMountainRoad",
+      "relationId": "12616901",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToMountainRoad",
+      "relationId": "12616902",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToMountainRoad",
+      "relationId": "19035765",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToMountainRoad",
+      "relationId": "12616900",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToMountainRoad",
+      "relationId": "12616903",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "mountainRoadToCity",
+      "relationId": "17906556",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "mountainRoadToCity",
+      "relationId": "18465805",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "mountainRoadToCity",
+      "relationId": "18465806",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "mountainRoadToCity",
+      "relationId": "12616901",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "mountainRoadToCity",
+      "relationId": "12616902",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "mountainRoadToCity",
+      "relationId": "19035765",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "mountainRoadToCity",
+      "relationId": "12616900",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "mountainRoadToCity",
+      "relationId": "12616903",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToParkingAreaJunction",
+      "relationId": "17906556",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToParkingAreaJunction",
+      "relationId": "18465805",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToParkingAreaJunction",
+      "relationId": "18465806",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToParkingAreaJunction",
+      "relationId": "12616901",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToParkingAreaJunction",
+      "relationId": "12616902",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToParkingAreaJunction",
+      "relationId": "19035765",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToParkingAreaJunction",
+      "relationId": "12616900",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "cityToParkingAreaJunction",
+      "relationId": "12616903",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "parkingAreaJunctionToCity",
+      "relationId": "17906556",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "parkingAreaJunctionToCity",
+      "relationId": "18465805",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "parkingAreaJunctionToCity",
+      "relationId": "18465806",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "parkingAreaJunctionToCity",
+      "relationId": "12616901",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "parkingAreaJunctionToCity",
+      "relationId": "12616902",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "parkingAreaJunctionToCity",
+      "relationId": "19035765",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "parkingAreaJunctionToCity",
+      "relationId": "12616900",
+      "viaNodeVisited": false,
+      "violations": []
+    },
+    {
+      "route": "parkingAreaJunctionToCity",
+      "relationId": "12616903",
+      "viaNodeVisited": false,
+      "violations": []
+    }
+  ],
+  "violationCount": 0,
+  "limitations": [
+    "Only cached station-area and Jagalchi incident-way relations; no claim of complete turn coverage",
+    "Does not modify routing or validate present traffic rules",
+    "Conditional, lane-specific and via-way restrictions are outside this input set"
+  ]
+}

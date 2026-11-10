@@ -1,0 +1,81 @@
+{
+  "status": "provisional_vertical_review_not_surveyed",
+  "wayCount": 199,
+  "skippedUnanchoredWayIds": [],
+  "heightAnchors": [
+    {
+      "nodeId": "3859793677",
+      "assumedHeightMetres": 65,
+      "reason": "Gwangan draft deck separation; unverified"
+    },
+    {
+      "nodeId": "5559981319",
+      "assumedHeightMetres": 65,
+      "reason": "Gwangan draft deck separation; unverified"
+    },
+    {
+      "nodeId": "5559981320",
+      "assumedHeightMetres": 59,
+      "reason": "Gwangan draft deck separation; unverified"
+    },
+    {
+      "nodeId": "2139840048",
+      "assumedHeightMetres": 59,
+      "reason": "Gwangan draft deck separation; unverified"
+    },
+    {
+      "nodeId": "1769452465",
+      "assumedHeightMetres": 70,
+      "reason": "Harbor draft deck; NOT the documented 63m underside clearance"
+    },
+    {
+      "nodeId": "1769452574",
+      "assumedHeightMetres": 70,
+      "reason": "Harbor draft deck; NOT the documented 63m underside clearance"
+    },
+    {
+      "nodeId": "1769452531",
+      "assumedHeightMetres": 70,
+      "reason": "Harbor draft deck; NOT the documented 63m underside clearance"
+    },
+    {
+      "nodeId": "1769452537",
+      "assumedHeightMetres": 70,
+      "reason": "Harbor draft deck; NOT the documented 63m underside clearance"
+    },
+    {
+      "nodeId": "1769371897",
+      "assumedHeightMetres": 30,
+      "reason": "Yeongdo/Namhang draft corridor height; unverified"
+    },
+    {
+      "nodeId": "1769371860",
+      "assumedHeightMetres": 30,
+      "reason": "Yeongdo/Namhang draft corridor height; unverified"
+    },
+    {
+      "nodeId": "5006341546",
+      "assumedHeightMetres": 30,
+      "reason": "Yeongdo/Namhang draft corridor height; unverified"
+    },
+    {
+      "nodeId": "1324593367",
+      "assumedHeightMetres": 30,
+      "reason": "Yeongdo/Namhang draft corridor height; unverified"
+    }
+  ],
+  "sharedNodeHeightContinuity": true,
+  "iterationCount": 2500,
+  "lastIterationDeltaMetres": 0.0011537593065362728,
+  "maximumDraftSegmentGrade": 0.10634138513832174,
+  "rampMergeDraftHeightMetres": 27.85422766026274,
+  "limitations": [
+    "All bridge elevations are draft assumptions, not measurements",
+    "Shared source node height only; road cross-section joins not validated",
+    "No terrain/structure clearance checks",
+    "Display widths are not surveyed widths",
+    "No colliders or vehicle use",
+    "Ground endpoints sampled from coarse DEM",
+    "Unanchored components omitted"
+  ]
+}

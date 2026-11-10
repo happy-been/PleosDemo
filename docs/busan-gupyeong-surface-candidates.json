@@ -1,0 +1,357 @@
+{
+  "researchSection": 127,
+  "source": "docs/concepts/busan-major-road-geography.json",
+  "scope": "구평초교 삼거리 관찰과 대조할 서측 지상도로 후보",
+  "roads": [
+    {
+      "wayId": "1409932038",
+      "tags": {
+        "highway": "secondary",
+        "name": "을숙도대로",
+        "name:en": "Eulsukdo-daero",
+        "name:ja": "乙淑島大路",
+        "name:ko": "을숙도대로",
+        "name:zh": "乙淑島大路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "joins": [
+        {
+          "nodeId": "10698507069",
+          "coordinate": [
+            128.9929193,
+            35.0851243
+          ],
+          "adjacent": [
+            {
+              "wayId": 1150052936,
+              "name": null,
+              "highway": "trunk_link",
+              "oneway": "yes",
+              "tunnel": null
+            },
+            {
+              "wayId": 1409932037,
+              "name": "을숙도대로",
+              "highway": "secondary",
+              "oneway": "yes",
+              "tunnel": null
+            }
+          ]
+        },
+        {
+          "nodeId": "10698507038",
+          "coordinate": [
+            128.9891772,
+            35.0860247
+          ],
+          "adjacent": [
+            {
+              "wayId": 1150052940,
+              "name": "을숙도대로",
+              "highway": "secondary",
+              "oneway": "yes",
+              "tunnel": null
+            },
+            {
+              "wayId": 1461768047,
+              "name": null,
+              "highway": "secondary_link",
+              "oneway": "yes",
+              "tunnel": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wayId": "1150052933",
+      "tags": {
+        "highway": "secondary",
+        "name": "을숙도대로",
+        "name:en": "Eulsukdo-daero",
+        "name:ja": "乙淑島大路",
+        "name:ko": "을숙도대로",
+        "name:zh": "乙淑島大路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "joins": [
+        {
+          "nodeId": "10698507059",
+          "coordinate": [
+            128.9891065,
+            35.0858605
+          ],
+          "adjacent": [
+            {
+              "wayId": 795539146,
+              "name": "을숙도대로",
+              "highway": "secondary",
+              "oneway": "yes",
+              "tunnel": null
+            }
+          ]
+        },
+        {
+          "nodeId": "10698507094",
+          "coordinate": [
+            128.9927632,
+            35.0849126
+          ],
+          "adjacent": [
+            {
+              "wayId": 1150052937,
+              "name": null,
+              "highway": "trunk_link",
+              "oneway": "yes",
+              "tunnel": null
+            }
+          ]
+        },
+        {
+          "nodeId": "436810942",
+          "coordinate": [
+            128.9942701,
+            35.0853772
+          ],
+          "adjacent": [
+            {
+              "wayId": 1150052929,
+              "name": "을숙도대로",
+              "highway": "secondary",
+              "oneway": "yes",
+              "tunnel": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wayId": "1461768047",
+      "tags": {
+        "highway": "secondary_link",
+        "oneway": "yes"
+      },
+      "joins": [
+        {
+          "nodeId": "10698507098",
+          "coordinate": [
+            128.9884171,
+            35.0859842
+          ],
+          "adjacent": [
+            {
+              "wayId": 795539146,
+              "name": "을숙도대로",
+              "highway": "secondary",
+              "oneway": "yes",
+              "tunnel": null
+            }
+          ]
+        },
+        {
+          "nodeId": "10698507038",
+          "coordinate": [
+            128.9891772,
+            35.0860247
+          ],
+          "adjacent": [
+            {
+              "wayId": 1150052940,
+              "name": "을숙도대로",
+              "highway": "secondary",
+              "oneway": "yes",
+              "tunnel": null
+            },
+            {
+              "wayId": 1409932038,
+              "name": "을숙도대로",
+              "highway": "secondary",
+              "oneway": "yes",
+              "tunnel": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wayId": "1150052940",
+      "tags": {
+        "highway": "secondary",
+        "lanes": "4",
+        "name": "을숙도대로",
+        "name:en": "Eulsukdo-daero",
+        "name:ja": "乙淑島大路",
+        "name:ko": "을숙도대로",
+        "name:zh": "乙淑島大路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "joins": [
+        {
+          "nodeId": "10698507038",
+          "coordinate": [
+            128.9891772,
+            35.0860247
+          ],
+          "adjacent": [
+            {
+              "wayId": 1409932038,
+              "name": "을숙도대로",
+              "highway": "secondary",
+              "oneway": "yes",
+              "tunnel": null
+            },
+            {
+              "wayId": 1461768047,
+              "name": null,
+              "highway": "secondary_link",
+              "oneway": "yes",
+              "tunnel": null
+            }
+          ]
+        },
+        {
+          "nodeId": "10698507140",
+          "coordinate": [
+            128.9835122,
+            35.0850298
+          ],
+          "adjacent": [
+            {
+              "wayId": 1154189393,
+              "name": "을숙도대로",
+              "highway": "secondary",
+              "oneway": "yes",
+              "tunnel": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wayId": "795539146",
+      "tags": {
+        "highway": "secondary",
+        "name": "을숙도대로",
+        "name:en": "Eulsukdo-daero",
+        "name:ja": "乙淑島大路",
+        "name:ko": "을숙도대로",
+        "name:zh": "乙淑島大路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "joins": [
+        {
+          "nodeId": "6611536754",
+          "coordinate": [
+            128.9835227,
+            35.0848462
+          ],
+          "adjacent": [
+            {
+              "wayId": 1150052941,
+              "name": "을숙도대로",
+              "highway": "secondary",
+              "oneway": "yes",
+              "tunnel": null
+            }
+          ]
+        },
+        {
+          "nodeId": "10698507098",
+          "coordinate": [
+            128.9884171,
+            35.0859842
+          ],
+          "adjacent": [
+            {
+              "wayId": 1461768047,
+              "name": null,
+              "highway": "secondary_link",
+              "oneway": "yes",
+              "tunnel": null
+            }
+          ]
+        },
+        {
+          "nodeId": "10698507059",
+          "coordinate": [
+            128.9891065,
+            35.0858605
+          ],
+          "adjacent": [
+            {
+              "wayId": 1150052933,
+              "name": "을숙도대로",
+              "highway": "secondary",
+              "oneway": "yes",
+              "tunnel": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "원본1461768047은795539146의 내부 노드10698507098에서1409932038·1150052940 공통 노드10698507038로 향하는 단방향 연결로다.",
+    "선정5개 도로의 검사된 공유 노드에는 tunnel=yes 도로가 직접 연결되어 있지 않다.",
+    "1150052940에는lanes=4가 있으나 거리뷰117절4차로 지점과 같은 위치인지는 검증되지 않았다."
+  ],
+  "limits": [
+    "구평초교 삼거리의 확정 좌표나 진출입 검증이 아니다.",
+    "선택된 원본에서 누락된 생활도로·회전 제한이 있을 수 있다.",
+    "단방향 연결로를 유턴 허용 또는 특정 회전으로 단정하지 않는다.",
+    "전체 원본 또는 현장 도로망의 완전성은 검증하지 않았다."
+  ],
+  "followup128": {
+    "report": "docs/concepts/busan-gupyeong-connectors-candidate.json",
+    "missingWays": [
+      164823873,
+      1150052931
+    ],
+    "correction": "127절의 인접 도로 목록은 기존 선별 원본에 한정된다. 최신 전체 지도 응답에는 사하로 연결2개가 추가로 존재한다.",
+    "verifiedDrivable": false
+  },
+  "streetview130": {
+    "researchSection": 130,
+    "panoId": "yIMQ-lgH1BKsL0GD_UDrlw",
+    "url": "https://map.naver.com/p/search/감천지하차도?p=yIMQ-lgH1BKsL0GD_UDrlw,-126.46,10,80,Float",
+    "uiAddress": "사하로 / 부산 사하구 구평동",
+    "captureMonth": "2025-07",
+    "observations": [
+      "지도 북측 선택으로 사하로 주소의 지상 도로를 확인했다.",
+      "붉은 포장 도로와 차선, 사하재활용센터·차량정비소 같은 저층 상가가 보인다.",
+      "교차로 쪽 회전 시 횡단보도·신호등·보도 경사 진입부가 보인다.",
+      "126절에서 본 흰색/파란색 높은 건물과 학교 주변 경관이 같은 방향에 보인다."
+    ],
+    "inference": "구평 지상교차로에 접속하는 사하로 후보와 경관상 일관된다.",
+    "limits": [
+      "정확한 OSM 노드 대응 및 모든 진입 방향의 회전 허용은 미검증.",
+      "사진 속 신호 점등 상태만으로 현행 신호 운영을 확정하지 않는다.",
+      "도로 전체 차로 수·폭·경사는 이 시점에서 확정하지 않는다."
+    ],
+    "unityChanged": false
+  },
+  "junctionSurface136": {
+    "researchSection": 136,
+    "panoId": "p6Ob4lXE9pCvgUAlpL3hdw",
+    "url": "https://map.naver.com/p/search/감천지하차도?p=p6Ob4lXE9pCvgUAlpL3hdw,-132.5,10,80,Float",
+    "captureMonth": "2025-07",
+    "uiAddress": "사하로 / 부산 사하구 구평동",
+    "observations": [
+      "사하로 횡단보도 앞에서 교차로 내부 지점으로 이동했다.",
+      "교차로 노면에는 초록·분홍 유도선과 흰 점선이 이어진다.",
+      "신호 기둥의 실제 파란 도로명 표지에서 을숙도대로를 읽을 수 있다.",
+      "관찰 화면에서 차로를 가로막는 수직 단차는 보이지 않는다."
+    ],
+    "limits": [
+      "수직 단차가 안 보인다는 것은 평탄 또는 특정 경사 수치의 증거가 아니다.",
+      "카메라 자세와 원근 때문에12.6m 구간의 실제 높이 차를 계산할 수 없다.",
+      "정확한 원본 노드 매칭 및 회전 허용은 미확인.",
+      "큰 송도·다대포 글씨는 지도 UI이며 현장 표지가 아니다."
+    ],
+    "decision": "사하로와 을숙도대로 지상 교차로의 시각 연결 근거를 강화한다. DEM20.4%를 실제 노면 경사로 승인하지 않는다."
+  }
+}

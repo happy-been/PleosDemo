@@ -1,0 +1,191 @@
+{
+  "researchSection": 102,
+  "selectedBridgeWays": [
+    "1463429687",
+    "1463429688",
+    "1546869064",
+    "165386536",
+    "520483445",
+    "680031467",
+    "680031469",
+    "680031470"
+  ],
+  "joins": [
+    {
+      "nodeId": "1769452461",
+      "ways": [
+        "165386536",
+        "165395427"
+      ],
+      "gapM": 0.0,
+      "verticalGapM": 0.0
+    },
+    {
+      "nodeId": "1769452461",
+      "ways": [
+        "165386536",
+        "800593501"
+      ],
+      "gapM": 0.0,
+      "verticalGapM": 0.0
+    },
+    {
+      "nodeId": "5006341547",
+      "ways": [
+        "165386536",
+        "1357168917"
+      ],
+      "gapM": 0.00027194549741123335,
+      "verticalGapM": 0.0
+    },
+    {
+      "nodeId": "5006341547",
+      "ways": [
+        "165386536",
+        "1357168923"
+      ],
+      "gapM": 0.00027194549741123335,
+      "verticalGapM": 0.0
+    },
+    {
+      "nodeId": "6236940011",
+      "ways": [
+        "520483445",
+        "1546869064"
+      ],
+      "gapM": 0.0,
+      "verticalGapM": 0.0
+    },
+    {
+      "nodeId": "6236940011",
+      "ways": [
+        "520483445",
+        "1546869065"
+      ],
+      "gapM": 0.0,
+      "verticalGapM": 0.0
+    },
+    {
+      "nodeId": "6236940011",
+      "ways": [
+        "1546869064",
+        "1546869065"
+      ],
+      "gapM": 0.0,
+      "verticalGapM": 0.0
+    },
+    {
+      "nodeId": "6367278107",
+      "ways": [
+        "680031468",
+        "680031470"
+      ],
+      "gapM": 0.0006057666918741141,
+      "verticalGapM": 0.0
+    },
+    {
+      "nodeId": "13438010649",
+      "ways": [
+        "680031469",
+        "1465130681"
+      ],
+      "gapM": 0.000495421507844033,
+      "verticalGapM": 0.0
+    },
+    {
+      "nodeId": "6367278123",
+      "ways": [
+        "680031469",
+        "1463429688"
+      ],
+      "gapM": 0.0,
+      "verticalGapM": 0.0
+    },
+    {
+      "nodeId": "6367278128",
+      "ways": [
+        "680031470",
+        "1463429687"
+      ],
+      "gapM": 0.0,
+      "verticalGapM": 0.0
+    },
+    {
+      "nodeId": "5006341550",
+      "ways": [
+        "1357168918",
+        "1546869064"
+      ],
+      "gapM": 0.0005629930372588225,
+      "verticalGapM": 0.0
+    }
+  ],
+  "gapsOverOneCentimetre": [],
+  "scope": "Shared source nodes at both way endpoints only; excludes interior-node connections. No lane/surface/collider/legal validation.",
+  "nonVehicleCandidates": [
+    {
+      "id": "484842525",
+      "tags": {
+        "bridge": "yes",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "layer": "1"
+      },
+      "inVehicleReference": false,
+      "inBridgeDraft": false
+    },
+    {
+      "id": "484842526",
+      "tags": {
+        "bridge": "yes",
+        "footway": "sidewalk",
+        "highway": "footway"
+      },
+      "inVehicleReference": false,
+      "inBridgeDraft": false
+    },
+    {
+      "id": "730771075",
+      "tags": {
+        "bridge": "yes",
+        "highway": "service",
+        "layer": "-1",
+        "tunnel": "yes"
+      },
+      "inVehicleReference": false,
+      "inBridgeDraft": false
+    },
+    {
+      "id": "730771077",
+      "tags": {
+        "bridge": "yes",
+        "highway": "service",
+        "layer": "1",
+        "surface": "wood"
+      },
+      "inVehicleReference": false,
+      "inBridgeDraft": false
+    },
+    {
+      "id": "730771081",
+      "tags": {
+        "bridge": "yes",
+        "highway": "service",
+        "layer": "1"
+      },
+      "inVehicleReference": false,
+      "inBridgeDraft": false
+    },
+    {
+      "id": "730771084",
+      "tags": {
+        "bridge": "yes",
+        "highway": "service",
+        "layer": "1",
+        "surface": "wood"
+      },
+      "inVehicleReference": false,
+      "inBridgeDraft": false
+    }
+  ]
+}

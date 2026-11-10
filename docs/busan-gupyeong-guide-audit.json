@@ -1,0 +1,95 @@
+{
+  "researchSection": 132,
+  "guideCount": 1839,
+  "candidateWayIds": [
+    164823873,
+    1150052931
+  ],
+  "sharedGuideChecks": [
+    {
+      "nodeId": "10698507038",
+      "ways": [
+        164823873,
+        1150052940
+      ],
+      "gapM": 0.0
+    },
+    {
+      "nodeId": "10698507038",
+      "ways": [
+        164823873,
+        1409932038
+      ],
+      "gapM": 0.0
+    },
+    {
+      "nodeId": "10698507038",
+      "ways": [
+        164823873,
+        1461768047
+      ],
+      "gapM": 0.0
+    },
+    {
+      "nodeId": "10698507038",
+      "ways": [
+        164823873,
+        1150052931
+      ],
+      "gapM": 0.0
+    },
+    {
+      "nodeId": "10698507059",
+      "ways": [
+        1150052931,
+        795539146
+      ],
+      "gapM": 0.0
+    },
+    {
+      "nodeId": "10698507059",
+      "ways": [
+        1150052931,
+        1150052933
+      ],
+      "gapM": 0.0
+    },
+    {
+      "nodeId": "10698507038",
+      "ways": [
+        1150052931,
+        1150052940
+      ],
+      "gapM": 0.0
+    },
+    {
+      "nodeId": "10698507038",
+      "ways": [
+        1150052931,
+        1409932038
+      ],
+      "gapM": 0.0
+    },
+    {
+      "nodeId": "10698507038",
+      "ways": [
+        1150052931,
+        1461768047
+      ],
+      "gapM": 0.0
+    },
+    {
+      "nodeId": "10698507038",
+      "ways": [
+        1150052931,
+        164823873
+      ],
+      "gapM": 0.0
+    }
+  ],
+  "limits": [
+    "DEM plus3m guide elevations, not measured road surface.",
+    "Endpoint agreement does not validate grades or vehicle access.",
+    "Unity scenes not rebuilt."
+  ]
+}

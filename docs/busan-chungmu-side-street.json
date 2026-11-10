@@ -1,0 +1,106 @@
+{
+  "researchSection": 97,
+  "panoId": "6E0EN6E55RV-aBhMIUO-yQ",
+  "sourceUrl": "https://map.naver.com/p/search/부산%20충무대로%2034?p=6E0EN6E55RV-aBhMIUO-yQ,-14,10,80,Float",
+  "captureMonth": "2026-04",
+  "uiRoadLabel": "충무대로 / 부산 서구 암남동",
+  "searchAddress": "부산 서구 충무대로 34",
+  "headings": [
+    166,
+    -14
+  ],
+  "observations": [
+    "166도: 좁은 내리막 골목, 양쪽 밀착 상가와 높은 건물, 출입 계단과 난간, 전신주·가공선.",
+    "-14도: 골목 입구 횡단보도와 정지선, 접속하는 더 넓은 도로, 건너편 수목과 낮은 건물, 그 뒤 높은 건물.",
+    "골목 모서리 약국 건물이 시야를 가리며 본선과 골목의 폭 차이가 크다."
+  ],
+  "modelingDecision": "큰길에서 얕은 경사 골목으로 전환되는 대표 입구 형태 참고. 작은 소품보다 건물 벽면·보도·계단 높이차와 모서리 시야를 보존.",
+  "limitations": [
+    "화면 도로명이 충무대로여도 현재 카메라는 골목에 있다. 본선 차로 수 근거로 쓰지 않는다.",
+    "급경사 후보 좌표129.01855395,35.07838705와 동일 위치임을 확인하지 못했다. DEM 오차 원인이나 실제 경사 검증이 아니다.",
+    "골목 반대편 출구·통행 방향·회전 허용은 미확인."
+  ],
+  "connectionVerified": false,
+  "mainRoadObservation": {
+    "researchSection": 98,
+    "panoId": "H9S4cRYISdUnyBgqsgHUmg",
+    "sourceUrl": "https://map.naver.com/p/search/부산%20충무대로%2034?p=H9S4cRYISdUnyBgqsgHUmg,32.51,10,80,Float",
+    "captureMonth": "2026-04",
+    "headings": [
+      -14,
+      97.06,
+      32.51
+    ],
+    "observations": [
+      "골목에서 이동한 본선에 황색 복선 중앙선, 양쪽 각 흰 점선 한 줄로 나뉜 두 공간이 보인다. 이 관찰 범위에서 왕복 네 차로 형태.",
+      "어린이보호구역 노면 문구와30표시, 붉은 포장, 보행 난간, 신호등, 비보호 좌회전 표지가 보인다.",
+      "진행 방향 전면에 황색·백색 줄무늬 횡단 시설이 보이나 실제 융기 높이는 확인하지 못했다.",
+      "도로 양쪽 낮은 상가와 수목, 배후 비탈 위 높은 아파트가 층을 이룬다. 본선이 막다른 골목이나 계단처럼 끊기는 모습은 보이지 않는다."
+    ],
+    "modelingDecision": "골목 입구와 본선 폭 차이, 중앙선, 학교 주변 노면 처리, 배후 비탈·건물 높이 대비를 보존한다. 비보호 표지는 해당 관찰 교차부에만 참고하고 전 구간 회전 허용으로 확장하지 않는다.",
+    "limitations": [
+      "급경사 후보 좌표와 동일점임을 입증하지 못해35.81%오차 원인 미해결.",
+      "거리뷰로 도로의 수치 경사·정확한 폭·과속방지턱 높이를 측정하지 않았다.",
+      "2026년4월 촬영 표지이며 현재 규제 및 전 구간 차로 검증은 아니다."
+    ],
+    "legalConnectionVerified": false
+  },
+  "curveObservations": {
+    "researchSection": 99,
+    "captureMonth": "2026-04",
+    "panoramas": [
+      {
+        "id": "lDqgSFuNfj2Wq9B0xEj-_g",
+        "heading": 32.51,
+        "observation": "본선이 오른쪽으로 굽는 접속부. 흰 점선도 곡선을 따라 이어지며 왼쪽 상가 앞 접근 공간과 횡단보도, 비보호 좌회전·횡단보도 표지가 보인다.",
+        "url": "https://map.naver.com/p/search/부산%20충무대로%2034?p=lDqgSFuNfj2Wq9B0xEj-_g,32.51,10,80,Float"
+      },
+      {
+        "id": "ebjDtSlCm76o-vDz9hQe_A",
+        "headings": [
+          32.51,
+          97.59
+        ],
+        "observation": "곡선 이후 황색 복선 중앙선과 양쪽 흰 점선 구분이 이어짐. 어린이보호구역 글자와30표시. 낮은 상가 뒤 가파른 배후 지형에 중고층 건물이 층을 이루며 도로 오른쪽에는 수목·난간이 이어짐.",
+        "url": "https://map.naver.com/p/search/부산%20충무대로%2034?p=ebjDtSlCm76o-vDz9hQe_A,97.59,10,80,Float"
+      }
+    ],
+    "modelingDecision": "본선의 연속 곡률과 차선 흐름을 유지하고 배후 비탈 위 건물 높이를 도로 높이와 구분한다.",
+    "limitations": [
+      "고가·지상 분기 지점에는 아직 도달하지 않았다.",
+      "영상상 주변 지형 대비는 확인했으나 실제 노면 종단 경사 및096절 좌표 일치는 미확인.",
+      "모든 곁길의 회전 허용이나 출구 연결을 확인한 것은 아니다."
+    ]
+  },
+  "junctionObservations": {
+    "researchSection": 100,
+    "captureMonth": "2026-04",
+    "panoramas": [
+      {
+        "id": "u94GsN6U_5Iv9ssoU7yYTw",
+        "headings": [
+          97.59
+        ],
+        "observation": "지상 본선 위를 가로지르는 좁은 교량형 구조물과 유리 수직탑이 보임. 왼쪽 옹벽·수목, 오른쪽 고층 건물. 화면 길따라가기에는 송도 교차로 표기.",
+        "url": "https://map.naver.com/p/search/부산%20충무대로%2034?p=u94GsN6U_5Iv9ssoU7yYTw,97.59,10,80,Float"
+      },
+      {
+        "id": "y47cqmSZHu1Nj6awODeOJg",
+        "headings": [
+          97.59,
+          -13.46
+        ],
+        "observation": "넓은 지상 신호교차부와 곡선 유도 점선, 분리봉·도류부. 반대편 접근부에 흰 점선2줄로 나뉜 세 공간, 붉은 포장과 정지선. 그 위 좁은 난간 교량과 단일 교각, 경사지로 연결되는 단부.",
+        "url": "https://map.naver.com/p/search/부산%20충무대로%2034?p=y47cqmSZHu1Nj6awODeOJg,-13.46,10,80,Float"
+      }
+    ],
+    "modelingDecision": "교차로에서 접근 차로가 넓어지는 형상을 별도로 구성한다. 위쪽 좁은 구조물은 형태상 보행교로 추정하며 차량용 고가 진입로로 연결하지 않는다.",
+    "limitations": [
+      "보행교의 공식 명칭·용도와 정확한 높이는 아직 미확인.",
+      "관찰상 세 공간의 차로별 진행 허용·차로 증가 시작점은 미확인.",
+      "방면명 대형 흰 글자는 지도 UI 겹침으로 실제 도로 표지에 복제하지 않는다.",
+      "급경사 후보 위치와의 좌표 일치 및 노면 종단높이는 미확인."
+    ],
+    "legalConnectionVerified": false
+  }
+}
