@@ -11,4 +11,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Parkside/Scenes/ParkingPractice.unity
     guid: 4bb3e20def295a04a84247b160717891
+  - enabled: 0
+    path: Assets/_Parkside/Scenes/BusanDrive.unity
+    guid: 640b4ddfadaa3484890eea05fa4f8f1f
   m_configObjects: {}
