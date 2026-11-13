@@ -1,0 +1,1693 @@
+{
+  "status": "DEM_reference_quality_flags_not_measured_road_slopes",
+  "researchSection": 96,
+  "roadWayCount": 1746,
+  "flagThresholdPercent": 15,
+  "flaggedWayCount": 293,
+  "thresholdMeaning": "Review triage only, not a road-design or legal maximum",
+  "focusWays": [
+    {
+      "wayId": 37402958,
+      "name": "충무대로",
+      "highway": "secondary",
+      "maxGradePercent": 35.81159002105227,
+      "lengthAbove15PercentM": 22.898007406389652,
+      "steepestSegment": {
+        "lengthM": 5.830514642808492,
+        "gradePercent": 35.81159002105227,
+        "start": {
+          "x": -3771.079,
+          "y": 30.037,
+          "z": -4624.641
+        },
+        "end": {
+          "x": -3768.105,
+          "y": 27.949,
+          "z": -4629.656
+        },
+        "midpointLonLat": [
+          129.01855394741773,
+          35.078387053801556
+        ]
+      }
+    },
+    {
+      "wayId": 534992303,
+      "name": "구덕로",
+      "highway": "primary",
+      "maxGradePercent": 23.46125214991927,
+      "lengthAbove15PercentM": 72.56996653303983,
+      "steepestSegment": {
+        "lengthM": 23.016674325366644,
+        "gradePercent": 23.46125214991927,
+        "start": {
+          "x": -3476.7,
+          "y": 30.953,
+          "z": -2555.515
+        },
+        "end": {
+          "x": -3461.661,
+          "y": 25.553,
+          "z": -2572.939
+        },
+        "midpointLonLat": [
+          129.0218569231311,
+          35.0969393525642
+        ]
+      }
+    },
+    {
+      "wayId": 1357168926,
+      "name": "충무대로",
+      "highway": "secondary",
+      "maxGradePercent": 22.180545063144354,
+      "lengthAbove15PercentM": 49.86798986148502,
+      "steepestSegment": {
+        "lengthM": 29.90458521698607,
+        "gradePercent": 22.180545063144354,
+        "start": {
+          "x": -3260.094,
+          "y": 13.202,
+          "z": -3269.798
+        },
+        "end": {
+          "x": -3262.458,
+          "y": 19.835,
+          "z": -3239.987
+        },
+        "midpointLonLat": [
+          129.02414279938483,
+          35.09072804849807
+        ]
+      }
+    },
+    {
+      "wayId": 511894556,
+      "name": "충무대로",
+      "highway": "secondary",
+      "maxGradePercent": 19.981273397309554,
+      "lengthAbove15PercentM": 23.037055467746754,
+      "steepestSegment": {
+        "lengthM": 10.609934401305233,
+        "gradePercent": 19.981273397309554,
+        "start": {
+          "x": -3681.173,
+          "y": 30.783,
+          "z": -4603.081
+        },
+        "end": {
+          "x": -3691.651,
+          "y": 32.903,
+          "z": -4604.749
+        },
+        "midpointLonLat": [
+          129.01946849802528,
+          35.07859599768686
+        ]
+      }
+    },
+    {
+      "wayId": 1381084673,
+      "name": "구덕로",
+      "highway": "primary",
+      "maxGradePercent": 16.097999001195667,
+      "lengthAbove15PercentM": 17.51149319732609,
+      "steepestSegment": {
+        "lengthM": 17.51149319732609,
+        "gradePercent": 16.097999001195667,
+        "start": {
+          "x": -2530.578,
+          "y": 12.385,
+          "z": -2446.405
+        },
+        "end": {
+          "x": -2547.341,
+          "y": 15.204,
+          "z": -2441.34
+        },
+        "midpointLonLat": [
+          129.03208455213687,
+          35.09802172658639
+        ]
+      }
+    },
+    {
+      "wayId": 511894559,
+      "name": "충무대로",
+      "highway": "secondary",
+      "maxGradePercent": 15.056136218682092,
+      "lengthAbove15PercentM": 20.622820854577725,
+      "steepestSegment": {
+        "lengthM": 20.622820854577725,
+        "gradePercent": 15.056136218682092,
+        "start": {
+          "x": -3731.96,
+          "y": 34.829,
+          "z": -4614.033
+        },
+        "end": {
+          "x": -3751.224,
+          "y": 31.724,
+          "z": -4621.395
+        },
+        "midpointLonLat": [
+          129.0188618028759,
+          35.07847190029846
+        ]
+      }
+    },
+    {
+      "wayId": 1357168925,
+      "name": "충무대로",
+      "highway": "secondary",
+      "maxGradePercent": 12.993061894901375,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 25.205760016314162,
+        "gradePercent": 12.993061894901375,
+        "start": {
+          "x": -3182.785,
+          "y": 21.382,
+          "z": -4142.928
+        },
+        "end": {
+          "x": -3182.412,
+          "y": 18.107,
+          "z": -4168.131
+        },
+        "midpointLonLat": [
+          129.02500784573522,
+          35.082628425366174
+        ]
+      }
+    },
+    {
+      "wayId": 534305201,
+      "name": "구덕로",
+      "highway": "primary",
+      "maxGradePercent": 12.441324848610066,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 15.665534207297387,
+        "gradePercent": 12.441324848610066,
+        "start": {
+          "x": -2552.916,
+          "y": 14.394,
+          "z": -2457.63
+        },
+        "end": {
+          "x": -2538.027,
+          "y": 12.445,
+          "z": -2462.501
+        },
+        "midpointLonLat": [
+          129.03201295375317,
+          35.09787609943874
+        ]
+      }
+    },
+    {
+      "wayId": 1409934768,
+      "name": "충무대로",
+      "highway": "secondary",
+      "maxGradePercent": 10.73175618479077,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 20.052635961389548,
+        "gradePercent": 10.73175618479077,
+        "start": {
+          "x": -3170.515,
+          "y": 16.708,
+          "z": -4167.452
+        },
+        "end": {
+          "x": -3171.743,
+          "y": 18.86,
+          "z": -4147.437
+        },
+        "midpointLonLat": [
+          129.02513395102727,
+          35.082611203357416
+        ]
+      }
+    },
+    {
+      "wayId": 1379363243,
+      "name": "충무대로",
+      "highway": "secondary",
+      "maxGradePercent": 9.904956755157551,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 31.226789540393124,
+        "gradePercent": 9.904956755157551,
+        "start": {
+          "x": -3509.374,
+          "y": 21.887,
+          "z": -4473.906
+        },
+        "end": {
+          "x": -3533.222,
+          "y": 24.98,
+          "z": -4494.065
+        },
+        "midpointLonLat": [
+          129.02128389967248,
+          35.079674549592234
+        ]
+      }
+    },
+    {
+      "wayId": 511894557,
+      "name": "충무대로",
+      "highway": "secondary",
+      "maxGradePercent": 9.46351884333854,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 28.646849495188533,
+        "gradePercent": 9.46351884333854,
+        "start": {
+          "x": -3519.861,
+          "y": 22.862,
+          "z": -4502.538
+        },
+        "end": {
+          "x": -3497.842,
+          "y": 20.151,
+          "z": -4484.213
+        },
+        "midpointLonLat": [
+          129.02142074692105,
+          35.07959010329344
+        ]
+      }
+    },
+    {
+      "wayId": 1409934766,
+      "name": "충무대로",
+      "highway": "secondary",
+      "maxGradePercent": 8.986198386442496,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 14.644680023817994,
+        "gradePercent": 8.986198386442496,
+        "start": {
+          "x": -3233.317,
+          "y": 15.418,
+          "z": -4335.779
+        },
+        "end": {
+          "x": -3220.975,
+          "y": 14.102,
+          "z": -4327.896
+        },
+        "midpointLonLat": [
+          129.02451805319868,
+          35.08104284942921
+        ]
+      }
+    },
+    {
+      "wayId": 1355311497,
+      "name": "구덕로",
+      "highway": "primary",
+      "maxGradePercent": 8.976335714126563,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 18.02517253731568,
+        "gradePercent": 8.976335714126563,
+        "start": {
+          "x": -2905.218,
+          "y": 15.987,
+          "z": -2483.383
+        },
+        "end": {
+          "x": -2888.365,
+          "y": 14.369,
+          "z": -2476.989
+        },
+        "midpointLonLat": [
+          129.02815024734005,
+          35.097695151435026
+        ]
+      }
+    },
+    {
+      "wayId": 1409934763,
+      "name": "충무대로",
+      "highway": "secondary",
+      "maxGradePercent": 8.701896345433388,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 22.029680932777485,
+        "gradePercent": 8.701896345433388,
+        "start": {
+          "x": -3419.45,
+          "y": 14.728,
+          "z": -4428.927
+        },
+        "end": {
+          "x": -3400.741,
+          "y": 12.811,
+          "z": -4417.296
+        },
+        "midpointLonLat": [
+          129.02250655312204,
+          35.08022200262662
+        ]
+      }
+    },
+    {
+      "wayId": 1409934765,
+      "name": "충무대로",
+      "highway": "secondary",
+      "maxGradePercent": 7.561265217675167,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 26.450599766356724,
+        "gradePercent": 7.561265217675167,
+        "start": {
+          "x": -3289.448,
+          "y": 13.464,
+          "z": -4361.382
+        },
+        "end": {
+          "x": -3264.75,
+          "y": 15.464,
+          "z": -4351.914
+        },
+        "midpointLonLat": [
+          129.02396882806644,
+          35.08081972324217
+        ]
+      }
+    },
+    {
+      "wayId": 1355311496,
+      "name": "구덕로",
+      "highway": "primary",
+      "maxGradePercent": 7.513517764613809,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 6.654672493819541,
+        "gradePercent": 7.513517764613809,
+        "start": {
+          "x": -2234.849,
+          "y": 10.138,
+          "z": -2425.239
+        },
+        "end": {
+          "x": -2240.67,
+          "y": 10.638,
+          "z": -2428.464
+        },
+        "midpointLonLat": [
+          129.03539619727985,
+          35.09817480011694
+        ]
+      }
+    },
+    {
+      "wayId": 37402432,
+      "name": "자갈치로",
+      "highway": "secondary",
+      "maxGradePercent": 7.509495658898079,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 27.32540363837302,
+        "gradePercent": 7.509495658898079,
+        "start": {
+          "x": -2537.927,
+          "y": 11.91,
+          "z": -2497.66
+        },
+        "end": {
+          "x": -2510.627,
+          "y": 9.858,
+          "z": -2496.482
+        },
+        "midpointLonLat": [
+          129.03224598384276,
+          35.09754330098187
+        ]
+      }
+    },
+    {
+      "wayId": 933949712,
+      "name": "충무대로",
+      "highway": "secondary",
+      "maxGradePercent": 6.325366054814007,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 17.516772790671013,
+        "gradePercent": 6.325366054814007,
+        "start": {
+          "x": -3233.658,
+          "y": 11.933,
+          "z": -2642.086
+        },
+        "end": {
+          "x": -3232.153,
+          "y": 13.041,
+          "z": -2624.634
+        },
+        "midpointLonLat": [
+          129.0244547284304,
+          35.096317624558374
+        ]
+      }
+    },
+    {
+      "wayId": 1409934764,
+      "name": "충무대로",
+      "highway": "secondary",
+      "maxGradePercent": 6.32098560395482,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 20.977741179640855,
+        "gradePercent": 6.32098560395482,
+        "start": {
+          "x": -3379.641,
+          "y": 11.433,
+          "z": -4403.653
+        },
+        "end": {
+          "x": -3361.241,
+          "y": 10.107,
+          "z": -4393.578
+        },
+        "midpointLonLat": [
+          129.02294254791727,
+          35.08044230044721
+        ]
+      }
+    },
+    {
+      "wayId": 794614834,
+      "name": "구덕로",
+      "highway": "primary",
+      "maxGradePercent": 6.252029702785545,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 18.825886247398923,
+        "gradePercent": 6.252029702785545,
+        "start": {
+          "x": -3620.126,
+          "y": 26.774,
+          "z": -1435.282
+        },
+        "end": {
+          "x": -3621.054,
+          "y": 25.597,
+          "z": -1454.085
+        },
+        "midpointLonLat": [
+          129.02019220023843,
+          35.107007649147356
+        ]
+      }
+    },
+    {
+      "wayId": 1409934762,
+      "name": "충무대로",
+      "highway": "secondary",
+      "maxGradePercent": 5.217094900878672,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 8.56798675302446,
+        "gradePercent": 5.217094900878672,
+        "start": {
+          "x": -3459.032,
+          "y": 17.71,
+          "z": -4455.08
+        },
+        "end": {
+          "x": -3452.093,
+          "y": 17.263,
+          "z": -4450.054
+        },
+        "midpointLonLat": [
+          129.02200665083214,
+          35.07995710295099
+        ]
+      }
+    },
+    {
+      "wayId": 933949709,
+      "name": "구덕로",
+      "highway": "secondary",
+      "maxGradePercent": 4.904777088709419,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 4.2815401434534435,
+        "gradePercent": 4.904777088709419,
+        "start": {
+          "x": -3232.153,
+          "y": 13.041,
+          "z": -2624.634
+        },
+        "end": {
+          "x": -3234.918,
+          "y": 12.831,
+          "z": -2621.365
+        },
+        "midpointLonLat": [
+          129.0244478016826,
+          35.096410798773356
+        ]
+      }
+    },
+    {
+      "wayId": 117608556,
+      "name": "구덕로",
+      "highway": "primary_link",
+      "maxGradePercent": 4.893915252267867,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 12.321423010350788,
+        "gradePercent": 4.893915252267867,
+        "start": {
+          "x": -2294.368,
+          "y": 12.155,
+          "z": -2465.736
+        },
+        "end": {
+          "x": -2282.189,
+          "y": 11.552,
+          "z": -2467.604
+        },
+        "midpointLonLat": [
+          129.03484074906942,
+          35.097816703743284
+        ]
+      }
+    },
+    {
+      "wayId": 933949707,
+      "name": "구덕로",
+      "highway": "primary",
+      "maxGradePercent": 4.609505139143291,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 28.072427753936676,
+        "gradePercent": 4.609505139143291,
+        "start": {
+          "x": -3187.35,
+          "y": 13.864,
+          "z": -2580.845
+        },
+        "end": {
+          "x": -3162.002,
+          "y": 15.158,
+          "z": -2568.781
+        },
+        "midpointLonLat": [
+          129.02509495233764,
+          35.09684415037899
+        ]
+      }
+    },
+    {
+      "wayId": 1409934767,
+      "name": "충무대로",
+      "highway": "secondary",
+      "maxGradePercent": 3.645279294580898,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 13.77123560178991,
+        "gradePercent": 3.645279294580898,
+        "start": {
+          "x": -3211.616,
+          "y": 13.044,
+          "z": -4319.067
+        },
+        "end": {
+          "x": -3201.375,
+          "y": 12.542,
+          "z": -4309.86
+        },
+        "midpointLonLat": [
+          129.02474510209652,
+          35.08119909756502
+        ]
+      }
+    },
+    {
+      "wayId": 933949708,
+      "name": "구덕로",
+      "highway": "primary",
+      "maxGradePercent": 2.349914808359784,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 23.277439592876174,
+        "gradePercent": 2.349914808359784,
+        "start": {
+          "x": -3212.699,
+          "y": 12.792,
+          "z": -2592.91
+        },
+        "end": {
+          "x": -3234.054,
+          "y": 12.245,
+          "z": -2602.173
+        },
+        "midpointLonLat": [
+          129.02455949823974,
+          35.096639748067794
+        ]
+      }
+    },
+    {
+      "wayId": 933949710,
+      "name": "구덕로",
+      "highway": "primary",
+      "maxGradePercent": 1.3706906398535061,
+      "lengthAbove15PercentM": 0,
+      "steepestSegment": {
+        "lengthM": 15.028920021079006,
+        "gradePercent": 1.3706906398535061,
+        "start": {
+          "x": -3295.738,
+          "y": 12.206,
+          "z": -2611.279
+        },
+        "end": {
+          "x": -3280.849,
+          "y": 12.0,
+          "z": -2613.325
+        },
+        "midpointLonLat": [
+          129.0238457463548,
+          35.09650700370215
+        ]
+      }
+    }
+  ],
+  "steepestWays": [
+    {
+      "wayId": 690367752,
+      "name": "황령산로",
+      "highway": "service",
+      "maxGradePercent": 76.595478607293,
+      "lengthAbove15PercentM": 38.546066066465954,
+      "steepestSegment": {
+        "lengthM": 5.352796371990609,
+        "gradePercent": 76.595478607293,
+        "start": {
+          "x": 1996.592,
+          "y": 385.611,
+          "z": 4305.19
+        },
+        "end": {
+          "x": 2001.667,
+          "y": 389.711,
+          "z": 4303.488
+        },
+        "midpointLonLat": [
+          129.08198010457784,
+          35.15870985061898
+        ]
+      }
+    },
+    {
+      "wayId": 165399536,
+      "name": "송도해변로",
+      "highway": "tertiary",
+      "maxGradePercent": 60.97833304163019,
+      "lengthAbove15PercentM": 379.84452294968685,
+      "steepestSegment": {
+        "lengthM": 8.839205224452794,
+        "gradePercent": 60.97833304163019,
+        "start": {
+          "x": -3735.144,
+          "y": 11.721,
+          "z": -4754.929
+        },
+        "end": {
+          "x": -3730.387,
+          "y": 17.111,
+          "z": -4747.479
+        },
+        "midpointLonLat": [
+          129.01895884881168,
+          35.077271395886726
+        ]
+      }
+    },
+    {
+      "wayId": 575120402,
+      "name": "다송로",
+      "highway": "secondary",
+      "maxGradePercent": 60.36825003868248,
+      "lengthAbove15PercentM": 575.9412282833093,
+      "steepestSegment": {
+        "lengthM": 32.3149999999996,
+        "gradePercent": 60.36825003868248,
+        "start": {
+          "x": -6407.853,
+          "y": 41.405,
+          "z": -6859.548
+        },
+        "end": {
+          "x": -6440.168,
+          "y": 21.897,
+          "z": -6859.548
+        },
+        "midpointLonLat": [
+          128.98936904657796,
+          35.058310602767634
+        ]
+      }
+    },
+    {
+      "wayId": 702600669,
+      "name": "마린시티1로",
+      "highway": "secondary",
+      "maxGradePercent": 57.9017768267745,
+      "lengthAbove15PercentM": 158.76098758344554,
+      "steepestSegment": {
+        "lengthM": 31.767591614726385,
+        "gradePercent": 57.9017768267745,
+        "start": {
+          "x": 7794.899,
+          "y": 9.703,
+          "z": 3755.892
+        },
+        "end": {
+          "x": 7765.053,
+          "y": 28.097,
+          "z": 3766.773
+        },
+        "midpointLonLat": [
+          129.14553957414617,
+          35.15382647584294
+        ]
+      }
+    },
+    {
+      "wayId": 1351144238,
+      "name": "대교로",
+      "highway": "secondary",
+      "maxGradePercent": 56.80597079945495,
+      "lengthAbove15PercentM": 40.20594162687731,
+      "steepestSegment": {
+        "lengthM": 11.643142273458794,
+        "gradePercent": 56.80597079945495,
+        "start": {
+          "x": -2039.075,
+          "y": 26.043,
+          "z": -1648.765
+        },
+        "end": {
+          "x": -2039.966,
+          "y": 32.657,
+          "z": -1637.156
+        },
+        "midpointLonLat": [
+          129.0375758029289,
+          35.10522450124679
+        ]
+      }
+    },
+    {
+      "wayId": 37399970,
+      "name": "대교로",
+      "highway": "secondary",
+      "maxGradePercent": 53.95568781512279,
+      "lengthAbove15PercentM": 45.03596147988626,
+      "steepestSegment": {
+        "lengthM": 10.636506052271034,
+        "gradePercent": 53.95568781512279,
+        "start": {
+          "x": -2049.817,
+          "y": 26.306,
+          "z": -1649.21
+        },
+        "end": {
+          "x": -2049.207,
+          "y": 20.567,
+          "z": -1659.829
+        },
+        "midpointLonLat": [
+          129.0374659480071,
+          35.105120548662356
+        ]
+      }
+    },
+    {
+      "wayId": 690367751,
+      "name": "황령산로",
+      "highway": "service",
+      "maxGradePercent": 51.064135983907555,
+      "lengthAbove15PercentM": 140.04059421554933,
+      "steepestSegment": {
+        "lengthM": 1.9661548769108022,
+        "gradePercent": 51.064135983907555,
+        "start": {
+          "x": 2127.435,
+          "y": 407.934,
+          "z": 4332.266
+        },
+        "end": {
+          "x": 2128.081,
+          "y": 408.938,
+          "z": 4330.409
+        },
+        "midpointLonLat": [
+          129.08339435407078,
+          35.15895265396276
+        ]
+      }
+    },
+    {
+      "wayId": 483211633,
+      "name": "충무대로34번길",
+      "highway": "residential",
+      "maxGradePercent": 50.2991454245565,
+      "lengthAbove15PercentM": 82.45265995990354,
+      "steepestSegment": {
+        "lengthM": 9.113474913555985,
+        "gradePercent": 50.2991454245565,
+        "start": {
+          "x": -3894.564,
+          "y": 28.246,
+          "z": -4839.904
+        },
+        "end": {
+          "x": -3900.485,
+          "y": 23.662,
+          "z": -4832.976
+        },
+        "midpointLonLat": [
+          129.0171473503319,
+          35.0765048501227
+        ]
+      }
+    },
+    {
+      "wayId": 1432168549,
+      "name": "",
+      "highway": "secondary",
+      "maxGradePercent": 48.98261388125323,
+      "lengthAbove15PercentM": 24.36374508291292,
+      "steepestSegment": {
+        "lengthM": 8.0579611565209,
+        "gradePercent": 48.98261388125323,
+        "start": {
+          "x": 1340.584,
+          "y": 24.61,
+          "z": -5208.393
+        },
+        "end": {
+          "x": 1333.071,
+          "y": 28.557,
+          "z": -5211.306
+        },
+        "midpointLonLat": [
+          129.0746982015185,
+          35.07314669781065
+        ]
+      }
+    },
+    {
+      "wayId": 74859455,
+      "name": "번영로",
+      "highway": "trunk",
+      "maxGradePercent": 48.474839441611905,
+      "lengthAbove15PercentM": 101.54697665158932,
+      "steepestSegment": {
+        "lengthM": 34.02383626224461,
+        "gradePercent": 48.474839441611905,
+        "start": {
+          "x": 2768.912,
+          "y": 61.287,
+          "z": 2682.294
+        },
+        "end": {
+          "x": 2797.367,
+          "y": 77.78,
+          "z": 2700.947
+        },
+        "midpointLonLat": [
+          129.0906001673552,
+          35.144206324705834
+        ]
+      }
+    },
+    {
+      "wayId": 165397746,
+      "name": "다송로",
+      "highway": "secondary",
+      "maxGradePercent": 48.02644804052234,
+      "lengthAbove15PercentM": 38.41539526181464,
+      "steepestSegment": {
+        "lengthM": 19.208166284161592,
+        "gradePercent": 48.02644804052234,
+        "start": {
+          "x": -5882.943,
+          "y": 13.71,
+          "z": -7409.663
+        },
+        "end": {
+          "x": -5900.947,
+          "y": 22.935,
+          "z": -7416.357
+        },
+        "midpointLonLat": [
+          128.9952190204452,
+          35.05333319942108
+        ]
+      }
+    },
+    {
+      "wayId": 994830770,
+      "name": "",
+      "highway": "secondary_link",
+      "maxGradePercent": 46.80413326367403,
+      "lengthAbove15PercentM": 38.829953934358414,
+      "steepestSegment": {
+        "lengthM": 9.0227074096415,
+        "gradePercent": 46.80413326367403,
+        "start": {
+          "x": 1334.735,
+          "y": 29.932,
+          "z": -5224.727
+        },
+        "end": {
+          "x": 1343.267,
+          "y": 25.709,
+          "z": -5221.792
+        },
+        "midpointLonLat": [
+          129.07472209879842,
+          35.073026098783295
+        ]
+      }
+    },
+    {
+      "wayId": 499481680,
+      "name": "해운대로",
+      "highway": "secondary",
+      "maxGradePercent": 44.933576295581105,
+      "lengthAbove15PercentM": 56.937081851148875,
+      "steepestSegment": {
+        "lengthM": 17.350054553228784,
+        "gradePercent": 44.933576295581105,
+        "start": {
+          "x": 12027.817,
+          "y": 67.557,
+          "z": 6466.886
+        },
+        "end": {
+          "x": 12044.489,
+          "y": 59.761,
+          "z": 6471.689
+        },
+        "midpointLonLat": [
+          129.1923355498755,
+          35.1781797002365
+        ]
+      }
+    },
+    {
+      "wayId": 74859423,
+      "name": "관문대로",
+      "highway": "trunk",
+      "maxGradePercent": 44.512387469611426,
+      "lengthAbove15PercentM": 8.348237897904065,
+      "steepestSegment": {
+        "lengthM": 8.348237897904065,
+        "gradePercent": 44.512387469611426,
+        "start": {
+          "x": -784.623,
+          "y": 27.783,
+          "z": 1470.853
+        },
+        "end": {
+          "x": -777.883,
+          "y": 24.067,
+          "z": 1465.927
+        },
+        "midpointLonLat": [
+          129.05141024999043,
+          35.13320554852915
+        ]
+      }
+    },
+    {
+      "wayId": 795055141,
+      "name": "황령산로",
+      "highway": "tertiary",
+      "maxGradePercent": 44.19209072621368,
+      "lengthAbove15PercentM": 1887.1620812686106,
+      "steepestSegment": {
+        "lengthM": 22.1691253774257,
+        "gradePercent": 44.19209072621368,
+        "start": {
+          "x": 2387.202,
+          "y": 344.56,
+          "z": 4437.395
+        },
+        "end": {
+          "x": 2368.02,
+          "y": 354.357,
+          "z": 4426.281
+        },
+        "midpointLonLat": [
+          129.08614144727764,
+          35.15985647667331
+        ]
+      }
+    },
+    {
+      "wayId": 165499177,
+      "name": "충장대로",
+      "highway": "secondary",
+      "maxGradePercent": 42.37414891538519,
+      "lengthAbove15PercentM": 23.310345784451364,
+      "steepestSegment": {
+        "lengthM": 9.156526087987693,
+        "gradePercent": 42.37414891538519,
+        "start": {
+          "x": 611.214,
+          "y": 16.908,
+          "z": 1138.692
+        },
+        "end": {
+          "x": 620.355,
+          "y": 20.788,
+          "z": 1139.225
+        },
+        "midpointLonLat": [
+          129.06677045069236,
+          35.13024289987295
+        ]
+      }
+    },
+    {
+      "wayId": 165382241,
+      "name": "망양로",
+      "highway": "secondary",
+      "maxGradePercent": 42.11756751442226,
+      "lengthAbove15PercentM": 286.4464188610012,
+      "steepestSegment": {
+        "lengthM": 23.700324090611065,
+        "gradePercent": 42.11756751442226,
+        "start": {
+          "x": -2680.112,
+          "y": 122.87,
+          "z": -587.365
+        },
+        "end": {
+          "x": -2659.621,
+          "y": 112.888,
+          "z": -575.456
+        },
+        "midpointLonLat": [
+          129.03064525090602,
+          35.11477124975442
+        ]
+      }
+    },
+    {
+      "wayId": 471358748,
+      "name": "황령산로",
+      "highway": "service",
+      "maxGradePercent": 41.646868361197356,
+      "lengthAbove15PercentM": 53.93760821606455,
+      "steepestSegment": {
+        "lengthM": 7.073761163624089,
+        "gradePercent": 41.646868361197356,
+        "start": {
+          "x": 2033.363,
+          "y": 365.803,
+          "z": 4384.705
+        },
+        "end": {
+          "x": 2028.879,
+          "y": 368.749,
+          "z": 4379.234
+        },
+        "midpointLonLat": [
+          129.08233184593107,
+          35.159407998478265
+        ]
+      }
+    },
+    {
+      "wayId": 575120575,
+      "name": "감천항로",
+      "highway": "secondary",
+      "maxGradePercent": 40.664726681503915,
+      "lengthAbove15PercentM": 495.712976856115,
+      "steepestSegment": {
+        "lengthM": 34.354097863281986,
+        "gradePercent": 40.664726681503915,
+        "start": {
+          "x": -6325.792,
+          "y": 42.41,
+          "z": -5400.49
+        },
+        "end": {
+          "x": -6325.71,
+          "y": 28.44,
+          "z": -5366.136
+        },
+        "midpointLonLat": [
+          128.990449393842,
+          35.07158670307677
+        ]
+      }
+    },
+    {
+      "wayId": 164681537,
+      "name": "",
+      "highway": "secondary_link",
+      "maxGradePercent": 39.918949143614675,
+      "lengthAbove15PercentM": 61.94855290428212,
+      "steepestSegment": {
+        "lengthM": 20.496531535847733,
+        "gradePercent": 39.918949143614675,
+        "start": {
+          "x": 347.509,
+          "y": 24.126,
+          "z": 3221.128
+        },
+        "end": {
+          "x": 328.363,
+          "y": 15.944,
+          "z": 3213.811
+        },
+        "midpointLonLat": [
+          129.0637155515041,
+          35.14893539837734
+        ]
+      }
+    },
+    {
+      "wayId": 797760110,
+      "name": "충장대로",
+      "highway": "secondary",
+      "maxGradePercent": 38.365223813788965,
+      "lengthAbove15PercentM": 172.23592528078328,
+      "steepestSegment": {
+        "lengthM": 30.381681224053434,
+        "gradePercent": 38.365223813788965,
+        "start": {
+          "x": -1989.102,
+          "y": 16.613,
+          "z": -1630.112
+        },
+        "end": {
+          "x": -2019.457,
+          "y": 28.269,
+          "z": -1631.385
+        },
+        "midpointLonLat": [
+          129.03796327200754,
+          35.105334326401305
+        ]
+      }
+    },
+    {
+      "wayId": 37401672,
+      "name": "신선대산복로",
+      "highway": "secondary",
+      "maxGradePercent": 37.94442803481728,
+      "lengthAbove15PercentM": 366.9244077996898,
+      "steepestSegment": {
+        "lengthM": 29.925342370639527,
+        "gradePercent": 37.94442803481728,
+        "start": {
+          "x": 3692.906,
+          "y": 57.263,
+          "z": -427.222
+        },
+        "end": {
+          "x": 3673.706,
+          "y": 45.908,
+          "z": -404.268
+        },
+        "midpointLonLat": [
+          129.10049735200855,
+          35.11626111538947
+        ]
+      }
+    },
+    {
+      "wayId": 505267668,
+      "name": "해관로",
+      "highway": "secondary",
+      "maxGradePercent": 37.88476197189409,
+      "lengthAbove15PercentM": 172.19063228137074,
+      "steepestSegment": {
+        "lengthM": 15.2277583379827,
+        "gradePercent": 37.88476197189409,
+        "start": {
+          "x": -2168.845,
+          "y": 22.168,
+          "z": -1424.018
+        },
+        "end": {
+          "x": -2177.513,
+          "y": 27.937,
+          "z": -1436.538
+        },
+        "midpointLonLat": [
+          129.03610624940188,
+          35.107137200921294
+        ]
+      }
+    },
+    {
+      "wayId": 153160854,
+      "name": "충장대로",
+      "highway": "secondary",
+      "maxGradePercent": 37.223103007658345,
+      "lengthAbove15PercentM": 22.087762025118465,
+      "steepestSegment": {
+        "lengthM": 9.776186577597546,
+        "gradePercent": 37.223103007658345,
+        "start": {
+          "x": 618.035,
+          "y": 20.033,
+          "z": 1150.211
+        },
+        "end": {
+          "x": 608.267,
+          "y": 16.394,
+          "z": 1149.811
+        },
+        "midpointLonLat": [
+          129.06674149578706,
+          35.13034229739344
+        ]
+      }
+    },
+    {
+      "wayId": 1554946638,
+      "name": "중앙대로",
+      "highway": "primary",
+      "maxGradePercent": 37.00690737682267,
+      "lengthAbove15PercentM": 19.033891077333408,
+      "steepestSegment": {
+        "lengthM": 10.714216023582855,
+        "gradePercent": 37.00690737682267,
+        "start": {
+          "x": -1413.318,
+          "y": 27.815,
+          "z": 456.066
+        },
+        "end": {
+          "x": -1417.529,
+          "y": 23.85,
+          "z": 446.214
+        },
+        "midpointLonLat": [
+          129.04443764821042,
+          35.12405719949294
+        ]
+      }
+    },
+    {
+      "wayId": 165393181,
+      "name": "절영로",
+      "highway": "secondary",
+      "maxGradePercent": 36.98003940317721,
+      "lengthAbove15PercentM": 424.22256156294344,
+      "steepestSegment": {
+        "lengthM": 24.564603355234738,
+        "gradePercent": 36.98003940317721,
+        "start": {
+          "x": -818.53,
+          "y": 62.766,
+          "z": -5063.394
+        },
+        "end": {
+          "x": -825.287,
+          "y": 71.85,
+          "z": -5039.777
+        },
+        "midpointLonLat": [
+          129.05096324936258,
+          35.07457000015704
+        ]
+      }
+    },
+    {
+      "wayId": 37395008,
+      "name": "중앙대로",
+      "highway": "primary",
+      "maxGradePercent": 36.882734957028276,
+      "lengthAbove15PercentM": 119.06438864907167,
+      "steepestSegment": {
+        "lengthM": 19.58640000102111,
+        "gradePercent": 36.882734957028276,
+        "start": {
+          "x": -2168.845,
+          "y": 22.168,
+          "z": -1424.018
+        },
+        "end": {
+          "x": -2174.329,
+          "y": 29.392,
+          "z": -1442.821
+        },
+        "midpointLonLat": [
+          129.03612375318363,
+          35.10710894873304
+        ]
+      }
+    },
+    {
+      "wayId": 499481682,
+      "name": "해운대로",
+      "highway": "secondary",
+      "maxGradePercent": 36.37479248522659,
+      "lengthAbove15PercentM": 57.13100264591381,
+      "steepestSegment": {
+        "lengthM": 31.706022803247777,
+        "gradePercent": 36.37479248522659,
+        "start": {
+          "x": 12054.593,
+          "y": 51.378,
+          "z": 6494.662
+        },
+        "end": {
+          "x": 12024.034,
+          "y": 62.911,
+          "z": 6486.211
+        },
+        "midpointLonLat": [
+          129.19237029906034,
+          35.178369897762934
+        ]
+      }
+    },
+    {
+      "wayId": 37402958,
+      "name": "충무대로",
+      "highway": "secondary",
+      "maxGradePercent": 35.81159002105227,
+      "lengthAbove15PercentM": 22.898007406389652,
+      "steepestSegment": {
+        "lengthM": 5.830514642808492,
+        "gradePercent": 35.81159002105227,
+        "start": {
+          "x": -3771.079,
+          "y": 30.037,
+          "z": -4624.641
+        },
+        "end": {
+          "x": -3768.105,
+          "y": 27.949,
+          "z": -4629.656
+        },
+        "midpointLonLat": [
+          129.01855394741773,
+          35.078387053801556
+        ]
+      }
+    },
+    {
+      "wayId": 74859424,
+      "name": "번영로",
+      "highway": "trunk",
+      "maxGradePercent": 35.52365034592428,
+      "lengthAbove15PercentM": 64.36841787708397,
+      "steepestSegment": {
+        "lengthM": 32.18419247083864,
+        "gradePercent": 35.52365034592428,
+        "start": {
+          "x": 3034.215,
+          "y": 77.051,
+          "z": 2878.092
+        },
+        "end": {
+          "x": 3056.437,
+          "y": 65.618,
+          "z": 2901.373
+        },
+        "midpointLonLat": [
+          129.09348286539398,
+          35.14598798872575
+        ]
+      }
+    },
+    {
+      "wayId": 165501111,
+      "name": "",
+      "highway": "secondary",
+      "maxGradePercent": 34.74896957430262,
+      "lengthAbove15PercentM": 31.458481678483526,
+      "steepestSegment": {
+        "lengthM": 4.164152254661619,
+        "gradePercent": 34.74896957430262,
+        "start": {
+          "x": 4752.53,
+          "y": 61.269,
+          "z": -1399.21
+        },
+        "end": {
+          "x": 4754.85,
+          "y": 62.716,
+          "z": -1395.752
+        },
+        "midpointLonLat": [
+          129.11226605046377,
+          35.10743215142839
+        ]
+      }
+    },
+    {
+      "wayId": 797009120,
+      "name": "황령대로",
+      "highway": "secondary",
+      "maxGradePercent": 33.82351111416786,
+      "lengthAbove15PercentM": 41.51550071961077,
+      "steepestSegment": {
+        "lengthM": 20.75775035980541,
+        "gradePercent": 33.82351111416786,
+        "start": {
+          "x": 360.424,
+          "y": 28.419,
+          "z": 3222.596
+        },
+        "end": {
+          "x": 342.006,
+          "y": 21.398,
+          "z": 3213.022
+        },
+        "midpointLonLat": [
+          129.06386155195514,
+          35.148938451574196
+        ]
+      }
+    },
+    {
+      "wayId": 1463400797,
+      "name": "",
+      "highway": "trunk",
+      "maxGradePercent": 33.62705189640621,
+      "lengthAbove15PercentM": 22.357000022364332,
+      "steepestSegment": {
+        "lengthM": 22.357000022364332,
+        "gradePercent": 33.62705189640621,
+        "start": {
+          "x": -777.883,
+          "y": 24.067,
+          "z": 1465.927
+        },
+        "end": {
+          "x": -759.998,
+          "y": 16.549,
+          "z": 1452.512
+        },
+        "midpointLonLat": [
+          129.05154562393076,
+          35.133123076241276
+        ]
+      }
+    },
+    {
+      "wayId": 37402149,
+      "name": "우암로",
+      "highway": "secondary",
+      "maxGradePercent": 33.081219579212316,
+      "lengthAbove15PercentM": 71.87778013492093,
+      "steepestSegment": {
+        "lengthM": 17.904418504939017,
+        "gradePercent": 33.081219579212316,
+        "start": {
+          "x": 2104.087,
+          "y": 15.743,
+          "z": -1035.803
+        },
+        "end": {
+          "x": 2094.328,
+          "y": 21.666,
+          "z": -1020.792
+        },
+        "midpointLonLat": [
+          129.0830804459544,
+          35.11075229840937
+        ]
+      }
+    },
+    {
+      "wayId": 74859489,
+      "name": "번영로",
+      "highway": "trunk",
+      "maxGradePercent": 33.07966143995479,
+      "lengthAbove15PercentM": 81.5946783860171,
+      "steepestSegment": {
+        "lengthM": 27.197980899324154,
+        "gradePercent": 33.07966143995479,
+        "start": {
+          "x": 3041.523,
+          "y": 64.879,
+          "z": 2934.573
+        },
+        "end": {
+          "x": 3023.101,
+          "y": 73.876,
+          "z": 2914.564
+        },
+        "midpointLonLat": [
+          129.09333977857494,
+          35.14630127640039
+        ]
+      }
+    },
+    {
+      "wayId": 1355593040,
+      "name": "중앙대로",
+      "highway": "primary",
+      "maxGradePercent": 33.011726682873395,
+      "lengthAbove15PercentM": 34.864911121330614,
+      "steepestSegment": {
+        "lengthM": 10.75375436766157,
+        "gradePercent": 33.011726682873395,
+        "start": {
+          "x": -1403.531,
+          "y": 20.658,
+          "z": 439.465
+        },
+        "end": {
+          "x": -1399.739,
+          "y": 24.208,
+          "z": 449.528
+        },
+        "midpointLonLat": [
+          129.04458925053132,
+          35.12399745306205
+        ]
+      }
+    },
+    {
+      "wayId": 1463400795,
+      "name": "좌천고가교",
+      "highway": "trunk_link",
+      "maxGradePercent": 32.7428042486084,
+      "lengthAbove15PercentM": 22.646197142125185,
+      "steepestSegment": {
+        "lengthM": 22.646197142125185,
+        "gradePercent": 32.7428042486084,
+        "start": {
+          "x": -777.883,
+          "y": 24.067,
+          "z": 1465.927
+        },
+        "end": {
+          "x": -762.785,
+          "y": 16.652,
+          "z": 1449.048
+        },
+        "midpointLonLat": [
+          129.0515303026243,
+          35.13310749999106
+        ]
+      }
+    },
+    {
+      "wayId": 165393183,
+      "name": "하나길",
+      "highway": "secondary",
+      "maxGradePercent": 32.1786623302534,
+      "lengthAbove15PercentM": 97.44410670977548,
+      "steepestSegment": {
+        "lengthM": 5.864134377723651,
+        "gradePercent": 32.1786623302534,
+        "start": {
+          "x": -567.43,
+          "y": 50.334,
+          "z": -2862.891
+        },
+        "end": {
+          "x": -572.996,
+          "y": 48.447,
+          "z": -2861.045
+        },
+        "midpointLonLat": [
+          129.05373060055808,
+          35.094261703421516
+        ]
+      }
+    },
+    {
+      "wayId": 164681581,
+      "name": "황령대로",
+      "highway": "secondary",
+      "maxGradePercent": 31.694808016871157,
+      "lengthAbove15PercentM": 70.71206149742063,
+      "steepestSegment": {
+        "lengthM": 23.86195239287839,
+        "gradePercent": 31.694808016871157,
+        "start": {
+          "x": 427.191,
+          "y": 24.898,
+          "z": 3248.415
+        },
+        "end": {
+          "x": 404.935,
+          "y": 32.461,
+          "z": 3239.809
+        },
+        "midpointLonLat": [
+          129.06457454519628,
+          35.149175000136196
+        ]
+      }
+    },
+    {
+      "wayId": 164681548,
+      "name": "황령대로",
+      "highway": "secondary",
+      "maxGradePercent": 31.660692526808678,
+      "lengthAbove15PercentM": 107.48731126195759,
+      "steepestSegment": {
+        "lengthM": 28.385355097303258,
+        "gradePercent": 31.660692526808678,
+        "start": {
+          "x": 332.329,
+          "y": 15.733,
+          "z": 3194.163
+        },
+        "end": {
+          "x": 358.609,
+          "y": 24.72,
+          "z": 3204.891
+        },
+        "midpointLonLat": [
+          129.06379837561718,
+          35.1487740375982
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "DEM heights may reflect adjacent slopes or structures rather than road decks.",
+    "No automatic smoothing or actual-road grade inference.",
+    "Segments shorter than 1m excluded to avoid rounding-dominated ratios.",
+    "Bridges and tunnels excluded by the terrain input; this is not full-route validation."
+  ]
+}

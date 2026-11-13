@@ -1,0 +1,79 @@
+{
+  "researchSection": 135,
+  "targets": [
+    {
+      "wayId": "164823873",
+      "startLonLat": [
+        128.99191479681775,
+        35.08520559780243
+      ],
+      "endLonLat": [
+        128.99213949831773,
+        35.085276095623115
+      ],
+      "horizontalLengthM": 21.88883025654854,
+      "draftRiseM": 5.391000000000005,
+      "gradePercent": 24.62899998224969,
+      "nearestSourceNodes": [
+        {
+          "nodeId": "6367278168",
+          "coordinate": [
+            128.9919148,
+            35.0852056
+          ],
+          "isWayEndpoint": false
+        },
+        {
+          "nodeId": "6367278169",
+          "coordinate": [
+            128.9921395,
+            35.0852761
+          ],
+          "isWayEndpoint": false
+        }
+      ],
+      "priority": "road_segment_review",
+      "actualGradeVerified": false
+    },
+    {
+      "wayId": "1150052931",
+      "startLonLat": [
+        128.98912939759603,
+        35.085918301181906
+      ],
+      "endLonLat": [
+        128.98917720315075,
+        35.0860246999211
+      ],
+      "horizontalLengthM": 12.604668381199195,
+      "draftRiseM": 2.5700000000000003,
+      "gradePercent": 20.389271040508667,
+      "nearestSourceNodes": [
+        {
+          "nodeId": "13127483936",
+          "coordinate": [
+            128.9891294,
+            35.0859183
+          ],
+          "isWayEndpoint": false
+        },
+        {
+          "nodeId": "10698507038",
+          "coordinate": [
+            128.9891772,
+            35.0860247
+          ],
+          "isWayEndpoint": true
+        }
+      ],
+      "priority": "junction_first",
+      "actualGradeVerified": false
+    }
+  ],
+  "decision": "짧은 교차로 연결1150052931의 표고 차를 먼저 검증한다. 연결점 일치만으로 주행 가능한 종단이라고 판단하지 않는다.",
+  "limits": [
+    "좌표는 생성된 참고선을 역투영한 조사 대상 위치다.",
+    "표고 차는DEM 기반이며 실제 노면 측정값이 아니다.",
+    "가장 가까운 원본 노드는 사진 위치 확인을 대신하지 않는다."
+  ]
+}

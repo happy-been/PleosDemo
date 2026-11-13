@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "researchSection": 118,
+  "scope": "감천지하차도 서측 접근부의 관찰 기반 제작 명세",
+  "status": "visual_reference_not_georeferenced",
+  "sourceFile": "docs/busan-cheonma-corridor.json",
+  "automaticGeometryImportAllowed": false,
+  "segments": [
+    {
+      "id": "covered",
+      "label": "덮인 내부",
+      "sourceRecord": "streetview111",
+      "captureMonth": "2026-04",
+      "visibleLaneSpaces": 2,
+      "laneEvidence": "candidate_from_signals",
+      "requiredGeometryFeatures": [
+        "천장",
+        "양측 벽체",
+        "측면 통로"
+      ],
+      "panoIds": [
+        "puUsFNLAzPN8BNVuMH7tWA"
+      ],
+      "coordinate": null,
+      "elevationM": null,
+      "laneWidthM": null,
+      "lengthM": null
+    },
+    {
+      "id": "portal",
+      "label": "덮개 종료 부근",
+      "sourceRecord": "westernPortalStreetview112",
+      "captureMonth": "2026-04",
+      "visibleLaneSpaces": 2,
+      "laneEvidence": "visual_observation",
+      "requiredGeometryFeatures": [
+        "천장 종료",
+        "옹벽 연속",
+        "측면 배수로"
+      ],
+      "panoIds": [
+        "oR3O_uNGD6zOmGZ9G8O2dA"
+      ],
+      "coordinate": null,
+      "elevationM": null,
+      "laneWidthM": null,
+      "lengthM": null
+    },
+    {
+      "id": "open_cut",
+      "label": "개방 접근로",
+      "sourceRecord": "westernApproach113",
+      "captureMonth": "2026-04",
+      "visibleLaneSpaces": 2,
+      "laneEvidence": "visual_observation",
+      "requiredGeometryFeatures": [
+        "높은 옹벽",
+        "좌측 분리벽",
+        "주변 지상도로와 높이 차"
+      ],
+      "panoIds": [
+        "NJ5GZc7479CoScAgHbLSng",
+        "COTo1Tbpqz9v1Wk_DVjQbQ",
+        "TEGUQvWkR1WRGLTq_M1lkw"
+      ],
+      "coordinate": null,
+      "elevationM": null,
+      "laneWidthM": null,
+      "lengthM": null
+    },
+    {
+      "id": "parallel",
+      "label": "병행도로 분리 구간",
+      "sourceRecord": "westernSurfaceTransition114",
+      "captureMonth": "2026-04",
+      "visibleLaneSpaces": 2,
+      "laneEvidence": "visual_observation",
+      "requiredGeometryFeatures": [
+        "중앙분리시설",
+        "외측 도로",
+        "분리봉",
+        "사선 도색"
+      ],
+      "panoIds": [
+        "AcCrHNJsnpjRAupdFbvyZg",
+        "syjuz5OnU0wtRdOCD6IGKw",
+        "-6sWUWn-3qxYuwRRi8aBuw"
+      ],
+      "coordinate": null,
+      "elevationM": null,
+      "laneWidthM": null,
+      "lengthM": null
+    },
+    {
+      "id": "lane_addition",
+      "label": "외측 차로 접속 후보",
+      "sourceRecord": "laneConnection117",
+      "captureMonth": "2025-07",
+      "visibleLaneSpaces": 4,
+      "laneEvidence": "visual_observation",
+      "requiredGeometryFeatures": [
+        "본선2개 공간",
+        "외측2개 공간",
+        "유도선",
+        "사선 도색 끝"
+      ],
+      "panoIds": [
+        "smcZMo_rCi-NfgQYp0RUvw",
+        "uJY8lOEANC-q-wfAJ3SuVg"
+      ],
+      "coordinate": null,
+      "elevationM": null,
+      "laneWidthM": null,
+      "lengthM": null
+    },
+    {
+      "id": "west_fork",
+      "label": "지하 접근축/우측 병행축 분기 후보",
+      "sourceRecord": "westFork123",
+      "captureMonth": "2025-07",
+      "visibleLaneSpaces": null,
+      "laneEvidence": "right_branch_two_spaces_observed",
+      "requiredGeometryFeatures": [
+        "사선 분리구역",
+        "충격흡수시설",
+        "초록 방향 진입차단시설",
+        "우측 분홍 방향2차로"
+      ],
+      "panoIds": [
+        "2yuU0GhhX_FBFLpquu2uxA"
+      ],
+      "coordinate": null,
+      "elevationM": null,
+      "laneWidthM": null,
+      "lengthM": null
+    }
+  ],
+  "transitions": [
+    {
+      "from": "covered",
+      "to": "portal",
+      "status": "visual_sequence_not_legal_route",
+      "coordinateVerified": false,
+      "elevationVerified": false,
+      "sameCaptureMonth": true
+    },
+    {
+      "from": "portal",
+      "to": "open_cut",
+      "status": "visual_sequence_not_legal_route",
+      "coordinateVerified": false,
+      "elevationVerified": false,
+      "sameCaptureMonth": true
+    },
+    {
+      "from": "open_cut",
+      "to": "parallel",
+      "status": "visual_sequence_not_legal_route",
+      "coordinateVerified": false,
+      "elevationVerified": false,
+      "sameCaptureMonth": true
+    },
+    {
+      "from": "parallel",
+      "to": "lane_addition",
+      "status": "visual_sequence_not_legal_route",
+      "coordinateVerified": false,
+      "elevationVerified": false,
+      "sameCaptureMonth": false
+    },
+    {
+      "from": "lane_addition",
+      "to": "west_fork",
+      "status": "map_selected_sequence_not_legal_route",
+      "coordinateVerified": false,
+      "elevationVerified": false,
+      "sameCaptureMonth": true
+    }
+  ],
+  "laneAddition": {
+    "interpretation": "2+2→4",
+    "status": "inferred_from_2025_07_front_and_back_views",
+    "laneChangePermissionVerified": false,
+    "latestStateVerified": false
+  },
+  "constraints": [
+    "구간 길이·차로 폭·고도는 미확인 값을 유지하고 사진만으로 수치를 확정하지 않는다.",
+    "Do not use observation order as a vehicle routing graph.",
+    "Do not apply one roof mesh to the entire OSM tunnel-tagged chain.",
+    "Keep industrial surface access separate until a connection is verified.",
+    "Do not lower the full centerline solely to hide the terrain conflict."
+  ],
+  "nextGeometryEvidence": [
+    "거리뷰 개구부와 원본 도로 좌표 대조",
+    "외측 접속부와 원본 공유 노드 대조",
+    "개방 접근로 양끝 높이 근거 확보",
+    "반대 방향 개구부 및 차로 연결 확인"
+  ],
+  "sourceTopologyCandidates": {
+    "report": "docs/busan-gamcheon-west-source-joins.json",
+    "streetviewMatched": false,
+    "candidateConnectorWays": [
+      1150052936,
+      1150052937
+    ],
+    "warning": "서측 연속축은 원본상 장평지하차도로 이어진다. 거리뷰 차로 확장 후보를 원본 접속 노드에 임의로 붙이지 않는다."
+  },
+  "verticalSeparationEvidence": {
+    "sourceRecord": "westVerticalSeparation124",
+    "relativeOrder": "pink_surface_branch_above_green_approach",
+    "measuredDifferenceM": null,
+    "sourceNodeMatched": false
+  }
+}

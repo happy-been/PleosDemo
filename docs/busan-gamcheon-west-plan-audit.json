@@ -1,0 +1,129 @@
+{
+  "researchSection": 121,
+  "source": "docs/concepts/busan-major-road-geography.json",
+  "roads": [
+    {
+      "wayId": "795662494",
+      "group": "Gamcheon open approach",
+      "planLengthM": 461.99,
+      "start": [
+        128.9965745,
+        35.0863054
+      ],
+      "end": [
+        128.9918375,
+        35.0848834
+      ]
+    },
+    {
+      "wayId": "680031472",
+      "group": "Gamcheon open approach",
+      "planLengthM": 466.23,
+      "start": [
+        128.9918355,
+        35.084827
+      ],
+      "end": [
+        128.996627,
+        35.0862417
+      ]
+    },
+    {
+      "wayId": "1150052930",
+      "group": "Jangpyeong underground",
+      "planLengthM": 1868.45,
+      "start": [
+        128.9918375,
+        35.0848834
+      ],
+      "end": [
+        128.9720258,
+        35.0853165
+      ]
+    },
+    {
+      "wayId": "1150052938",
+      "group": "Jangpyeong underground",
+      "planLengthM": 1868.1,
+      "start": [
+        128.9720153,
+        35.0852604
+      ],
+      "end": [
+        128.9918355,
+        35.084827
+      ]
+    },
+    {
+      "wayId": "1409932037",
+      "group": "Surface Eulsukdo-daero",
+      "planLengthM": 57.91,
+      "start": [
+        128.9934993,
+        35.0853387
+      ],
+      "end": [
+        128.9929193,
+        35.0851243
+      ]
+    },
+    {
+      "wayId": "1409932038",
+      "group": "Surface Eulsukdo-daero",
+      "planLengthM": 377.13,
+      "start": [
+        128.9929193,
+        35.0851243
+      ],
+      "end": [
+        128.9891772,
+        35.0860247
+      ]
+    },
+    {
+      "wayId": "1150052933",
+      "group": "Surface Eulsukdo-daero",
+      "planLengthM": 513.46,
+      "start": [
+        128.9891065,
+        35.0858605
+      ],
+      "end": [
+        128.9942701,
+        35.0853772
+      ]
+    },
+    {
+      "wayId": "1150052936",
+      "group": "Source connectors",
+      "planLengthM": 15.95,
+      "start": [
+        128.9929193,
+        35.0851243
+      ],
+      "end": [
+        128.9927859,
+        35.0850312
+      ]
+    },
+    {
+      "wayId": "1150052937",
+      "group": "Source connectors",
+      "planLengthM": 14.96,
+      "start": [
+        128.9927632,
+        35.0849126
+      ],
+      "end": [
+        128.9928802,
+        35.0850071
+      ]
+    }
+  ],
+  "plot": "docs/concepts/busan-gamcheon-west-source-separation.png",
+  "limits": [
+    "Plan geometry only; no measured height.",
+    "Source tunnel boundary is not verified portal.",
+    "Streetview panoramas remain unmatched."
+  ]
+}

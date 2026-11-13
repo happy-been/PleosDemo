@@ -1,0 +1,399 @@
+{
+  "researchSection": 103,
+  "status": "reference_node_continuity_only",
+  "joins": [
+    {
+      "nodeId": "1769452461",
+      "a": {
+        "wayId": "165386536",
+        "sourceNodeIndex": 0,
+        "interior": false,
+        "point": {
+          "x": -1997.7011407888122,
+          "y": 28.773278607491267,
+          "z": -4254.718195156794
+        }
+      },
+      "b": {
+        "wayId": "165395427",
+        "sourceNodeIndex": 4,
+        "interior": false,
+        "point": {
+          "x": -1997.7011407888122,
+          "y": 28.773278607491267,
+          "z": -4254.718195156794
+        }
+      },
+      "gapM": 0.0,
+      "hasInteriorNode": false
+    },
+    {
+      "nodeId": "1769452461",
+      "a": {
+        "wayId": "165386536",
+        "sourceNodeIndex": 0,
+        "interior": false,
+        "point": {
+          "x": -1997.7011407888122,
+          "y": 28.773278607491267,
+          "z": -4254.718195156794
+        }
+      },
+      "b": {
+        "wayId": "800593501",
+        "sourceNodeIndex": 6,
+        "interior": false,
+        "point": {
+          "x": -1997.7011407888122,
+          "y": 28.773278607491267,
+          "z": -4254.718195156794
+        }
+      },
+      "gapM": 0.0,
+      "hasInteriorNode": false
+    },
+    {
+      "nodeId": "6367277984",
+      "a": {
+        "wayId": "165386536",
+        "sourceNodeIndex": 3,
+        "interior": true,
+        "point": {
+          "x": -3021.1996418869726,
+          "y": 11.878020002528046,
+          "z": -4553.332170660572
+        }
+      },
+      "b": {
+        "wayId": "680031467",
+        "sourceNodeIndex": 0,
+        "interior": false,
+        "point": {
+          "x": -3021.1996418869726,
+          "y": 11.878020002528046,
+          "z": -4553.332170660572
+        }
+      },
+      "gapM": 0.0,
+      "hasInteriorNode": true
+    },
+    {
+      "nodeId": "5006341547",
+      "a": {
+        "wayId": "165386536",
+        "sourceNodeIndex": 14,
+        "interior": false,
+        "point": {
+          "x": -3402.2148127552077,
+          "y": 9.385,
+          "z": -4478.108802785038
+        }
+      },
+      "b": {
+        "wayId": "1357168917",
+        "sourceNodeIndex": 0,
+        "interior": false,
+        "point": {
+          "x": -3402.215,
+          "y": 9.385,
+          "z": -4478.109
+        }
+      },
+      "gapM": 0.00027194549741123335,
+      "hasInteriorNode": false
+    },
+    {
+      "nodeId": "5006341547",
+      "a": {
+        "wayId": "165386536",
+        "sourceNodeIndex": 14,
+        "interior": false,
+        "point": {
+          "x": -3402.2148127552077,
+          "y": 9.385,
+          "z": -4478.108802785038
+        }
+      },
+      "b": {
+        "wayId": "1357168923",
+        "sourceNodeIndex": 0,
+        "interior": false,
+        "point": {
+          "x": -3402.215,
+          "y": 9.385,
+          "z": -4478.109
+        }
+      },
+      "gapM": 0.00027194549741123335,
+      "hasInteriorNode": false
+    },
+    {
+      "nodeId": "6367278125",
+      "a": {
+        "wayId": "520483445",
+        "sourceNodeIndex": 2,
+        "interior": true,
+        "point": {
+          "x": -3379.867961926789,
+          "y": 8.185964084308498,
+          "z": -4515.548134586862
+        }
+      },
+      "b": {
+        "wayId": "1463429687",
+        "sourceNodeIndex": 0,
+        "interior": false,
+        "point": {
+          "x": -3379.867961926789,
+          "y": 8.185964084308498,
+          "z": -4515.548134586862
+        }
+      },
+      "gapM": 0.0,
+      "hasInteriorNode": true
+    },
+    {
+      "nodeId": "6236940011",
+      "a": {
+        "wayId": "520483445",
+        "sourceNodeIndex": 15,
+        "interior": false,
+        "point": {
+          "x": -3075.224995533862,
+          "y": 11.077610640471208,
+          "z": -4577.639381624698
+        }
+      },
+      "b": {
+        "wayId": "1546869064",
+        "sourceNodeIndex": 11,
+        "interior": false,
+        "point": {
+          "x": -3075.224995533862,
+          "y": 11.077610640471208,
+          "z": -4577.639381624698
+        }
+      },
+      "gapM": 0.0,
+      "hasInteriorNode": false
+    },
+    {
+      "nodeId": "6236940011",
+      "a": {
+        "wayId": "520483445",
+        "sourceNodeIndex": 15,
+        "interior": false,
+        "point": {
+          "x": -3075.224995533862,
+          "y": 11.077610640471208,
+          "z": -4577.639381624698
+        }
+      },
+      "b": {
+        "wayId": "1546869065",
+        "sourceNodeIndex": 0,
+        "interior": false,
+        "point": {
+          "x": -3075.224995533862,
+          "y": 11.077610640471208,
+          "z": -4577.639381624698
+        }
+      },
+      "gapM": 0.0,
+      "hasInteriorNode": false
+    },
+    {
+      "nodeId": "6236940011",
+      "a": {
+        "wayId": "1546869064",
+        "sourceNodeIndex": 11,
+        "interior": false,
+        "point": {
+          "x": -3075.224995533862,
+          "y": 11.077610640471208,
+          "z": -4577.639381624698
+        }
+      },
+      "b": {
+        "wayId": "1546869065",
+        "sourceNodeIndex": 0,
+        "interior": false,
+        "point": {
+          "x": -3075.224995533862,
+          "y": 11.077610640471208,
+          "z": -4577.639381624698
+        }
+      },
+      "gapM": 0.0,
+      "hasInteriorNode": false
+    },
+    {
+      "nodeId": "6367278124",
+      "a": {
+        "wayId": "680031467",
+        "sourceNodeIndex": 13,
+        "interior": true,
+        "point": {
+          "x": -3397.2852266123887,
+          "y": 8.053593931102553,
+          "z": -4468.423724674889
+        }
+      },
+      "b": {
+        "wayId": "1463429688",
+        "sourceNodeIndex": 1,
+        "interior": false,
+        "point": {
+          "x": -3397.2852266123887,
+          "y": 8.053593931102553,
+          "z": -4468.423724674889
+        }
+      },
+      "gapM": 0.0,
+      "hasInteriorNode": true
+    },
+    {
+      "nodeId": "6367278107",
+      "a": {
+        "wayId": "680031468",
+        "sourceNodeIndex": 0,
+        "interior": false,
+        "point": {
+          "x": -3177.719,
+          "y": 5.51,
+          "z": -4465.788
+        }
+      },
+      "b": {
+        "wayId": "680031470",
+        "sourceNodeIndex": 24,
+        "interior": false,
+        "point": {
+          "x": -3177.718549446564,
+          "y": 5.51,
+          "z": -4465.78840491343
+        }
+      },
+      "gapM": 0.0006057666918741141,
+      "hasInteriorNode": false
+    },
+    {
+      "nodeId": "13438010649",
+      "a": {
+        "wayId": "680031469",
+        "sourceNodeIndex": 0,
+        "interior": false,
+        "point": {
+          "x": -3182.1115201221255,
+          "y": 5.461,
+          "z": -4465.087876875283
+        }
+      },
+      "b": {
+        "wayId": "1465130681",
+        "sourceNodeIndex": 2,
+        "interior": false,
+        "point": {
+          "x": -3182.112,
+          "y": 5.461,
+          "z": -4465.088
+        }
+      },
+      "gapM": 0.000495421507844033,
+      "hasInteriorNode": false
+    },
+    {
+      "nodeId": "6367278123",
+      "a": {
+        "wayId": "680031469",
+        "sourceNodeIndex": 16,
+        "interior": false,
+        "point": {
+          "x": -3355.356458883412,
+          "y": 7.623928049107694,
+          "z": -4483.357203323158
+        }
+      },
+      "b": {
+        "wayId": "1463429688",
+        "sourceNodeIndex": 0,
+        "interior": false,
+        "point": {
+          "x": -3355.356458883412,
+          "y": 7.623928049107694,
+          "z": -4483.357203323158
+        }
+      },
+      "gapM": 0.0,
+      "hasInteriorNode": false
+    },
+    {
+      "nodeId": "6367278128",
+      "a": {
+        "wayId": "680031470",
+        "sourceNodeIndex": 0,
+        "interior": false,
+        "point": {
+          "x": -3353.6101848264316,
+          "y": 7.87294482381859,
+          "z": -4538.398692012303
+        }
+      },
+      "b": {
+        "wayId": "1463429687",
+        "sourceNodeIndex": 1,
+        "interior": false,
+        "point": {
+          "x": -3353.6101848264316,
+          "y": 7.87294482381859,
+          "z": -4538.398692012303
+        }
+      },
+      "gapM": 0.0,
+      "hasInteriorNode": false
+    },
+    {
+      "nodeId": "5006341550",
+      "a": {
+        "wayId": "1357168918",
+        "sourceNodeIndex": 1,
+        "interior": false,
+        "point": {
+          "x": -3406.271,
+          "y": 8.895,
+          "z": -4484.78
+        }
+      },
+      "b": {
+        "wayId": "1546869064",
+        "sourceNodeIndex": 0,
+        "interior": false,
+        "point": {
+          "x": -3406.2712618669516,
+          "y": 8.895,
+          "z": -4484.780498384249
+        }
+      },
+      "gapM": 0.0005629930372588225,
+      "hasInteriorNode": false
+    }
+  ],
+  "unmatched": [
+    {
+      "nodeId": "5072928270",
+      "wayId": "666175300",
+      "reason": "No ground/bridge guide; may be tunnel"
+    },
+    {
+      "nodeId": "5072928268",
+      "wayId": "666175301",
+      "reason": "No ground/bridge guide; may be tunnel"
+    }
+  ],
+  "gapsOverOneCentimetre": [],
+  "limitations": [
+    "Shared source nodes are candidate connections, not legal turn proof.",
+    "Actual road heights, lane surfaces and vehicle collisions not checked.",
+    "Unknown and unmatched samples remain unverified."
+  ]
+}

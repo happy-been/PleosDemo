@@ -1,0 +1,58 @@
+{
+  "researchSection": 129,
+  "retrievedDate": "2026-11-06",
+  "queries": [
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/way/164823873/relations",
+      "type": "way",
+      "id": "164823873",
+      "success": true,
+      "relations": []
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/way/1150052931/relations",
+      "type": "way",
+      "id": "1150052931",
+      "success": true,
+      "relations": []
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/node/10698507038/relations",
+      "type": "node",
+      "id": "10698507038",
+      "success": true,
+      "relations": []
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/node/10698507059/relations",
+      "type": "node",
+      "id": "10698507059",
+      "success": true,
+      "relations": []
+    }
+  ],
+  "restrictions": [],
+  "limits": [
+    "Empty relations do not prove legal turns.",
+    "Query covers two candidate ways and two junction nodes only.",
+    "Physical lane connections and current signs remain unverified."
+  ],
+  "verifiedDrivable": false,
+  "sharedNodeCoordinateChecks": [
+    {
+      "wayId": 164823873,
+      "nodeId": "10698507038",
+      "differenceM": 0.0
+    },
+    {
+      "wayId": 1150052931,
+      "nodeId": "10698507059",
+      "differenceM": 0.0
+    },
+    {
+      "wayId": 1150052931,
+      "nodeId": "10698507038",
+      "differenceM": 0.0
+    }
+  ]
+}

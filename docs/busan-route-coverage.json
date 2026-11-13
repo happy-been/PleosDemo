@@ -1,0 +1,389 @@
+{
+  "updated": "2026-11-06",
+  "status": "incomplete_research",
+  "scope": "해운대부터 다대포까지, 황령산과 서면·전포·범내골 포함",
+  "detailPolicy": "도로 연결·차선·높이·대표 경관 우선. 작은 소품 전수 재현 제외.",
+  "evidenceDocument": "busan-modeling-research.md",
+  "meaning": "구간은 조사 범위이며 확정된 주행 경로가 아니다. 사진 지점 이동은 실제 차로 연결 증거가 아니다.",
+  "routes": [
+    {
+      "id": "haeundae_marine",
+      "area": "해운대 해변–마린시티 외곽 공도",
+      "sections": [
+        9,
+        10
+      ],
+      "known": "대표 타워 규모·외형과 단지 지상부",
+      "missing": [
+        "해운대 해변 공도",
+        "마린시티 외곽 진출입",
+        "동백섬 주변 연결"
+      ],
+      "connectionVerified": false
+    },
+    {
+      "id": "gwangan_east",
+      "area": "해운대·센텀–광안대교 동측 접속",
+      "sections": [
+        18,
+        19,
+        20
+      ],
+      "known": "2025년 새 접속교와 평면도로 규모·위치도·부분 거리뷰",
+      "missing": [
+        "방향별 본선 진입·이탈",
+        "개통 후 차로별 연결",
+        "마린시티 접근 경로"
+      ],
+      "connectionVerified": false
+    },
+    {
+      "id": "gwangan_main",
+      "area": "광안대교 본선과 남천·대연 접속",
+      "sections": [
+        1,
+        2,
+        14
+      ],
+      "known": "현수교 형태·시설공단 규모",
+      "missing": [
+        "상하층 방향별 주행",
+        "서측 분기",
+        "하층 시야"
+      ],
+      "connectionVerified": false
+    },
+    {
+      "id": "gwangalli",
+      "area": "광안리 해변 도로",
+      "sections": [
+        29,
+        30
+      ],
+      "known": "광안로 접근부·해변 사거리·중앙부 왕복 4차로 관찰·민락동 분기와 건물 대비",
+      "missing": [
+        "해변 도로 양끝 연결",
+        "차로별 회전",
+        "해안 곡선에 따른 조망 변화"
+      ],
+      "connectionVerified": false
+    },
+    {
+      "id": "hwangnyeong",
+      "area": "황령산 진입–산길–주차–전망",
+      "sections": [
+        7,
+        8,
+        21,
+        22,
+        23,
+        24,
+        65
+      ],
+      "known": "주차장·주변 도로·부분 조망",
+      "missing": [
+        "도심에서 산길 진입",
+        "주행 가능 경로와 급커브",
+        "주차장 접속",
+        "보행 전망대 경계와 시선 방향"
+      ],
+      "connectionVerified": false
+    },
+    {
+      "id": "urban",
+      "area": "서면–전포–범내골",
+      "sections": [
+        6,
+        25,
+        26,
+        27,
+        31,
+        65
+      ],
+      "known": "서면·전포의 큰길 두 축과 내부 골목 블록 지도 대조; 범내골 단면; 전포210번길 입구·내부 분기·북측 접속 후보·서전로 경사 관찰",
+      "missing": [
+        "서면 방향별 회전",
+        "전포 큰길→골목→큰길 차량 연결",
+        "골목 통행 방향·막다른 길·경사",
+        "범내골 교차로 내부 차로 연결"
+      ],
+      "connectionVerified": false
+    },
+    {
+      "id": "old_city",
+      "area": "범내골–부산역–원도심",
+      "sections": [
+        25,
+        39,
+        70
+      ],
+      "known": "중앙버스차로 개통 문헌; 부산역 북측 중앙대로 2026년 10월 일반 2차로·식재대·분리시설 부분 관찰; 충장지하차도 2026-03-31 개통과 원본 양방향 지하 선형 확인",
+      "missing": [
+        "실제 경유 도로",
+        "부산역·원도심 교차로",
+        "서부 해안 연결",
+        "충장지하차도 개통 후 방향별 진출입과 지상 충장대로 분리"
+      ],
+      "connectionVerified": false
+    },
+    {
+      "id": "gamman",
+      "area": "대연–신선대·동명–부산항대교",
+      "sections": [
+        4,
+        5,
+        14,
+        57,
+        58,
+        59
+      ],
+      "known": "시설별 규모와 감만 부분 경관; 공식 자료에서 광안대교–신선대지하차도–부산항대교 통과 연결 확인. OSM 지하차도 양방향 5개 선형의 접속 노드 추출. 2026년5월 지상 신선로·주유소 진입과 고층 주거군 관찰; 지하 본선 입구 미확인.",
+      "missing": [
+        "지하·고가 순서와 분기",
+        "방향별 진입·이탈"
+      ],
+      "connectionVerified": false,
+      "corridorReference": "busan-sinseondae-corridor.json"
+    },
+    {
+      "id": "harbour_bridge",
+      "area": "부산항대교 본선–영도 원형 램프",
+      "sections": [
+        3,
+        4,
+        15,
+        28,
+        32,
+        33,
+        34,
+        35,
+        36,
+        40,
+        54,
+        55,
+        73,
+        74,
+        75,
+        76,
+        77,
+        134
+      ],
+      "known": "영도행 남항대교 직진/태종로 우측 표지; 3차로 접근에서 우측 분리 후 2차로 고가 본선; 반대쪽 램프 난간·분리봉 구간; 북항로 단일 곡선 램프의 지상 하강부와 역진입 금지 표지; 하부 청록 영도구청/분홍 남항동 분기 표지·분리 선단; 해양로 지상 진입부터 원형 램프와 감만 방향 본선까지 OSM 공유 노드 연속 후보 확보. 실제 차로 합류와 높이는 미검증",
+      "missing": [
+        "원형 램프 지상 입구",
+        "분리봉 종료와 실제 합류 위치",
+        "영도고가교와 방향별 분기",
+        "하부 남항동 갈래 지상 종점 및 최초 본선 분기와 하부 분기 사이"
+      ],
+      "connectionVerified": false,
+      "recentEvidence": {
+        "referenceJoinAudit": "busan-yeongdo-draft-audit.json",
+        "postBuildAudit": "busan-reference-postbuild-audit.json",
+        "centerlineJoinsChecked": 6,
+        "maxGapM": 0.00026379215651596284,
+        "laneAndVehicleValidation": false,
+        "note": "분리봉 종료 시각 관찰은 있으나 정확한 좌표 매칭과 합류 허용 검증은 남아 있다."
+      }
+    },
+    {
+      "id": "yeongdo_namhang",
+      "area": "영도고가교–남항대교",
+      "sections": [
+        13,
+        14,
+        16,
+        32,
+        76,
+        77
+      ],
+      "known": "연결 문헌·고가 하부·남항대교 중간",
+      "missing": [
+        "상부 연속 주행",
+        "양끝 진출입",
+        "송도 쪽 분기"
+      ],
+      "connectionVerified": false,
+      "mainlineLaneEvidence": "busan-yeongdo-mainline-lanes.json"
+    },
+    {
+      "id": "west",
+      "area": "송도–감천–다대포 연결",
+      "sections": [
+        17,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        135,
+        136
+      ],
+      "known": "통과축·경관 경로 구분; 장평 개통 구조; 천마터널 개통 후 1510+1140+630=3280m 구성과 암남동 요금소 기준점. 차로별 연결 미확인; 암남동 충무대로 지상 교차로·주민센터 옆 경사로·상부 천마 요금소의 높이 분리 관찰; 송도교차로 200m 예고 표지(송도·감천로·천마로), 접근 3차로와 평행 도로 높이 차; 송도탑스빌 동측 골목 종점 막힘 확인, 해변 차량 통과 후보 제외; 송도해변로–충무대로34번길–충무대로 물리적 연속 연결 관찰, 30·2.5t 입구 표지. 방향별 허용은 미확인; 송도해변로 동측 고가 하부 접속의 좌회전 금지·오른쪽 일방통행 표지와 우회전 노면 화살표 관찰. 곡선 이후 연결은 미확인",
+      "missing": [
+        "송도 해변 진입",
+        "감천항 공도",
+        "다대로 연결",
+        "필요한 터널 분기",
+        "충무대로92번길–송도해변로 현재 차량 접속(관광공사 2020년 안내 후보)",
+        "감천·장평 관찰 지점과 원본 노드 좌표 대응",
+        "감천·천마 임시 종단 높이 충돌 해결",
+        "구평 교차로 방향별 차로·회전 허용",
+        "사하로 짧은 연결부 표고 경사 재검증"
+      ],
+      "connectionVerified": false,
+      "recentEvidence": {
+        "corridor": "busan-cheonma-corridor.json",
+        "modelingSpec": "busan-gamcheon-west-modeling-spec.json",
+        "surfaceJunction": "busan-gupyeong-surface-candidates.json",
+        "heightReviewTargets": "busan-saha-height-review-targets.json",
+        "summary": "감천 서측 덮개 종료·옹벽 접근부·2+2차로 접속 후보·다음 분기·지상/하부 상대 높이 분리 관찰. 사하로 도로명과 을숙도대로 물리 표지 확인.",
+        "captureMonths": [
+          "2025-07",
+          "2026-04"
+        ],
+        "exactPanoNodeMatching": false
+      },
+      "lengthEvidenceNote": "기존 구성 길이 기록과 별개로105절 공식 공사현황 검색 추출은1.51+1.17+0.63=3.31km를 제시한다. 개통 보도3.28km와 기준 차이를 확정하지 않았으므로 통일된 실측값으로 쓰지 않는다."
+    },
+    {
+      "id": "dadaepo",
+      "area": "다대포 해변 도착",
+      "sections": [
+        11,
+        12,
+        37,
+        38
+      ],
+      "known": "주차장 진입부와 해변 측 경관; 사하구 공식 백사장 규모와 해변공원·몰운대 서측 데크 구분; 다대로 진행 방향 3차로 관찰 및 다대낙조1길 신호 접속부",
+      "missing": [
+        "두 관찰 지점의 차량 연결",
+        "방향별 도착·이탈",
+        "해변 주행 경계"
+      ],
+      "connectionVerified": false
+    }
+  ],
+  "nextPriority": [
+    "harbour_bridge",
+    "haeundae_marine",
+    "west",
+    "old_city",
+    "gwangan_main",
+    "gamman",
+    "yeongdo_namhang",
+    "urban",
+    "hwangnyeong",
+    "gwangan_east",
+    "gwangalli",
+    "dadaepo"
+  ],
+  "completionRule": "모든 구간의 핵심 연결과 대표 형태를 근거로 확인한다. 미확인 연결은 실제 재현으로 확정하지 않는다.",
+  "geographyReference": {
+    "file": "concepts/busan-major-road-geography.json",
+    "source": "OpenStreetMap contributors",
+    "evidenceSection": 53,
+    "areaCount": 12,
+    "wayCount": 2084,
+    "laneConnectionsVerified": false,
+    "heightsAvailable": false,
+    "unityApplied": true,
+    "unityApplication": "Flat and terrain reference scenes rebuilt; no drivable road surfaces or lane routing.",
+    "baseWayCount": 2084,
+    "combinedWayCount": 2088,
+    "combinedInputFiles": [
+      "concepts/busan-major-road-geography.json",
+      "concepts/busan-mountain-connectors.json",
+      "concepts/busan-gupyeong-reference-connectors.json"
+    ],
+    "latestUnityBuildEvidence": "busan-gupyeong-reference-build.json"
+  },
+  "terrainReference": {
+    "file": "concepts/busan-terrain-provenance.json",
+    "evidenceSection": 52,
+    "regionalTerrainAvailable": true,
+    "roadDeckHeightsVerified": false,
+    "unityScene": "Assets/BusanEnvironment/TerrainReview/BusanTerrainContext.unity",
+    "driveable": false,
+    "guideCount": 1839,
+    "latestBuildEvidenceSection": 133
+  },
+  "connectivityAudit": {
+    "file": "busan-road-connectivity-audit.json",
+    "sharedSourceNodeIds": true,
+    "haeundaeDadaepoCandidateBothDirections": true,
+    "gwanganRequiredSpanCandidateBothDirections": true,
+    "turnRestrictionsVerified": false,
+    "laneConnectionsVerified": false
+  },
+  "coastalTransitionReview": {
+    "file": "busan-coastal-transition-review.json",
+    "evidenceSection": 62,
+    "directionalReviewItems": 50,
+    "distinctCoordinateCount": 47,
+    "streetviewVerified": false,
+    "purpose": "구조 전환과 차로 변화 조사 지점 선정; 전체 경로 확정 아님",
+    "outboundPolicy": "대연고가도로 통과 후보, 거리뷰 미검증",
+    "returnPolicy": "부산항대교→신선대지하차도→대연고가도로→광안대교 통과 후보; 거리뷰 미검증"
+  },
+  "keyJunctions": {
+    "file": "busan-key-junctions.json",
+    "count": 5,
+    "evidenceSection": 64,
+    "laneConnectionsVerified": false
+  },
+  "cityBranchReference": {
+    "file": "busan-city-branch-candidates.json",
+    "evidenceSection": 66,
+    "mountainGraphGap": false,
+    "doNotSnapToNearestRoad": true,
+    "supplementalGeometry": "concepts/busan-mountain-connectors.json",
+    "supplementalGeometryInUnity": true,
+    "vehicleAccessVerified": false,
+    "unityBuildEvidenceSection": 69
+  },
+  "coverageAudit137": {
+    "allRoutesConnectionVerified": false,
+    "verifiedRouteCount": 0,
+    "totalRoutes": 12,
+    "warning": "Source continuity, visual observations and Unity reference builds are separate evidence levels. Section counts are not completion percentages."
+  }
+}

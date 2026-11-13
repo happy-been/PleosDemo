@@ -1,0 +1,293 @@
+{
+  "researchSection": 119,
+  "source": "docs/concepts/busan-major-road-geography.json",
+  "status": "source_topology_candidates_not_streetview_matched",
+  "ways": [
+    {
+      "wayId": "795662494",
+      "tags": {
+        "expressway": "yes",
+        "highway": "trunk",
+        "name": "감천지하차도",
+        "name:en": "Gamcheon Underpass",
+        "name:ja": "甘川地下車道",
+        "name:zh": "甘川地下車道",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "sourceNodeCount": 12,
+      "joins": [
+        {
+          "nodeId": "6236940025",
+          "coordinate": [
+            128.9965745,
+            35.0863054
+          ],
+          "index": 0,
+          "adjacent": [
+            {
+              "wayId": 680031471,
+              "name": "감천지하차도",
+              "highway": "trunk",
+              "oneway": "yes",
+              "tunnel": "yes",
+              "nodeIndex": 12,
+              "nodeCount": 13
+            }
+          ]
+        },
+        {
+          "nodeId": "10698507092",
+          "coordinate": [
+            128.9927859,
+            35.0850312
+          ],
+          "index": 6,
+          "adjacent": [
+            {
+              "wayId": 1150052936,
+              "name": null,
+              "highway": "trunk_link",
+              "oneway": "yes",
+              "tunnel": null,
+              "nodeIndex": 1,
+              "nodeCount": 2
+            }
+          ]
+        },
+        {
+          "nodeId": "10698503297",
+          "coordinate": [
+            128.9918375,
+            35.0848834
+          ],
+          "index": 11,
+          "adjacent": [
+            {
+              "wayId": 1150052930,
+              "name": "장평지하차도",
+              "highway": "trunk",
+              "oneway": "yes",
+              "tunnel": "yes",
+              "nodeIndex": 0,
+              "nodeCount": 31
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wayId": "680031472",
+      "tags": {
+        "expressway": "yes",
+        "highway": "trunk",
+        "name": "감천지하차도",
+        "name:en": "Gamcheon Underpass",
+        "name:ja": "甘川地下車道",
+        "name:zh": "甘川地下車道",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "sourceNodeCount": 11,
+      "joins": [
+        {
+          "nodeId": "10698507085",
+          "coordinate": [
+            128.9918355,
+            35.084827
+          ],
+          "index": 0,
+          "adjacent": [
+            {
+              "wayId": 1150052938,
+              "name": "장평지하차도",
+              "highway": "trunk",
+              "oneway": "yes",
+              "tunnel": "yes",
+              "nodeIndex": 27,
+              "nodeCount": 28
+            }
+          ]
+        },
+        {
+          "nodeId": "10698507081",
+          "coordinate": [
+            128.9928802,
+            35.0850071
+          ],
+          "index": 4,
+          "adjacent": [
+            {
+              "wayId": 1150052937,
+              "name": null,
+              "highway": "trunk_link",
+              "oneway": "yes",
+              "tunnel": null,
+              "nodeIndex": 1,
+              "nodeCount": 2
+            }
+          ]
+        },
+        {
+          "nodeId": "6236940039",
+          "coordinate": [
+            128.996627,
+            35.0862417
+          ],
+          "index": 10,
+          "adjacent": [
+            {
+              "wayId": 795662495,
+              "name": "감천지하차도",
+              "highway": "trunk",
+              "oneway": "yes",
+              "tunnel": "yes",
+              "nodeIndex": 0,
+              "nodeCount": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wayId": "1150052936",
+      "tags": {
+        "highway": "trunk_link",
+        "oneway": "yes"
+      },
+      "sourceNodeCount": 2,
+      "joins": [
+        {
+          "nodeId": "10698507069",
+          "coordinate": [
+            128.9929193,
+            35.0851243
+          ],
+          "index": 0,
+          "adjacent": [
+            {
+              "wayId": 1409932037,
+              "name": "을숙도대로",
+              "highway": "secondary",
+              "oneway": "yes",
+              "tunnel": null,
+              "nodeIndex": 2,
+              "nodeCount": 3
+            },
+            {
+              "wayId": 1409932038,
+              "name": "을숙도대로",
+              "highway": "secondary",
+              "oneway": "yes",
+              "tunnel": null,
+              "nodeIndex": 0,
+              "nodeCount": 19
+            }
+          ]
+        },
+        {
+          "nodeId": "10698507092",
+          "coordinate": [
+            128.9927859,
+            35.0850312
+          ],
+          "index": 1,
+          "adjacent": [
+            {
+              "wayId": 795662494,
+              "name": "감천지하차도",
+              "highway": "trunk",
+              "oneway": "yes",
+              "tunnel": null,
+              "nodeIndex": 6,
+              "nodeCount": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wayId": "1150052937",
+      "tags": {
+        "highway": "trunk_link",
+        "oneway": "yes"
+      },
+      "sourceNodeCount": 2,
+      "joins": [
+        {
+          "nodeId": "10698507094",
+          "coordinate": [
+            128.9927632,
+            35.0849126
+          ],
+          "index": 0,
+          "adjacent": [
+            {
+              "wayId": 1150052933,
+              "name": "을숙도대로",
+              "highway": "secondary",
+              "oneway": "yes",
+              "tunnel": null,
+              "nodeIndex": 15,
+              "nodeCount": 18
+            }
+          ]
+        },
+        {
+          "nodeId": "10698507081",
+          "coordinate": [
+            128.9928802,
+            35.0850071
+          ],
+          "index": 1,
+          "adjacent": [
+            {
+              "wayId": 680031472,
+              "name": "감천지하차도",
+              "highway": "trunk",
+              "oneway": "yes",
+              "tunnel": null,
+              "nodeIndex": 4,
+              "nodeCount": 11
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "감천 서측 두 방향은 장평지하차도1150052930·1150052938과 원본 노드를 공유한다.",
+    "1150052936은 을숙도대로 노드10698507069에서 감천 서측 노드10698507092로 향하는 단방향 연결이다.",
+    "1150052937은 을숙도대로 노드10698507094에서 반대 방향 노드10698507081로 향하는 단방향 연결이다."
+  ],
+  "limits": [
+    "원본 공유 노드는 실제 차로 연결·통행 허용 검증이 아니다.",
+    "117절2+2→4 관찰과 두 연결 노드의 위치 일치 미확인.",
+    "거리뷰 촬영 시점과 원본 도로망 변경 시점 대조 미완료.",
+    "장평지하차도 내부 및 양끝 연결은 이번 작업에서 관찰하지 않았다."
+  ],
+  "openingChronology120": {
+    "researchSection": 120,
+    "sources": [
+      {
+        "url": "https://www.busan.go.kr/nbtnewsBU/1556327",
+        "title": "을숙도대교~광안대교 연결하는 장평지하차도 개통",
+        "access": "official search extraction; direct open failed"
+      },
+      {
+        "url": "https://www.busan.go.kr/news/totalnews01/view?dataNo=67738",
+        "title": "장평지하차도 개통 … 을숙도대교~광안대교 최단20분",
+        "access": "official search extraction; direct open failed"
+      }
+    ],
+    "reportedOpeningDate": "2023-02-20",
+    "evidence": "부산시보 검색 추출에 지난2월20일 개통과2023년3월3일 기사 날짜가 표시됨. 보도자료 검색 추출은20일19시 개통 및 천마산터널 연결축을 설명함.",
+    "inference": "2025년7월과2026년4월 관찰은 모두 장평지하차도 개통 뒤이므로 둘의 차이를 단순한 개통 전후 차이로 설명할 근거가 없다.",
+    "nextAction": "거리뷰가 지상 병행도로인지 지하 연속축인지 위치를 대조한다. 촬영 시점 차이만으로 구조 불일치를 설명하지 않는다.",
+    "limits": [
+      "검색 추출 근거이며 본문 직접 열람 실패.",
+      "개통 날짜는 현재 차로 형태·규정이나 모든 램프의 완료 시점을 증명하지 않는다.",
+      "관찰 파노라마와 원본 노드 위치 매칭은 미완료."
+    ]
+  }
+}

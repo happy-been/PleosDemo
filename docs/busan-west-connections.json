@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "status": "documented_corridor_unverified_lane_geometry",
+  "units": "metres",
+  "sourceDocument": "busan-modeling-research.md",
+  "evidenceSections": [17, 41, 42, 43, 44, 45],
+  "localConnectionSpecifications": ["busan-songdo-alley.json"],
+  "facilities": [
+    {
+      "id": "cheonma_project",
+      "endpoints": ["암남동 남항대교 측", "구평동 측"],
+      "totalLength": 3280,
+      "lanesBothDirections": 4,
+      "components": {"mountainTunnel": 1510, "underpass": 1140, "connectingRoad": 630},
+      "sourceDate": "2019-04-26",
+      "source": "https://www.bsseogu.go.kr/news/board/view.do?boardId=BBS_0000110&dataSid=173088&menuCd=DOM_000000506000000000&paging=ok&searchOperation=AND&startPage=50",
+      "evidenceAccess": "search_returned_article_body; direct_open_timeout",
+      "measurementStatus": "published_opening_era_project_lengths_not_survey",
+      "olderSourceDifference": "2017년 지하차도 1100m. 개통 후 1140m를 우선하고 차이를 임의 구조물로 보충하지 않음",
+      "width": null,
+      "grade": null,
+      "portalCoordinates": null
+    },
+    {
+      "id": "jangpyeong_project",
+      "endpoints": ["구평동 측", "신평동 측"],
+      "totalLength": 2310,
+      "lanesBothDirections": 4,
+      "components": {"underpass": 1410, "tunnel": 590, "surfaceRoadWorks": 310},
+      "sourceDate": "2023-02-20",
+      "source": "https://www.busan.go.kr/nbtnewsBU/1556327",
+      "measurementStatus": "published_project_lengths_not_survey",
+      "width": null,
+      "grade": null,
+      "portalCoordinates": null
+    }
+  ],
+  "connections": [
+    {"from": "남항대교 서단", "to": "천마터널 암남동 측", "status": "official_corridor_confirmed", "laneGeometryVerified": false},
+    {"from": "천마터널 구평동 측", "to": "장평지하차도", "status": "official_direct_connection", "laneGeometryVerified": false},
+    {"from": "남항대교 서단", "to": "송도 해변 공도", "status": "unverified_route_candidate", "laneGeometryVerified": false},
+    {"from": "송도 해변 공도", "to": "감천항 공도", "status": "unverified_route_candidate", "laneGeometryVerified": false},
+    {"from": "감천항 공도", "to": "다대로", "status": "unverified_route_candidate", "laneGeometryVerified": false},
+    {"from": "다대로", "to": "다대포 해변 도착부", "status": "partial_local_observations_section_38", "laneGeometryVerified": false}
+  ],
+  "preserve": [
+    "통과축과 송도·감천 경관 경로를 구분한다.",
+    "사업 전체 길이를 단일 산악 터널 길이로 쓰지 않는다.",
+    "장평지하차도를 다대포 해변 출구로 간주하지 않는다.",
+    "일반도로 출구를 확인하기 전 터널 중간에서 골목으로 연결하지 않는다.",
+    "항만 작업장 출입구를 자유 통행 공도로 가정하지 않는다."
+  ]
+}

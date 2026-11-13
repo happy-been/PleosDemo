@@ -1,0 +1,32 @@
+{
+  "researchSection": 74,
+  "log": "C:/c/Github/PleosDemo-local-backups/busan-research/yeongdo-height-fix-build.log",
+  "unityExitCode": 0,
+  "geographyWays": 2086,
+  "terrainVertices": 77361,
+  "groundGuides": 1837,
+  "rampImageVisuallyReviewed": true,
+  "vehicleValidation": false,
+  "files": [
+    {
+      "path": "unity/InputProbe/Assets/BusanEnvironment/Editor/Data/BusanBridgeDraft.json",
+      "sha256": "aa017260292363f0094a7b778c7b608d78f2d099e6db17928854951311cf64ba",
+      "bytes": 149972
+    },
+    {
+      "path": "unity/InputProbe/Assets/BusanEnvironment/TerrainReview/BusanTerrainContext.unity",
+      "sha256": "4af075cb4ea0c238559eaf5fc551fde3e90e8bf50c8204036f6d931a5f220b40",
+      "bytes": 27569
+    },
+    {
+      "path": "docs/concepts/busan-yeongdo-ramp-draft.png",
+      "sha256": "7da3c49d90a0a2e9b7e97ef696cd65b17fa28b5aea6f30b9de02ef5d5fc99263",
+      "bytes": 275532
+    },
+    {
+      "path": "docs/concepts/busan-terrain-context.png",
+      "sha256": "60fe8f8d128f80be187085634269db942a605e84a76ecced3e257c91be49d257",
+      "bytes": 1015815
+    }
+  ]
+}

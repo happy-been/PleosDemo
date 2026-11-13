@@ -1,0 +1,23 @@
+{
+  "researchSection": 133,
+  "processId": 50984,
+  "exitCodeFromLog": 0,
+  "groundGuides": 1839,
+  "geographyFeatures": 2088,
+  "overviewVisuallyReviewed": true,
+  "vehicleValidation": false,
+  "files": [
+    {
+      "path": "unity/InputProbe/Assets/BusanEnvironment/TerrainReview/BusanTerrainContext.unity",
+      "sha256": "bc52ba2d65be681525f9ccd7ecaea84b042035e9f23406d8c077ea08c6506023"
+    },
+    {
+      "path": "unity/InputProbe/Assets/BusanEnvironment/GeographyReview/BusanActualCoordinateReview.unity",
+      "sha256": "022f08fcde59df9915ebfbeb0a8559ab926ef58b2bdf989dae725e7c93fff8a5"
+    },
+    {
+      "path": "docs/concepts/busan-terrain-context.png",
+      "sha256": "3237ebc54f943b04bc2de79a3493057b400c5dc16ba6cee669380a57a6be3bf9"
+    }
+  ]
+}

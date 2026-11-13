@@ -1,0 +1,34 @@
+{
+ "junctions": [
+  "cluster_n11302738287_n12638182173_n12638182176_n436837922",
+  "cluster_n7292329669_n7292329670",
+  "n10939189756",
+  "n12375883780",
+  "n1776202866",
+  "n1794068538",
+  "n4199884821",
+  "n436779541",
+  "n436843434",
+  "n436857246",
+  "n4658507108",
+  "n4908860726",
+  "n4930129231",
+  "n5905198006",
+  "n6595029074",
+  "n7055851500"
+ ],
+ "edges": [
+  "e1054",
+  "e1054r",
+  "e1078",
+  "e1078r",
+  "e172",
+  "e172r",
+  "e2294",
+  "e2359",
+  "e2359r",
+  "e2469",
+  "e363"
+ ],
+ "note": "Junctions and edges taken out of the drivable area of the Busan map. Written by close_faults.py from the whole-network audit (no surface, cannot follow, height step over 0.25 m) plus places judged by eye. The export gives them no collider and puts a barrier where they leave an open junction. Nothing on the course may be listed here."
+}

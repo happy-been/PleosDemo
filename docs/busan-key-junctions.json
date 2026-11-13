@@ -1,0 +1,331 @@
+{
+  "source": "concepts/busan-major-road-geography.json",
+  "status": "OSM_directional_junction_candidates",
+  "junctions": [
+    {
+      "id": "gwangan_city_exit",
+      "label": "서면교차로·광안리 방향 진출 후보",
+      "sharedNodeId": "430543871",
+      "lonLat": [
+        129.1195487,
+        35.1372168
+      ],
+      "ways": [
+        {
+          "wayId": 382760174,
+          "flow": "outgoing",
+          "sourceTags": {
+            "bridge": "yes",
+            "bridge:name": "광안대교",
+            "bridge:name:en": "Gwang-An Bridge",
+            "bridge:name:ja": "広安大橋",
+            "bridge:name:ko": "광안대교",
+            "destination": "서면교차로;광안리",
+            "destination:lang:en": "Seomyeon Jct;Gwang-alli",
+            "highway": "trunk_link",
+            "junction:ref": "1A",
+            "lanes": "2",
+            "layer": "2",
+            "maxspeed": "60",
+            "name": "광안대로",
+            "name:en": "Gwangan-daero",
+            "name:ko": "광안대로",
+            "oneway": "yes",
+            "toll": "yes"
+          }
+        },
+        {
+          "wayId": 382760546,
+          "flow": "outgoing",
+          "sourceTags": {
+            "bridge": "yes",
+            "bridge:name": "광안대교",
+            "bridge:name:en": "Gwang-An Bridge",
+            "bridge:name:ja": "広安大橋",
+            "bridge:name:ko": "광안대교",
+            "bridge:structure": "beam",
+            "expressway": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "layer": "2",
+            "name": "광안대로",
+            "name:en": "Gwangan-daero",
+            "name:ko": "광안대로",
+            "name:ko-Latn": "Gwangandaero",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "toll": "yes"
+          }
+        },
+        {
+          "wayId": 580959067,
+          "flow": "incoming",
+          "sourceTags": {
+            "bicycle": "no",
+            "bridge": "yes",
+            "bridge:name": "광안대교",
+            "bridge:name:en": "Gwang-An Bridge",
+            "bridge:name:ja": "広安大橋",
+            "bridge:name:ko": "광안대교",
+            "bridge:structure": "beam",
+            "expressway": "yes",
+            "highway": "trunk",
+            "lanes": "4",
+            "layer": "2",
+            "name": "광안대로",
+            "name:en": "Gwangan-daero",
+            "name:ja": "広安大路",
+            "name:ko": "광안대로",
+            "name:ko-Latn": "Gwangandaero",
+            "oneway": "yes",
+            "start_date": "2003-01",
+            "surface": "asphalt",
+            "toll": "yes"
+          }
+        }
+      ],
+      "laneConnectionsVerified": false
+    },
+    {
+      "id": "daeyeon_south_split",
+      "label": "대연고가 통과와 지상 연결로 분기 후보",
+      "sharedNodeId": "436858964",
+      "lonLat": [
+        129.1076609,
+        35.1319649
+      ],
+      "ways": [
+        {
+          "wayId": 77488333,
+          "flow": "incoming",
+          "sourceTags": {
+            "expressway": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "wayId": 164788472,
+          "flow": "outgoing",
+          "sourceTags": {
+            "highway": "trunk_link",
+            "lanes": "1",
+            "name": "신선로",
+            "name:en": "Sinseon-ro",
+            "name:ko": "신선로",
+            "oneway": "yes"
+          }
+        },
+        {
+          "wayId": 511890777,
+          "flow": "outgoing",
+          "sourceTags": {
+            "expressway": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "name": "대연고가도로",
+            "name:en": "Daeyeongogado-ro",
+            "name:ko": "대연고가도로",
+            "name:ko-Latn": "Daeyeongogadoro",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "laneConnectionsVerified": false
+    },
+    {
+      "id": "daeyeon_north_split",
+      "label": "광안대교 통과와 지상 연결로 분기 후보",
+      "sharedNodeId": "3859789581",
+      "lonLat": [
+        129.1079803,
+        35.1321779
+      ],
+      "ways": [
+        {
+          "wayId": 164788463,
+          "flow": "outgoing",
+          "sourceTags": {
+            "highway": "trunk_link",
+            "lanes": "1",
+            "oneway": "yes"
+          }
+        },
+        {
+          "wayId": 382760166,
+          "flow": "outgoing",
+          "sourceTags": {
+            "expressway": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "toll": "yes"
+          }
+        },
+        {
+          "wayId": 382760169,
+          "flow": "incoming",
+          "sourceTags": {
+            "expressway": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "name": "대연고가도로",
+            "name:en": "Daeyeongogado-ro",
+            "name:ko": "대연고가도로",
+            "name:ko-Latn": "Daeyeongogadoro",
+            "oneway": "yes",
+            "surface": "asphalt"
+          }
+        }
+      ],
+      "laneConnectionsVerified": false
+    },
+    {
+      "id": "yeongdo_exit_split",
+      "label": "영도 방향 통과 본선과 하강 진출로 분기 후보",
+      "sharedNodeId": "3781620059",
+      "lonLat": [
+        129.0614695,
+        35.1027773
+      ],
+      "ways": [
+        {
+          "wayId": 374786799,
+          "flow": "outgoing",
+          "sourceTags": {
+            "bridge": "yes",
+            "highway": "trunk_link",
+            "layer": "2",
+            "oneway": "yes"
+          }
+        },
+        {
+          "wayId": 511890793,
+          "flow": "outgoing",
+          "sourceTags": {
+            "alt_name:ko": "북항대교",
+            "bridge": "yes",
+            "bridge:name": "부산항대교접속고가교",
+            "expressway": "yes",
+            "highway": "trunk",
+            "layer": "2",
+            "name": "부산항대교접속고가도로",
+            "name:el": "Γέφυρα Μπούσανχανγκ",
+            "name:en": "Busanhangdaegyojeopsokgogado-ro",
+            "name:ko": "부산항대교접속고가도로",
+            "oneway": "yes",
+            "ref": "66",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "wayId": 726084114,
+          "flow": "incoming",
+          "sourceTags": {
+            "alt_name:ko": "북항대교",
+            "bridge": "yes",
+            "bridge:name": "부산항대교접속고가교",
+            "bridge:name:en": "Busan Harbor Bridge",
+            "bridge:name:ko": "부산항대교",
+            "bridge:structure": "cable-stayed",
+            "expressway": "yes",
+            "highway": "trunk",
+            "layer": "2",
+            "name": "부산항대교접속고가도로",
+            "name:el": "Γέφυρα Μπούσανχανγκ",
+            "name:en": "Busanhangdaegyojeopsokgogado-ro",
+            "name:ko": "부산항대교접속고가도로",
+            "oneway": "yes",
+            "start_date": "2016-03-31",
+            "surface": "asphalt",
+            "toll": "yes"
+          }
+        }
+      ],
+      "laneConnectionsVerified": false
+    },
+    {
+      "id": "yeongdo_loop_merge",
+      "label": "영도 원형 램프와 감만 방향 본선 합류 후보",
+      "sharedNodeId": "6622062784",
+      "lonLat": [
+        129.0613692,
+        35.1025297
+      ],
+      "ways": [
+        {
+          "wayId": 374785779,
+          "flow": "incoming",
+          "sourceTags": {
+            "alt_name:ko": "북항대교",
+            "bridge": "yes",
+            "bridge:name": "부산항대교접속고가교",
+            "expressway": "yes",
+            "highway": "trunk",
+            "lanes": "2",
+            "layer": "2",
+            "name": "부산항대교접속고가도로",
+            "name:el": "Γέφυρα Μπούσανχανγκ",
+            "name:en": "Busanhangdaegyojeopsokgogado-ro",
+            "name:ko": "부산항대교접속고가도로",
+            "oneway": "yes",
+            "ref": "66",
+            "surface": "asphalt"
+          }
+        },
+        {
+          "wayId": 705053185,
+          "flow": "incoming",
+          "sourceTags": {
+            "bridge": "yes",
+            "highway": "trunk_link",
+            "lanes": "2",
+            "layer": "2",
+            "oneway": "yes"
+          }
+        },
+        {
+          "wayId": 726084113,
+          "flow": "outgoing",
+          "sourceTags": {
+            "alt_name:ko": "북항대교",
+            "bridge": "yes",
+            "bridge:name": "부산항대교접속고가교",
+            "bridge:name:en": "Busan Harbor Bridge",
+            "bridge:name:ko": "부산항대교",
+            "bridge:structure": "cable-stayed",
+            "expressway": "yes",
+            "highway": "trunk",
+            "lanes": "3",
+            "layer": "2",
+            "name": "부산항대교접속고가도로",
+            "name:el": "Γέφυρα Μπούσανχανγκ",
+            "name:en": "Busanhangdaegyojeopsokgogado-ro",
+            "name:ko": "부산항대교접속고가도로",
+            "oneway": "yes",
+            "surface": "asphalt",
+            "toll": "yes"
+          }
+        }
+      ],
+      "laneConnectionsVerified": false
+    }
+  ],
+  "modelingPolicy": [
+    "주요 도심 진출 분기는 거리 압축 후에도 보존",
+    "분기와 합류를 반대 방향에 복사하지 않음",
+    "차로 수 합계로 차선별 연결을 추정하지 않음",
+    "원본 목적지 표기는 최신 현장 표지 검증과 구분"
+  ],
+  "conflict": {
+    "junction": "yeongdo_loop_merge",
+    "wayId": 705053185,
+    "rawLanesTag": "2",
+    "observedMarkedLaneCount": 1,
+    "observationScope": "055절 거리뷰의 관찰된 램프 구간에 한정; 정확한 합류 단면 미확인"
+  }
+}

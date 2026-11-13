@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "status": "physical_continuity_observed_traffic_rules_partial_not_built",
+  "route": "송도해변로–충무대로34번길–충무대로",
+  "captureMonth": "2026-04",
+  "sourceDocument": "busan-modeling-research.md",
+  "evidenceSection": 45,
+  "physicalContinuityObserved": true,
+  "legalDirectionsVerified": false,
+  "panoramaSequenceBeachToMainRoad": [
+    "p8fuq4VPug0C3IlWDXwPBg",
+    "lGRjVSOlSKd7VT2VPpsrNw",
+    "hUQC5BId866tmbkvfBmUzg",
+    "cTQA8WPKe_Wg3YnHGonVAw",
+    "AXMf85ibmEek5bdSh6Ik0Q",
+    "KaNwKGe5Aoqk7RPp5z0Pmw",
+    "Lz-kRaddPJmHIHbsOfdedw",
+    "cBhQ-FELIUwjpfddEb2Z_Q",
+    "Hx4-5nGou3wMEzjlklfqSw",
+    "6E0EN6E55RV-aBhMIUO-yQ"
+  ],
+  "observedSignsAtBeachEntry": ["어린이보호구역 30 여기서부터", "2.5t 제한"],
+  "mainRoadEntryReverseView": {
+    "panorama": "6E0EN6E55RV-aBhMIUO-yQ",
+    "heading": 141.48,
+    "observation": "큰길 쪽에서 골목 안쪽으로 낮아지는 시선, 양옆 상가·주거 건물과 주차장 출입부, 노면 마름모와 좁은 차량 통과 공간",
+    "limit": "이 시선에 진입금지 표지가 보이지 않는다는 사실만으로 진입 허용을 확정하지 않음"
+  },
+  "modelingPriorities": [
+    "양끝 도로와 횡단보도·정지선 접속",
+    "호텔 사이 내부 교차 공간과 좁은 곡선",
+    "큰길과 해변 사이 경사 및 건물 높이 대비",
+    "주차장 출입 공간과 공공 통과 공간 구분",
+    "차량 통과 폭을 침범하지 않는 단순화된 주차 배치"
+  ],
+  "dimensions": {"widthMetres": null, "lengthMetres": null, "gradePercent": null},
+  "unresolved": ["양끝 방향별 진입·회전 허용", "일방통행 여부", "2.5t 제한 적용 상세", "실제 도로 폭과 경사"],
+  "excludedNearbyCandidate": {
+    "location": "송도탑스빌 동쪽 골목",
+    "reason": "2026년 4월 종점 담장·울타리 관찰, 해변 차량 통과 경로로 연결하지 않음",
+    "evidenceSection": 44
+  }
+}

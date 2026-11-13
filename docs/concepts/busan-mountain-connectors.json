@@ -1,0 +1,89 @@
+{
+  "status": "supplemental_source_geometry_applied_to_unity_reference_scenes",
+  "retrievedAt": "2026-11-06T11:47:58.645134+00:00",
+  "source": "OpenStreetMap contributors",
+  "license": "ODbL-1.0",
+  "features": [
+    {
+      "id": 165554611,
+      "nodeIds": [
+        "436857495",
+        "11302738297",
+        "1776739963",
+        "1770938460"
+      ],
+      "coordinates": [
+        [
+          129.1103588,
+          35.1473384
+        ],
+        [
+          129.1102719,
+          35.1473561
+        ],
+        [
+          129.1094503,
+          35.1475238
+        ],
+        [
+          129.1086841,
+          35.1476775
+        ]
+      ],
+      "tags": {
+        "highway": "tertiary",
+        "name": "황령산로",
+        "name:en": "Hwangnyeongsan-ro",
+        "name:ko": "황령산로",
+        "surface": "asphalt"
+      },
+      "sourceUrl": "https://api.openstreetmap.org/api/0.6/way/165554611/full"
+    },
+    {
+      "id": 662811114,
+      "nodeIds": [
+        "436873433",
+        "1772249041",
+        "13200711654",
+        "436805286",
+        "436862155"
+      ],
+      "coordinates": [
+        [
+          129.0795266,
+          35.1739804
+        ],
+        [
+          129.0801508,
+          35.1742722
+        ],
+        [
+          129.0813448,
+          35.1748669
+        ],
+        [
+          129.0818215,
+          35.1751043
+        ],
+        [
+          129.0820875,
+          35.1752368
+        ]
+      ],
+      "tags": {
+        "cycleway:both": "no",
+        "highway": "tertiary",
+        "lanes": "4",
+        "name": "진남로",
+        "name:en": "Jinnam-ro",
+        "name:ko": "진남로",
+        "parking:lane:both": "no",
+        "sidewalk": "both",
+        "surface": "asphalt"
+      },
+      "sourceUrl": "https://api.openstreetmap.org/api/0.6/way/662811114/full"
+    }
+  ],
+  "vehicleAccessVerified": false,
+  "unityBuildEvidenceSection": 69
+}
